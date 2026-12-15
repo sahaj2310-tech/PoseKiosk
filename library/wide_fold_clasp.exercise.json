@@ -1,0 +1,94 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "wide_fold_clasp",
+  "name": {"ko": "다리 벌려 숙이고 깍지 낀 팔 들기", "en": "Wide-leg fold with arms lifted"},
+  "category": "full",
+  "difficulty": 4,
+  "about": {
+    "ko": "허벅지 뒤쪽과 안쪽, 가슴과 어깨 앞쪽을 함께 늘려 줍니다. 머리가 아래로 가는 동작이므로 녹내장, 고혈압, 골다공증, 허리나 어깨 문제, 어지럼증이 있거나 임신 중이면 하지 마세요. 일어날 때는 두 단계로 천천히 올라오세요.",
+    "en": "Stretches the back and inside of the thighs together with the chest and the front of the shoulders. Your head goes down, so skip it if you have glaucoma, high blood pressure, osteoporosis, back or shoulder problems or dizziness, or are pregnant. Come up slowly, in two steps."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "clasp": {
+      "pose": {
+        "l_shoulder": {"flexion": -29, "abduction": -16, "rotation": 4},
+        "r_shoulder": {"flexion": -29, "abduction": -16, "rotation": 4},
+        "l_hip": {"abduction": 20},
+        "l_ankle": {"inversion": 20},
+        "r_hip": {"abduction": 20},
+        "r_ankle": {"inversion": 20}
+      },
+      "label": {"ko": "다리 벌리고 뒤로 깍지", "en": "Wide stance, hands clasped behind"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "r_wrist", "label": "hands_clasped"}
+        ]
+      }
+    },
+    "fold": {
+      "pose": {
+        "pelvis": {"flexion": 60},
+        "spine": {"flexion": 20},
+        "chest": {"flexion": 10},
+        "l_shoulder": {"flexion": -43, "abduction": -19, "rotation": 8},
+        "r_shoulder": {"flexion": -43, "abduction": -19, "rotation": 8},
+        "l_hip": {"flexion": 54, "abduction": 36, "rotation": 31},
+        "l_ankle": {"inversion": 20},
+        "r_hip": {"flexion": 54, "abduction": 36, "rotation": 31},
+        "r_ankle": {"inversion": 20}
+      },
+      "label": {"ko": "숙이고 팔 들기", "en": "Fold and lift the arms"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "r_wrist", "label": "hands_clasped"}
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "clasp"], "seconds": 3},
+    {"move": ["clasp", "fold"], "seconds": 4},
+    {"hold": "fold", "seconds": 15},
+    {"move": ["fold", "clasp"], "seconds": 4},
+    {"move": ["clasp", "neutral"], "seconds": 2}
+  ],
+  "sides": "none",
+  "repetitions": 1,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": [],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "forearm": {"ko": "팔꿈치를 쭉 펴세요.", "en": "Straighten your elbows."},
+    "hands_clasped": {"ko": "두 손은 깍지를 낀 채로 두세요.", "en": "Keep your hands clasped."},
+    "safety": {
+      "ko": "어지럽지 않게 손을 허리에 두고 천천히 올라오세요.",
+      "en": "Bring your hands to your hips and rise slowly so you don't get dizzy."
+    },
+    "start": {
+      "ko": "다리를 넓게 벌리고 등 뒤에서 깍지를 끼세요.",
+      "en": "Stand wide and clasp your hands behind your back."
+    },
+    "thigh": {"ko": "무릎은 잠그지 말고 살짝 풀어 주세요.", "en": "Don't lock your knees."},
+    "trunk": {
+      "ko": "허리를 펴고 엉덩이부터 접어 상체를 숙이세요.",
+      "en": "Keep your back long and hinge from the hips."
+    },
+    "upper_arm": {
+      "ko": "깍지 낀 팔을 등 위로 들어 올리세요. 끝까지 넘기지는 마세요.",
+      "en": "Lift your clasped arms up over your back, but not past upright."
+    }
+  },
+  "_source": "Deck E09 (slide 18, repeated as slide 19, stills e09_wide_fold_arms_up_a/b). R9 section 5 E09: stance 2.2 shoulder widths (authored), fold about 80-90 deg (79 authored), clasped arms lifted about 56 deg off the trunk line (T 50, ceiling 75; at most about 60 still counts as on target), elbows long; side or 3/4 view; head-down posture, gated behind a notice and placed last. Poses derived with pinned flat feet in research/library_check/pose_design.py."
+}

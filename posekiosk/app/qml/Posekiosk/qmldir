@@ -1,0 +1,31 @@
+module Posekiosk
+singleton Theme 1.0 Theme.qml
+singleton CursorHub 1.0 CursorHub.qml
+singleton MirrorMap 1.0 MirrorMap.qml
+KioskCanvas 1.0 KioskCanvas.qml
+MirrorView 1.0 MirrorView.qml
+ScoreRing 1.0 ScoreRing.qml
+HoldRing 1.0 HoldRing.qml
+PhaseBar 1.0 PhaseBar.qml
+CueBanner 1.0 CueBanner.qml
+FacingHint 1.0 FacingHint.qml
+VisibilityHint 1.0 VisibilityHint.qml
+HandCursor 1.0 HandCursor.qml
+DwellTile 1.0 DwellTile.qml
+ZoneMap 1.0 ZoneMap.qml
+PlayerBadge 1.0 PlayerBadge.qml
+TopBar 1.0 TopBar.qml
+StarRow 1.0 StarRow.qml
+Wordmark 1.0 Wordmark.qml
+PillButton 1.0 PillButton.qml
+Panel 1.0 Panel.qml
+Countdown 1.0 Countdown.qml
+Toast 1.0 Toast.qml
+Icon 1.0 Icon.qml
+ThemedText 1.0 ThemedText.qml
+DwellArea 1.0 DwellArea.qml
+RingArc 1.0 RingArc.qml
+ProgressOutline 1.0 ProgressOutline.qml
+Halo 1.0 Halo.qml
+Smoother 1.0 Smoother.qml
+ProgressBadge 1.0 ProgressBadge.qml

@@ -1,0 +1,435 @@
+{
+  "_note": "방문객 화면 문구 (한국어, 기본 언어). en.json 과 키가 정확히 같아야 합니다. {name} 은 값, {name|을} 은 받침에 맞는 조사를 붙입니다.",
+  "app": {
+    "wordmark": "POSEKIOSK",
+    "tagline": "AI 스트레칭 거울",
+    "brand": "POSEKIOSK",
+    "privacy_mark": "영상 저장 안 함",
+    "language_name": "한국어",
+    "other_language_name": "English",
+    "quit": "그만하기",
+    "back": "뒤로",
+    "loading": "준비하고 있어요"
+  },
+  "attract": {
+    "line": "가까이 오면 시작해요",
+    "sub": "거울 앞에 서면 AI 코치가 스트레칭을 함께해요",
+    "coach_caption": "따라 해 보세요",
+    "someone_there": "반가워요! 조금 더 가까이 와 볼까요?",
+    "hint": "카메라는 자세만 읽어요"
+  },
+  "approach": {
+    "title": "발자국 위에 서 주세요",
+    "sub": "바닥의 표시 안에 서면 시작할 수 있어요",
+    "step_back": "한 걸음 뒤로",
+    "step_forward": "한 걸음 앞으로",
+    "move_left": "왼쪽으로 조금",
+    "move_right": "오른쪽으로 조금",
+    "good": "좋아요, 바로 거기예요!",
+    "you": "나",
+    "zone": "체험 구역"
+  },
+  "join": {
+    "title": "손을 머리 위로 들면 시작!",
+    "sub": "한 손을 머리 위로 올리고 잠깐 멈춰요",
+    "hold": "그대로… 좋아요!",
+    "welcome": "반가워요, {name}!",
+    "second": "친구도 손을 들면 함께할 수 있어요",
+    "gesture_label": "손 들기"
+  },
+  "menu": {
+    "title": "무엇을 해 볼까요?",
+    "hint": "손을 올려 고르고 잠시 멈춰 주세요",
+    "course": {
+      "title": "스트레칭 코스",
+      "sub": "따라 하며 배우는 약 4분"
+    },
+    "duel": {
+      "title": "2인 대결",
+      "sub": "둘이서 자세 대결!",
+      "need_friend": "친구를 불러요",
+      "waiting": "친구가 손을 들면 시작해요 · {seconds}초"
+    },
+    "wall": {
+      "title": "포즈 월",
+      "sub": "다가오는 벽을 자세로 통과!"
+    },
+    "language": "English",
+    "players": "참가자 {count}명"
+  },
+  "notice": {
+    "title": "시작하기 전에",
+    "privacy": "영상은 저장하지 않아요 · 자세 점수만 기록해요",
+    "privacy_video": "영상 저장 안 함",
+    "privacy_score": "점수만 기록",
+    "privacy_anon": "이름 없이 익명",
+    "stand": "편하게 서서 팔을 내려 주세요",
+    "measuring": "몸에 맞춰 준비하고 있어요",
+    "done": "준비 완료!",
+    "too_close": "조금 가까워요 · 한 걸음 뒤로 가 주세요",
+    "too_far": "조금 멀어요 · 한 걸음 앞으로 와 주세요",
+    "not_visible": "온몸이 보이도록 서 주세요",
+    "caution": "아프면 바로 멈추고 편한 만큼만 해요"
+  },
+  "course": {
+    "title": "스트레칭 코스",
+    "step": "{index} / {count}",
+    "intro_label": "이번 동작",
+    "stretches": "{part} 스트레칭",
+    "region_line": {
+      "neck": "목 스트레칭",
+      "shoulders": "어깨 스트레칭",
+      "trunk": "몸통 스트레칭",
+      "hips": "골반 스트레칭",
+      "legs": "다리 스트레칭",
+      "balance": "균형 잡기 운동",
+      "full": "전신 스트레칭"
+    },
+    "ready": "준비…",
+    "go": "시작!",
+    "side_left": "이번엔 왼쪽",
+    "side_right": "이번엔 오른쪽",
+    "hold": "그대로 {seconds}초",
+    "hold_label": "버티기",
+    "reps": "{reps} / {total}회",
+    "score_label": "일치도",
+    "next": "다음 동작",
+    "great": "잘했어요!",
+    "good": "좋아요!",
+    "keep_going": "조금만 더!",
+    "nice_try": "좋은 시작이에요!",
+    "result_label": "이번 동작 기록",
+    "tip": "숨을 내쉬면서 천천히 늘여 보세요",
+    "facing_left": "왼쪽으로 살짝 돌아 주세요",
+    "facing_right": "오른쪽으로 살짝 돌아 주세요",
+    "facing_side": "옆으로 서면 더 잘 보여요",
+    "caution": "목과 허리는 무리하지 말아요",
+    "paused": "돌아오면 이어서 할게요",
+    "coach": "코치",
+    "follow": "코치를 따라 해요",
+    "next_up": "다음 · {name}",
+    "last": "마지막 동작이에요",
+    "last_done": "코스를 모두 마쳤어요!",
+    "best": "최고의 순간",
+    "tip_label": "한 가지 팁",
+    "sequence": "오늘의 코스"
+  },
+  "cue": {
+    "generic": "자세를 천천히 맞춰 봐요",
+    "verb": {
+      "raise": "{part|을} 조금 더 올려요",
+      "lower": "{part|을} 조금 낮춰요",
+      "left": "{part|을} 왼쪽으로 옮겨요",
+      "right": "{part|을} 오른쪽으로 옮겨요",
+      "forward": "{part|을} 앞으로 내밀어요",
+      "back": "{part|을} 뒤로 보내요",
+      "closer": "{part|을} 더 가까이 모아요",
+      "adjust": "{part|을} 맞춰 봐요"
+    },
+    "relation": {
+      "closer": "{a|을} {b} 쪽으로 더 가까이 가져가요",
+      "move_raise": "{a|을} 조금 더 올려요",
+      "move_lower": "{a|을} 조금 낮춰요",
+      "move_left": "{a|을} 왼쪽으로 옮겨요",
+      "move_right": "{a|을} 오른쪽으로 옮겨요",
+      "move_forward": "{a|을} 앞으로 내밀어요",
+      "move_back": "{a|을} 뒤로 보내요",
+      "generic": "손 위치를 맞춰 봐요"
+    },
+    "facing": {
+      "turn_left": "왼쪽으로 살짝 돌아 주세요",
+      "turn_right": "오른쪽으로 살짝 돌아 주세요",
+      "generic": "코치처럼 몸 방향을 맞춰 주세요"
+    },
+    "visibility": {
+      "cannot_see": "잘 안 보여요 · 한 걸음 뒤로 가 주세요",
+      "lost": "어디 갔나요? 거울 앞으로 와 주세요",
+      "step_back": "{distance}m 뒤로 가 주세요 · {element|이} 안 보여요",
+      "step_forward": "{distance}m 앞으로 와 주세요 · {element|이} 안 보여요",
+      "step_left": "왼쪽으로 {distance}m 옮겨 주세요 · {element|이} 안 보여요",
+      "step_right": "오른쪽으로 {distance}m 옮겨 주세요 · {element|이} 안 보여요",
+      "out_of_view": "{element|이} 화면 밖으로 나갔어요"
+    }
+  },
+  "part": {
+    "generic": "몸",
+    "segment": {
+      "l_upper_arm": "왼팔",
+      "l_forearm": "왼쪽 아래팔",
+      "r_upper_arm": "오른팔",
+      "r_forearm": "오른쪽 아래팔",
+      "l_thigh": "왼쪽 허벅지",
+      "l_shin": "왼쪽 종아리",
+      "r_thigh": "오른쪽 허벅지",
+      "r_shin": "오른쪽 종아리",
+      "trunk": "상체",
+      "shoulder_line": "어깨",
+      "pelvis_line": "골반",
+      "neck": "고개",
+      "ear_line": "머리",
+      "face": "얼굴",
+      "l_foot": "왼발",
+      "r_foot": "오른발",
+      "l_instep": "왼발",
+      "r_instep": "오른발",
+      "l_hand": "왼손",
+      "r_hand": "오른손"
+    },
+    "landmark": {
+      "l_wrist": "왼손",
+      "r_wrist": "오른손",
+      "l_elbow": "왼쪽 팔꿈치",
+      "r_elbow": "오른쪽 팔꿈치",
+      "l_knee": "왼쪽 무릎",
+      "r_knee": "오른쪽 무릎",
+      "l_hip": "왼쪽 골반",
+      "r_hip": "오른쪽 골반",
+      "hip_mid": "골반",
+      "l_ankle": "왼쪽 발목",
+      "r_ankle": "오른쪽 발목",
+      "ear_mid": "머리",
+      "l_shoulder": "왼쪽 어깨",
+      "r_shoulder": "오른쪽 어깨"
+    },
+    "region": {
+      "neck": "목",
+      "shoulders": "어깨",
+      "trunk": "몸통",
+      "hips": "골반",
+      "balance": "균형",
+      "legs": "다리",
+      "full": "전신"
+    }
+  },
+  "visibility": {
+    "title": "잘 안 보여요",
+    "step_back": "한 걸음 뒤로 가 주세요",
+    "step_forward": "한 걸음 앞으로 와 주세요",
+    "step_left": "왼쪽으로 한 걸음 옮겨 주세요",
+    "step_right": "오른쪽으로 한 걸음 옮겨 주세요",
+    "out_of_view": "화면 안으로 들어와 주세요",
+    "come_closer": "한 걸음 앞으로 와 주세요",
+    "turn": "몸을 화면 쪽으로 돌려 주세요",
+    "turn_front": "화면 쪽으로 몸을 돌려 주세요",
+    "move_center": "가운데로 와 주세요",
+    "arms": "팔이 화면 안에 들어오게 해 주세요",
+    "hands_visible": "두 손이 보이게 해 주세요",
+    "generic": "카메라 앞에 서 주세요"
+  },
+  "facing": {
+    "good": "좋아요, 그 방향 그대로!",
+    "turn_left_slight": "왼쪽으로 살짝 돌아 주세요",
+    "turn_left": "왼쪽으로 돌아 주세요",
+    "turn_right_slight": "오른쪽으로 살짝 돌아 주세요",
+    "turn_right": "오른쪽으로 돌아 주세요"
+  },
+  "brand": {
+    "name": "POSEKIOSK",
+    "tagline": "스트레칭 미러"
+  },
+  "score": {
+    "label": "일치도"
+  },
+  "hold": {
+    "label": "버티기"
+  },
+  "unit": {
+    "seconds": "초",
+    "reps": "회"
+  },
+  "countdown": {
+    "go": "시작!"
+  },
+  "player": {
+    "short": "P%1"
+  },
+  "duel": {
+    "title": "2인 대결",
+    "round": "라운드 {n} / {count}",
+    "get_ready": "같은 자세로 대결!",
+    "go": "시작!",
+    "player1": "P1",
+    "player2": "P2",
+    "round_win": "{name} 승!",
+    "tie": "무승부!",
+    "winner": "{name} 우승!",
+    "both_great": "둘 다 멋졌어요!",
+    "need_two": "두 사람이 필요해요",
+    "score": "{a} : {b}",
+    "same_pose": "이 자세로 대결해요"
+  },
+  "wall": {
+    "title": "포즈 월",
+    "get_ready": "벽의 구멍과 같은 자세를 만들어요",
+    "pass": "통과!",
+    "miss": "아쉬워요!",
+    "streak": "{n}연속!",
+    "lives": "남은 기회",
+    "score": "점수",
+    "speed_up": "더 빨라져요!",
+    "game_over": "게임 끝!",
+    "next_pose": "다가오는 벽의 자세"
+  },
+  "results": {
+    "title": "오늘의 기록",
+    "total": "종합 점수",
+    "stars": "별 {n}개",
+    "exercises": "동작별 기록",
+    "regions": "부위별 동작 점수",
+    "balance_even": "왼쪽과 오른쪽이 고르게 잘 늘어났어요",
+    "balance_left": "왼쪽이 조금 더 뻣뻣해요 · 왼쪽을 한 번 더 해 보세요",
+    "balance_right": "오른쪽이 조금 더 뻣뻣해요 · 오른쪽을 한 번 더 해 보세요",
+    "encourage": {
+      "high": "정말 유연해요! 오늘 몸이 가벼워졌을 거예요",
+      "mid": "좋아요! 매일 조금씩 하면 금방 늘어요",
+      "low": "시작이 반이에요! 다음엔 더 쉬워질 거예요"
+    },
+    "best_streak": "최고 연속 {n}",
+    "top5": "오늘의 TOP 5",
+    "winner": "우승",
+    "points": "{n}점",
+    "percent": "{n}%",
+    "duel_cheer": "멋진 대결이었어요! 서로 하이파이브!",
+    "wall_cheer": "몸이 가벼워졌죠? 다음엔 더 멀리 가 봐요!"
+  },
+  "survey": {
+    "title": "오늘 어땠나요?",
+    "hint": "손으로 별을 가리키고 잠시 멈춰 주세요",
+    "thanks": "소중한 의견 고마워요!",
+    "skip": "건너뛰기",
+    "star1": "별로예요",
+    "star2": "그저 그래요",
+    "star3": "괜찮아요",
+    "star4": "좋아요",
+    "star5": "최고예요!"
+  },
+  "goodbye": {
+    "title": "수고했어요!",
+    "sub": "물 한 잔 마시고, 또 만나요"
+  },
+  "offline": {
+    "title": "잠시 준비 중이에요",
+    "sub": "곧 다시 시작해요",
+    "detail": "AI 엔진에 다시 연결하는 중"
+  },
+  "nick": {
+    "format": "{adj} {animal}",
+    "adj": {
+      "0": "씩씩한",
+      "1": "반짝이는",
+      "2": "느긋한",
+      "3": "용감한",
+      "4": "상냥한",
+      "5": "날쌘",
+      "6": "유연한",
+      "7": "든든한",
+      "8": "명랑한",
+      "9": "차분한",
+      "10": "신나는",
+      "11": "똑똑한"
+    },
+    "animal": {
+      "0": "고양이",
+      "1": "수달",
+      "2": "펭귄",
+      "3": "여우",
+      "4": "판다",
+      "5": "돌고래",
+      "6": "다람쥐",
+      "7": "코알라",
+      "8": "부엉이",
+      "9": "사슴",
+      "10": "햄스터",
+      "11": "거북이"
+    }
+  },
+  "admin": {
+    "title": "관리자",
+    "pin": "PIN을 입력하세요",
+    "pin_wrong": "PIN이 맞지 않아요 · 남은 기회 {n}번",
+    "pin_locked": "{seconds}초 뒤에 다시 시도할 수 있어요",
+    "pin_change": "새 PIN을 정해 주세요",
+    "exit": "나가기",
+    "dashboard": "대시보드",
+    "camera": "카메라와 보정",
+    "zone": "체험 구역",
+    "library": "동작 라이브러리",
+    "studio": "포즈 스튜디오",
+    "courses": "코스",
+    "settings": "설정",
+    "data": "데이터와 보고서",
+    "diagnostics": "진단",
+    "start_kiosk": "키오스크 시작",
+    "stop_kiosk": "키오스크 정지",
+    "engine": "엔진",
+    "connected": "연결됨",
+    "disconnected": "연결 끊김",
+    "simulated": "시뮬레이션",
+    "fps": "{n} fps",
+    "latency": "지연 {n} ms",
+    "people": "화면 속 사람 {n}명"
+  },
+  "fit": {
+    "title": "이 화면에 맞춰 볼까요?",
+    "reason": {
+      "first": "이 화면에서 처음 시작해요. 키오스크를 어떻게 보여 줄지 골라 주세요.",
+      "changed": "지난번과 다른 화면이 연결되어 있어요. 키오스크를 어떻게 보여 줄지 골라 주세요.",
+      "always": "시작할 때마다 화면을 확인하도록 설정되어 있어요.",
+      "admin": "관리자 설정에서 연 화면 확인이에요.",
+      "forced": "이번 실행에서 화면 확인을 요청했어요."
+    },
+    "found": "찾은 화면",
+    "preview_window": "미리보기 창",
+    "resolution": "해상도",
+    "orientation": "방향",
+    "layout": "화면 배치",
+    "orient": {
+      "portrait": "세로",
+      "landscape": "가로"
+    },
+    "class": {
+      "tower": "타워",
+      "portrait": "세로형",
+      "landscape": "가로형",
+      "fixed": "타워 (고정)"
+    },
+    "windows_turned": "Windows가 이 화면을 {deg}° 돌려서 보여 주고 있어요",
+    "choose": "어떻게 맞출까요?",
+    "option": {
+      "auto": {
+        "title": "이 화면에 맞추기",
+        "desc": "필요하면 자동으로 돌리고, 화면 모양에 맞게 다시 배치해요"
+      },
+      "tower": {
+        "title": "타워 배치 그대로",
+        "desc": "1337 × 3840 배치를 그대로 쓰고, 남는 곳은 검은 여백으로 둬요"
+      },
+      "rotate_90": {
+        "title": "90° 돌리기",
+        "desc": "세로로 세운 패널을 Windows가 가로로 알릴 때 (시계 방향)"
+      },
+      "rotate_270": {
+        "title": "270° 돌리기",
+        "desc": "90°로 돌렸더니 거꾸로 보일 때 (반대로 설치된 패널)"
+      }
+    },
+    "recommended": "추천",
+    "pinned": "회전은 설정 display.rotation_deg에 따라 {deg}°로 고정되어 있어요",
+    "remember": "이 화면에서는 다음에도 이대로 하기",
+    "remember_on": "다음에 시작할 때는 묻지 않아요",
+    "remember_off": "이번에만 적용하고, 다음에 시작할 때 다시 물어봐요",
+    "confirm": "이대로 시작하기",
+    "countdown": "{seconds}초 뒤에 ‘{choice}’ 설정으로 시작해요",
+    "later": "관리자 화면 › 설정 › 화면에서 언제든 바꿀 수 있어요",
+    "keys": "↑↓ 고르기 · Enter 확인 · Esc 바로 시작 · R 기억 · L 언어",
+    "result": {
+      "fill": "화면을 가득 채워요",
+      "bars": "배치가 닿지 않는 곳은 검은 여백이에요",
+      "turned": "{deg}° 돌려서 표시"
+    },
+    "zone": {
+      "mirror": "거울",
+      "coach": "코치"
+    }
+  }
+}

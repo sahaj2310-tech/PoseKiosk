@@ -1,0 +1,69 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "standing_knee_hug",
+  "name": {"ko": "한 발로 서서 무릎 당기기", "en": "Standing knee hug"},
+  "category": "balance",
+  "difficulty": 3,
+  "about": {
+    "ko": "엉덩이(대둔근)와 허벅지 뒤쪽 윗부분을 늘리고, 한 발로 균형 잡기를 연습합니다. 흔들리면 발끝을 바닥에 살짝 대거나 손잡이를 잡아도 괜찮아요. 고관절 수술을 받았다면 무릎을 엉덩이 높이보다 낮게만 드세요.",
+    "en": "Stretches the buttock (gluteus maximus) and the top of the back of the thigh, and practises balance on one leg. If you wobble, touch your toes down or hold the rail. After a hip replacement, keep the knee below hip height."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "left": {
+      "pose": {
+        "l_shoulder": {"flexion": 45, "abduction": -4, "rotation": -2},
+        "r_shoulder": {"flexion": 42, "abduction": -26, "rotation": -10},
+        "l_hip": {"flexion": 110},
+        "l_knee": {"flexion": 115}
+      },
+      "label": {"ko": "왼쪽 무릎 당기기", "en": "Hug the left knee"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "l_knee", "label": "hands_on_shin"},
+          {"a": "r_wrist", "b": "l_knee", "label": "hands_on_shin"}
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "left"], "seconds": 3},
+    {"hold": "left", "seconds": 12},
+    {"move": ["left", "neutral"], "seconds": 2.5}
+  ],
+  "sides": "alternate",
+  "repetitions": 1,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": ["trunk"],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "hands_on_shin": {
+      "ko": "두 손으로 무릎 바로 아래 정강이를 감싸세요.",
+      "en": "Wrap both hands around the shin just below the knee."
+    },
+    "hold": {"ko": "서 있는 다리와 배에 힘을 주세요.", "en": "Tighten your standing leg and core."},
+    "safety": {
+      "ko": "흔들리면 발끝을 살짝 내려도 괜찮아요.",
+      "en": "If you wobble, it's fine to touch your toes down."
+    },
+    "start": {
+      "ko": "한쪽 무릎을 들어 두 손으로 정강이를 감싸세요.",
+      "en": "Lift one knee and wrap both hands around your shin."
+    },
+    "switch": {"ko": "천천히 내리고 반대쪽 무릎입니다.", "en": "Lower it slowly; now the other knee."},
+    "thigh": {"ko": "무릎을 가슴 쪽으로 지그시 당기세요.", "en": "Gently pull the knee toward your chest."},
+    "trunk": {"ko": "허리를 곧게 세우고 시선은 정면에 두세요.", "en": "Stand tall and look straight ahead."}
+  },
+  "_source": "Deck E10 (slide 20, stills e10_knee_hug_a/b). R9 section 5 E10 corrects the deck: the scored knee height is about 105 deg of hip flexion (110 authored, ceiling 135), not the instructor's 125-135; trunk upright; supported variant (toes down or rail) noted, and the runner's hold credit drains instead of resetting on a touch-down. Pose derived in research/library_check/pose_design.py."
+}

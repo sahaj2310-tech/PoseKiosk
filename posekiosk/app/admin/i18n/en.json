@@ -1,0 +1,830 @@
+{
+  "_comment": "Texts of the administrator area (package admin). Every key is admin.* and must also exist in ko.json. The admin.* keys of posekiosk/app/i18n/*.json (title, pin, exit ...) stay where they are; this file only adds keys that do not clash.",
+  "admin": {
+    "common": {
+      "on": "On",
+      "off": "Off",
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "close": "Close",
+      "back": "Back",
+      "next": "Next",
+      "refresh": "Refresh",
+      "hold_to_confirm": "Press and hold the button to go ahead",
+      "details": "Details",
+      "hide_details": "Hide details"
+    },
+    "unit": {
+      "s": " s"
+    },
+    "shell": {
+      "title": "Admin",
+      "lock": "Lock",
+      "exit": "Back to visitors",
+      "closing": "No activity: the admin area closes in {seconds} s",
+      "stay": "Keep working",
+      "engine_ok": "Engine connected",
+      "engine_sim": "Simulator connected",
+      "engine_off": "Engine not connected",
+      "window_kiosk": "Kiosk mode · full screen",
+      "window_normal": "Maintenance · ordinary window",
+      "window_preview": "Development preview window"
+    },
+    "nav": {
+      "dashboard": "Dashboard",
+      "camera": "Camera",
+      "zone": "Play zone",
+      "library": "Library",
+      "studio": "Pose Studio",
+      "courses": "Courses",
+      "settings": "Settings",
+      "data": "Data",
+      "diagnostics": "Diagnostics"
+    },
+    "pin": {
+      "title": "Unlock the admin area",
+      "title_new": "Choose a new PIN",
+      "title_confirm": "Confirm the new PIN",
+      "title_current": "Your current PIN",
+      "title_locked": "Locked for a moment",
+      "title_unavailable": "Admin functions unavailable",
+      "sub": "Enter the PIN and press OK",
+      "sub_new": "Use {min} to {max} digits. Easy numbers such as 1234 or 0000 are not allowed.",
+      "sub_confirm": "Enter the same PIN once more",
+      "sub_current": "Enter your current PIN before changing it",
+      "sub_locked": "A wrong PIN was entered several times. Please wait, then try again.",
+      "checking": "Checking…",
+      "step_current": "Current PIN",
+      "step_new": "New PIN",
+      "step_confirm": "Confirm",
+      "factory_hint": "First setup. Enter the initial PIN from the operator manual; you will then choose your own PIN.",
+      "enter_current": "Enter the PIN you use now",
+      "too_short": "A PIN has at least {n} digits",
+      "must_change": "The initial PIN must be changed. Please choose a new PIN.",
+      "choose_new": "Confirmed. Now enter the new PIN.",
+      "confirm_new": "Good. Enter the same PIN once more.",
+      "mismatch": "The two PINs differ. Please enter the new PIN again.",
+      "wrong": "Wrong PIN · {n} tries left",
+      "locked": "You can try again in {seconds} s",
+      "locked_note": "The wait continues after a restart",
+      "try_again": "You can enter the PIN again",
+      "changed": "PIN changed",
+      "changed_not_saved": "PIN changed but not saved: after a restart the old PIN applies again.",
+      "change_locked": "Too many wrong PINs: the PIN change was stopped (wait {seconds} s)",
+      "not_saved": "The new PIN cannot be stored. Please check the configuration file.",
+      "unavailable": "The configuration cannot be read, so no PIN can be checked. Please see the log.",
+      "back_to_visitors": "Back to visitors",
+      "problem": {
+        "not_digits": "Digits only, please",
+        "too_short": "At least {min} digits, please",
+        "too_long": "At most {max} digits, please",
+        "factory_pin": "The initial PIN cannot be used again",
+        "too_simple": "No repeated or consecutive digits, please",
+        "unchanged": "Please choose a PIN different from the current one"
+      },
+      "ok": "OK",
+      "backspace": "Delete"
+    },
+    "msg": {
+      "no_config": "The configuration could not be read, so nothing can be saved"
+    },
+    "mode": {
+      "course": "Stretching course",
+      "duel": "Duel",
+      "wall": "Pose Wall",
+      "game": "Game",
+      "quiz": "Quiz",
+      "unknown": "Other"
+    },
+    "stage": {
+      "capture_to_start": "Queue",
+      "decode": "Decode",
+      "detect": "Find people",
+      "pose": "Pose",
+      "post": "Post-process",
+      "runners": "Scoring",
+      "evaluate": "Scoring",
+      "publish": "Send",
+      "landmarks": "Body points"
+    },
+    "dash": {
+      "title": "Dashboard",
+      "subtitle": "How the kiosk is doing right now",
+      "subtitle_off": "The engine is not connected. See Diagnostics for the logs.",
+      "live": "Live picture",
+      "live_badge": "Live",
+      "people_n": "{n} in view",
+      "kiosk": "Kiosk operation",
+      "window_kiosk": "Full-screen kiosk mode: the window stays on top and visitors see no mouse pointer.",
+      "window_normal": "Maintenance mode: an ordinary window, so the desktop and other programs can be used.",
+      "window_preview": "Development preview window. Full screen is used on the real kiosk only.",
+      "paused_note": "While the admin area is open, the visitor experience is paused.",
+      "start_kiosk": "Start kiosk",
+      "stop_kiosk": "Stop kiosk mode",
+      "engine": "Engine",
+      "connected": "Connected",
+      "sim": "Simulator",
+      "offline": "Not connected",
+      "fps": "Processing rate",
+      "fps_target": "Target 15 fps or more",
+      "latency": "Processing time (p95)",
+      "latency_target": "Target 66 ms or less (15 fps)",
+      "camera_fps": "Camera",
+      "dropped": "{n} frames skipped",
+      "memory": "Engine memory",
+      "no_status": "No status is arriving from the engine",
+      "engine_off_note": "The engine is off or reconnecting",
+      "timing": "Frame processing time",
+      "timing_caption": "Time spent on one frame: median {ms} ms",
+      "fps_history": "Processing rate · last 2 minutes (line: 15 fps)",
+      "p95_history": "Response latency p95 · last 2 minutes (line: 100 ms)",
+      "people": "People",
+      "in_view": "In view",
+      "in_zone": "In the zone",
+      "engaged": "Playing",
+      "today": "Today",
+      "sessions": "Sessions",
+      "participants": "Participants",
+      "completed": "Completed",
+      "satisfaction": "Satisfaction",
+      "answers": "{n} answers",
+      "health": "Health log",
+      "health_empty": "Nothing recorded yet",
+      "timing_parts": "Inside pose estimation: {parts} (finding people runs only on the frames that search for people)",
+      "npu": {
+        "title": "Processors (NPU and graphics)",
+        "state": {
+          "active": "NPU working",
+          "lost": "Graphics took over",
+          "quarantined": "NPU paused",
+          "unused": "NPU not in use"
+        },
+        "detail": {
+          "active": "The AI processor (NPU) runs the pose networks. The graphics processor stands by and takes over within the same frame if the NPU stops answering.",
+          "lost_restart": "The NPU stopped answering at {time}. The graphics processor took over within the same frame, so visitors were not interrupted. The engine restarts by itself once nobody has been playing for 10 seconds, to get the NPU back (NPU failure {n} of the {max} allowed in 24 hours).",
+          "lost_quarantine": "The NPU stopped answering at {time}. The graphics processor took over within the same frame and keeps running. That was NPU failure {n} within 24 hours (limit {max}), so the engine does not restart for the NPU, and from its next start it leaves the NPU off for up to a day (pause).",
+          "lost_stay": "The NPU stopped answering at {time}. The graphics processor took over within the same frame and runs until the engine next starts (the automatic restart for the NPU is switched off: perception.npu_restart_on_loss).",
+          "quarantined": "The NPU failed {n} times within 24 hours (limit {max}), so the engine runs on the graphics processor only. Once the oldest failure is a day old, the NPU is used again.",
+          "unused": "No pose network runs on the NPU: the settings (perception.devices) do not ask for it, or it failed its start-up check (see below).",
+          "unused_restart": "The NPU pause is over: the engine restarts once nobody has been playing for 10 seconds and uses the NPU again."
+        }
+      },
+      "dev": {
+        "detector": "Finding people",
+        "pose": "Body points",
+        "crop": "Crops for the NPU",
+        "standby": "Standby (takes over)"
+      },
+      "reason": {
+        "npu_lost": "Why the NPU stopped: {detail}",
+        "npu_quarantined": "NPU paused after {n} failures in 24 hours, until {until}",
+        "npu_quarantined_other": "NPU paused: {detail}",
+        "npu_quarantine_over_restart": "NPU pause over: the engine restarts when the kiosk is idle and uses the NPU again",
+        "npu_quarantine_over_next_start": "NPU pause over: the NPU is used again from the next start of the engine",
+        "npu_selftest_failed_detector": "The person detector failed its start-up check on the NPU and runs on another processor",
+        "npu_selftest_failed_pose": "The body-point network failed its start-up check on the NPU and runs on another processor",
+        "npu_crop_unavailable_detector": "The crop step for the NPU could not be prepared, so the person detector does not use the NPU",
+        "npu_crop_unavailable_pose": "The crop step for the NPU could not be prepared, so the body-point network does not use the NPU"
+      }
+    },
+    "cam": {
+      "title": "Camera & calibration",
+      "subtitle": "Camera status, and fitting the camera's position and tilt to the floor",
+      "live": "Camera picture",
+      "show_grid": "Floor grid",
+      "grid_caption": "With a good calibration the grid lies flat on the real floor and the orange play zone matches the marks on it",
+      "calibrated": "Calibrated",
+      "nominal": "Defaults (not calibrated)",
+      "status": "Camera status",
+      "ok": "Working",
+      "not_ok": "Problem",
+      "device": "Device",
+      "mode": "Picture",
+      "rate": "Actual rate",
+      "repeats": "Repeated pictures",
+      "error": "Error",
+      "controls": "Camera settings",
+      "controls_caption": "Settings are saved and sent to the engine at once. If the engine cannot apply one, it takes effect at the next start.",
+      "rotation": "Rotation",
+      "power_line": "Anti-flicker (mains frequency)",
+      "exposure": "Exposure",
+      "exposure_auto": "Auto",
+      "exposure_lock": "Locked",
+      "backlight": "Backlight compensation",
+      "backlight_driver": "Camera default",
+      "backlight_now": "The camera's current value: {value}",
+      "modes": "Camera modes",
+      "modes_caption": "Resolutions and rates the camera offers. Choose one to try it first from now on.",
+      "mode_current": "In use",
+      "mode_preferred": "Preferred",
+      "mode_confirm": "Prefer the {mode} mode?",
+      "mode_confirm_body": "This is saved. If the engine cannot switch now, it tries this mode first from the next start.",
+      "mode_use": "Use this mode",
+      "no_modes": "The engine did not report the camera's modes",
+      "model": "Camera model",
+      "hfov": "Horizontal field of view",
+      "pitch": "Downward tilt",
+      "height": "Lens height",
+      "image": "Image size",
+      "msg": {
+        "applied": "Applied to the camera",
+        "saved_restart": "Saved. The engine could not apply it now; it takes effect at the next start.",
+        "exposure_saved": "Saved. Exposure lock takes effect when the camera is next opened.",
+        "not_applied": "The camera did not take this setting"
+      },
+      "calib_not_used": "The stored calibration is not in use. Please calibrate again.",
+      "devices": "Camera device",
+      "device_auto": "Automatic (picks the camera that works best)",
+      "mode_plain": "{w}×{h}, {fps} fps"
+    },
+    "calib": {
+      "title": "Camera calibration",
+      "intro": "The camera's height, tilt and field of view are worked out from people standing upright on the floor. Put marks on the floor at about {near} m and {far} m, and have one person stand on each in turn.",
+      "start": "Start calibration",
+      "starting": "Telling the engine to start calibrating",
+      "applying": "Working out the camera. One moment, please.",
+      "step_near": "Near mark",
+      "step_far": "Far mark",
+      "step_sides": "Sides",
+      "samples": "Poses collected",
+      "depth": "Distance spread",
+      "sides": "Side spread",
+      "need": "need",
+      "ready": "Enough has been collected: you can apply.",
+      "no_progress": "This engine does not report progress. Follow the steps, then press Apply.",
+      "known": "Known values (optional)",
+      "known_caption": "A tape-measured lens height, the lens's field of view or the standing person's height make the result more exact.",
+      "known_height": "Lens height",
+      "known_fov": "Horizontal field of view",
+      "known_stature": "Standing person's height",
+      "apply": "Apply",
+      "done": "Done",
+      "again": "Calibrate again",
+      "reset": "Reset calibration",
+      "reset_q": "Remove the camera calibration?",
+      "reset_body": "The engine returns to its default camera values. Scores and the play-zone check may become less accurate.",
+      "check_grid": "Check on the camera picture that the grid matches the floor.",
+      "msg": {
+        "reset": "Calibration reset"
+      },
+      "guide": {
+        "near": "One person stands on the near mark ({near} m), arms down and feet together, and keeps still for 2 seconds",
+        "far": "Now walk to the far mark ({far} m) and keep still in the same stance for 2 seconds",
+        "sides": "Good! If you can, also stand briefly at the left and right edges",
+        "ready": "That is enough. Press Apply, or keep moving to collect more"
+      },
+      "verdict": {
+        "good": "Calibration looks good",
+        "usable": "Usable, but please check",
+        "poor": "This calibration cannot be trusted",
+        "failed": "Calibration failed"
+      },
+      "note": {
+        "no_diagnostics": "The engine sent no diagnostics. Check the grid by eye.",
+        "not_converged": "The calculation did not converge. Please try again.",
+        "few_samples": "Only {n} usable poses. Stand still for longer and try again.",
+        "one_depth": "Everyone stood at about the same distance (distance ratio {ratio}). One person must stand near, then far.",
+        "one_depth_person": "No one was seen at clearly different distances (ratio {ratio}). Have the same person stand on both marks.",
+        "level_camera": "The camera is almost level, so standing people do not reveal the field of view. Please enter the lens's field of view.",
+        "fov_unknown": "The field of view could not be determined (±{sigma}°). Enter the lens's field of view or collect at more distances.",
+        "fov_loose": "The field of view is somewhat uncertain (±{sigma}°)",
+        "pitch_unknown": "The camera tilt could not be determined (±{sigma}°)",
+        "pitch_loose": "The camera tilt is somewhat uncertain (±{sigma}°)",
+        "ill_conditioned": "The measurements do not pin the camera down well. Vary where people stand.",
+        "poor_fit": "The people do not fit the camera model well ({times} times the expected noise). Someone may not have stood upright, or the camera is rotated.",
+        "scale_assumed": "Real-world size assumes an average height of 1.70 m. Enter the lens height or the person's height for exact distances.",
+        "not_identifiable": "The collected poses alone do not determine the camera.",
+        "residual": "Remaining error {px} px",
+        "all_good": "{n} poses fit the camera model well."
+      },
+      "num": {
+        "residual": "Remaining error",
+        "conditioning": "Condition number",
+        "depth_ratio": "Distance ratio",
+        "samples": "Poses used",
+        "sigma_fov": "Field of view error",
+        "sigma_pitch": "Tilt error"
+      },
+      "err": {
+        "not_collecting": "Start the calibration first",
+        "height_m": "Lens height must be between 0.3 and 4 m",
+        "hfov_deg": "Field of view must be between 20 and 170°",
+        "stature_m": "Height must be between 1.0 and 2.3 m",
+        "start": "The engine could not start calibrating",
+        "apply": "The camera could not be worked out",
+        "reset": "The calibration could not be reset"
+      },
+      "eg": "e.g. {v}",
+      "details": "Details"
+    },
+    "zone": {
+      "title": "Play zone",
+      "subtitle": "Only people standing inside this floor rectangle take part. Drag it into place, then apply.",
+      "map": "Floor map",
+      "map_caption": "Drag an edge or a corner to resize, the middle to move. Arrow keys move it too (Shift: edges).",
+      "kiosk": "Kiosk",
+      "mirrored_note": "Shown like a mirror",
+      "legend_player": "Player",
+      "legend_person": "Passer-by",
+      "legend_inside": "Inside the new zone",
+      "presets": "Presets",
+      "preset_one": "One player",
+      "preset_one_sub": "1.4 m wide · 1.6–3.0 m away",
+      "preset_two": "Two players",
+      "preset_two_sub": "2.6 m wide · 1.8–3.4 m away, for the duel",
+      "numbers": "Dimensions",
+      "width": "Width",
+      "depth": "Depth",
+      "distance": "Distance from the kiosk",
+      "lateral": "From the middle: left / right",
+      "lateral_note": "as the visitor sees it",
+      "unsaved": "Not applied yet",
+      "on_camera": "The zone seen by the camera",
+      "on_camera_caption": "The orange line is the zone on the real floor. It is exact once the camera is calibrated.",
+      "revert": "Revert",
+      "apply": "Apply",
+      "issue": {
+        "invalid": "The values are not valid",
+        "x_limit": "Sides must stay within 5 m of the middle",
+        "d_limit": "Distances must be between 0.3 and 10 m",
+        "too_narrow": "Too narrow (0.6 m at least)",
+        "too_shallow": "Too shallow (0.5 m at least)"
+      },
+      "warn": {
+        "outside_view": "The front corners of the zone are outside the camera's view",
+        "too_near": "Closer than 1 m, a whole body may not fit in the picture",
+        "very_wide": "A very wide zone may count passers-by as players"
+      },
+      "msg": {
+        "applied": "Play zone applied",
+        "saved_only": "Saved. The engine gets it when it is connected again.",
+        "invalid": "The zone has a problem and cannot be applied",
+        "refused": "The configuration refused it: {detail}"
+      }
+    },
+    "cat": {
+      "neck": "Neck",
+      "shoulder": "Shoulders",
+      "trunk": "Trunk",
+      "hip": "Hips",
+      "leg": "Legs",
+      "balance": "Balance",
+      "full": "Whole body"
+    },
+    "lib": {
+      "title": "Exercise library",
+      "subtitle": "{n} built-in and custom exercises",
+      "new": "New exercise",
+      "preview_keys": "{start} → {goal}",
+      "f_all": "All",
+      "f_builtin": "Built-in",
+      "f_custom": "Custom",
+      "f_problems": "Check",
+      "f_disabled": "Off",
+      "loading": "Reading the library",
+      "empty": "No exercises to show",
+      "builtin": "Built-in",
+      "custom": "Custom",
+      "role_course": "course",
+      "role_duel": "duel",
+      "role_wall": "Pose Wall",
+      "legs_n": "{n} steps",
+      "hold_s": "{n} s hold",
+      "facing": {
+        "auto": "Facing: auto",
+        "front": "Front",
+        "left": "Left side",
+        "right": "Right side",
+        "back": "Back",
+        "any": "Any direction"
+      },
+      "sides": {
+        "none": "One side",
+        "alternate": "Left and right in turn",
+        "left_then_right": "Left, then right"
+      },
+      "check": "Check with this camera",
+      "check_ok": "No problems · recommended facing {deg}°",
+      "check_warn": "{n} things to check · recommended facing {deg}°",
+      "check_failed": "Could not check:",
+      "open_studio": "Open in Pose Studio",
+      "duplicate": "Duplicate",
+      "delete": "Delete",
+      "delete_q": "Delete the exercise “{name}”?",
+      "delete_body": "It is also removed from the courses and the duel / Pose Wall lists. The file moves to the library's .trash folder and can be restored.",
+      "delete_body_replaces": "Deleting this edited file brings back the original built-in exercise. The file moves to the .trash folder.",
+      "copy_suffix": " (copy)",
+      "no_studio_note": "The Pose Studio is not installed yet",
+      "msg": {
+        "enabled": "Shown to visitors again",
+        "disabled": "No longer shown to visitors",
+        "duplicated": "Duplicated as {id}",
+        "deleted": "Deleted {id}",
+        "failed": "Not possible: {detail}",
+        "no_studio": "The Pose Studio cannot be opened"
+      },
+      "start_pose": "Start pose",
+      "goal_pose": "Goal pose"
+    },
+    "courses": {
+      "title": "Courses",
+      "subtitle": "Course order and rests, and the exercises of the duel and the Pose Wall",
+      "subtitle_dirty": "There are changes. Save them to use them on the kiosk.",
+      "list": "Courses",
+      "add": "Add course",
+      "default_name": "Basic stretch",
+      "new_name": "New course {n}",
+      "unnamed": "Unnamed course",
+      "count": "{n} exercises",
+      "default": "Default course",
+      "edit": "Edit course",
+      "make_default": "Make default",
+      "remove": "Delete course",
+      "remove_q": "Delete the course “{name}”?",
+      "remove_body": "The order of this course is lost. The exercises themselves stay in the library.",
+      "name_ko": "Name (Korean)",
+      "name_en": "Name (English)",
+      "sequence": "Order and rests",
+      "unknown": "Not in the library",
+      "skipped": "Switched off: skipped",
+      "empty": "Tap an exercise below to add it",
+      "add_exercise": "Add an exercise",
+      "pools": "Duel & Pose Wall exercises",
+      "pools_caption": "Exercises that read well from the front suit best",
+      "pool_duel": "Duel",
+      "pool_wall": "Pose Wall",
+      "checks": "Checks",
+      "all_good": "No problems",
+      "save": "Save",
+      "revert": "Revert",
+      "source": {
+        "user": "Using the courses.json saved by an administrator",
+        "builtin": "Using the built-in courses.json. Saving creates the administrator's own file.",
+        "derived": "Started from the lists the engine announced. Saving creates courses.json.",
+        "new": "A new list"
+      },
+      "issue": {
+        "no_course": "There is no course",
+        "empty_course": "The course “{course}” is empty",
+        "unknown_exercise": "{exercise} in “{course}” is not in the library",
+        "disabled_in_course": "{exercise} in “{course}” is switched off and skipped",
+        "default_empty": "The default course has no exercise switched on",
+        "duel_small": "{n} duel exercises ({need} needed)",
+        "wall_small": "{n} Pose Wall exercises ({need} or more recommended)",
+        "not_front": "{exercise} may be hard to see from the front"
+      },
+      "msg": {
+        "saved": "Saved, and the engine reloaded the library",
+        "saved_only": "Saved. The engine reads it when it is connected again.",
+        "invalid": "Some problems must be fixed before saving",
+        "failed": "Could not save: {detail}"
+      },
+      "hold_scale": "hold ×{x}",
+      "reps": "{n}×",
+      "gated": "needs a notice",
+      "rest": "Rest",
+      "rest_auto": "default"
+    },
+    "set": {
+      "title": "Settings",
+      "subtitle": "Changes are saved at once. The visitor experience changes from the next session.",
+      "unavailable": "The configuration could not be read, so nothing can be changed",
+      "group": {
+        "language": "Language & sound",
+        "difficulty": "Difficulty",
+        "flow": "Visitor flow",
+        "admin": "Administrator",
+        "display": "Display",
+        "perception": "Pose recognition"
+      },
+      "lang": {
+        "ko": "한국어",
+        "en": "English"
+      },
+      "relaxed": "Relaxed",
+      "strict": "Strict",
+      "reset": "Back to default ({value})",
+      "msg": {
+        "saved": "Saved"
+      },
+      "err": {
+        "unknown": "Unknown setting",
+        "locked": "This setting cannot be changed while the kiosk is running",
+        "invalid": "Value not accepted",
+        "not_saved": "In effect, but not written to the file"
+      },
+      "pin": {
+        "label": "Administrator PIN",
+        "desc": "4 to 12 digits. Wrong PINs lock the entry for longer and longer.",
+        "change": "Change PIN"
+      },
+      "app_default_language": {
+        "label": "Default language",
+        "desc": "The language a new visitor sees first. Visitors can switch at any time."
+      },
+      "audio_effects": {
+        "label": "Sound effects",
+        "desc": "Selection, countdown and success sounds"
+      },
+      "audio_speech": {
+        "label": "Spoken guidance",
+        "desc": "Reads the coaching cues aloud where a voice is installed"
+      },
+      "audio_music": {
+        "label": "Background music",
+        "desc": "Quiet music during the experience"
+      },
+      "audio_volume_master": {
+        "label": "Overall volume",
+        "desc": "Applies to effects, speech and music together"
+      },
+      "scoring_difficulty_scale": {
+        "label": "Scoring strictness",
+        "desc": "Further right asks for a more exact pose. The default is ×1.0."
+      },
+      "scoring_hold_scale": {
+        "label": "Hold time multiplier",
+        "desc": "Multiplies every exercise's hold times. Lower it at busy events."
+      },
+      "content_hold_seconds_override": {
+        "label": "Fixed hold time",
+        "desc": "When on, every hold lasts this long (wins over the multiplier)"
+      },
+      "scoring_adapt_range": {
+        "label": "Targets fitted to the body",
+        "desc": "Adjusts targets a little to the range a visitor reaches comfortably"
+      },
+      "app_idle_timeout_s": {
+        "label": "Back to the start after",
+        "desc": "With nobody there or no activity, the kiosk returns to the start screen after this time"
+      },
+      "app_survey_enabled": {
+        "label": "Satisfaction question",
+        "desc": "Asks for 1 to 5 stars after a session (the satisfaction KPI)"
+      },
+      "content_duel_rounds": {
+        "label": "Duel rounds",
+        "desc": "Number of rounds in a two-player duel"
+      },
+      "privacy_notice_required": {
+        "label": "Privacy notice",
+        "desc": "Shows that no video is stored before a session"
+      },
+      "app_admin_idle_timeout_s": {
+        "label": "Admin area closes after",
+        "desc": "The admin area closes after this long without any input. With unsaved changes in the Pose Studio it waits at least 10 minutes and keeps a recovery copy when it closes"
+      },
+      "privacy_off_q": "Turn off the visitors' privacy notice?",
+      "privacy_off_body": "Visitors will no longer see the 'no video is stored' notice before they start. In a public space, keep it on.",
+      "privacy_off": "Turn off",
+      "display_contrast": {
+        "label": "Screen contrast",
+        "desc": "High: brighter text and edges, opaque panels. Good for bright rooms and low vision. Applies at once"
+      },
+      "contrast": {
+        "normal": "Normal",
+        "high": "High"
+      },
+      "display_fit_mode": {
+        "label": "Screen fit",
+        "desc": "Fit: turns and re-arranges the interface for this screen (recommended). Tower: the 1337 × 3840 layout with black bars. 90° / 270°: for a portrait panel that Windows reports unrotated. Applies at once"
+      },
+      "fit_mode": {
+        "auto": "Fit",
+        "tower": "Tower",
+        "rotate_90": "90°",
+        "rotate_270": "270°"
+      },
+      "display_fit_prompt": {
+        "label": "Screen check at start",
+        "desc": "On change: asks on the first start and whenever a different screen is connected (recommended). Always: at every start. Never: uses the saved fit without asking. The question moves on by itself after a short countdown"
+      },
+      "fit_prompt": {
+        "on_change": "On change",
+        "always": "Always",
+        "never": "Never"
+      },
+      "fit_check": {
+        "label": "Screen check",
+        "desc": "Shows the start-up screen check now: which screen is connected and how the kiosk fits it",
+        "button": "Check now",
+        "screen": "Connected: {name} · {w} × {h}"
+      },
+      "perception_model_size": {
+        "label": "Pose model",
+        "desc": "Accurate: the most precise, uses more of the NPU. Standard: balanced. Light: for weak PCs. Takes effect when the engine restarts"
+      },
+      "model": {
+        "lite": "Light",
+        "full": "Standard",
+        "heavy": "Accurate",
+        "in_use": "In use: {name}",
+        "in_use_unknown": "The model in use is shown once the engine is connected",
+        "pending": "Saved: {name} · used after the engine restarts",
+        "restart": "Restart engine",
+        "restart_q": "Restart the engine now to use the new model?",
+        "restart_body": "The model “{name}” is used once the engine restarts. Restarting now shows “Getting ready” to visitors for a short while; the kiosk restarts with it and the admin area closes. Choose Later to use it from the next start.",
+        "restart_now": "Restart now",
+        "later": "Later",
+        "restarting": "Restarting the engine",
+        "restart_failed": "The engine could not be asked to restart"
+      }
+    },
+    "data": {
+      "title": "Data & reports",
+      "subtitle": "Compare with the company's KPI targets, export or remove records",
+      "range": "Period",
+      "range_all": "All records",
+      "r_today": "Today",
+      "r_week": "7 days",
+      "r_month": "30 days",
+      "r_all": "All",
+      "r_custom": "Custom",
+      "apply_range": "Apply",
+      "updated": "updated {time}",
+      "loading": "Calculating the report",
+      "no_kpis": "No report yet",
+      "kpi": {
+        "throughput_fps": "Throughput",
+        "joint_accuracy": "Joint recognition accuracy",
+        "latency_ms": "Response latency",
+        "simultaneous_people": "Simultaneous people",
+        "satisfaction": "User satisfaction"
+      },
+      "status": {
+        "pass": "Met",
+        "fail": "Not met",
+        "insufficient": "Not enough data",
+        "on_site": "Measure on site"
+      },
+      "target": "Target {cmp} {value} {unit}",
+      "basis": {
+        "throughput_fps": "Median of {n} five-second windows with someone in view (the 1 % low must also reach 10 fps)",
+        "joint_accuracy": "Field validation measurement (kiosk logs cannot tell) · sample {n}",
+        "latency_ms": "95th percentile from frame arrival to display · {n} windows",
+        "simultaneous_people": "Most participants in one session · {n} sessions",
+        "satisfaction": "Mean of the star ratings after a session · {n} answers (10 needed)"
+      },
+      "visits": "Visits",
+      "mean_duration": "Average visit",
+      "survey_bars": "Star ratings",
+      "export": "Export",
+      "export_caption": "Saves every table of the period as CSV (opens in Excel) and the KPI report as Markdown. No video.",
+      "export_now": "Export CSV and report",
+      "export_done": "Saved {files} files, {rows} rows",
+      "export_partial": "There were some problems ({files} files)",
+      "open_folder": "Open folder",
+      "folder_note": "In kiosk mode the folder opens behind the kiosk. Stop kiosk mode on the dashboard for a moment.",
+      "purge": "Remove records",
+      "purge_caption": "Records are kept for {days} days automatically. Removed records cannot be restored.",
+      "purge_older": "Remove old visit records",
+      "days": "{n} days",
+      "purge_now": "Remove",
+      "purge_q": "Remove visit records older than {n} days?",
+      "purge_body": "Sessions, attempts and surveys of that period and old export folders are removed. This cannot be undone.",
+      "wipe": "Remove all visitor records",
+      "wipe_q": "Remove all visitor records?",
+      "wipe_body": "All sessions, participants, attempts, surveys, events and exported files are removed. Performance and health records stay. This cannot be undone.",
+      "table": {
+        "session": "Sessions",
+        "attempt": "Attempts",
+        "survey": "Surveys",
+        "perf_sample": "Perf windows"
+      },
+      "err": {
+        "date_format": "Please write dates as 2026-11-14",
+        "date_order": "The end date is before the start date",
+        "no_store": "The database cannot be opened",
+        "report": "The report could not be calculated"
+      },
+      "msg": {
+        "exported": "Export finished · {n} files",
+        "export_problem": "The export had some problems",
+        "no_folder": "The folder cannot be opened",
+        "purged": "Removed {n} rows",
+        "purge_failed": "Could not remove",
+        "wall_exported": "Pose Wall board saved · {n} runs",
+        "wall_export_failed": "The Pose Wall board could not be saved",
+        "wall_reset": "Today's Pose Wall board is cleared",
+        "wall_reset_unsaved": "The board is cleared, but the reset could not be recorded: it returns after a restart"
+      },
+      "unit_people": "people",
+      "wall": {
+        "title": "Pose Wall board",
+        "caption": "Today's top five, as visitors see it. The board comes from the visit records; a reset clears today's board and keeps the records.",
+        "runs_today": "{n} runs on today's board",
+        "empty": "No Pose Wall runs on today's board yet",
+        "rank": "{n}",
+        "points": "{n} pts",
+        "export": "Export board CSV",
+        "export_caption": "Every Pose Wall run of the period with its place on that day's board (anonymous nicknames only).",
+        "exported": "Saved {rows} runs",
+        "reset": "Reset today's board",
+        "reset_q": "Reset today's Pose Wall board?",
+        "reset_body": "Today's top five starts empty again. The runs stay in the visit records and the reports."
+      },
+      "sec": {
+        "kpi": "KPI",
+        "visits": "Visits & export",
+        "purge": "Delete records",
+        "wall": "Pose Wall"
+      },
+      "kpi_protocol": "The kiosk cannot measure this by itself; it is measured on site · how: docs/KPI_PROTOCOL.md"
+    },
+    "diag": {
+      "title": "Diagnostics",
+      "subtitle": "Devices, logs, camera details, test recording and exit",
+      "record": "Test session recording",
+      "rec": "REC",
+      "privacy_title": "Privacy",
+      "privacy_body": "While recording, the poses of everyone in front of the camera are written to a file. Record only for a test, tell the people around, and stop as soon as you are done. Leaving the admin area stops it automatically.",
+      "frames": "Include camera video",
+      "frames_allowed": "Video storage is allowed in the configuration. With video, faces are stored too.",
+      "frames_blocked": "Video storage is blocked. Only pose data is stored.",
+      "record_start": "Start recording",
+      "record_stop": "Stop recording",
+      "record_q": "Start a test recording?",
+      "record_body": "The pose data (no video) of everyone in front of the camera is stored. Recording stops by itself after 10 minutes at most.",
+      "record_body_frames": "Pose data and camera video are stored. Make sure the people filmed know. Recording stops by itself after 10 minutes at most.",
+      "recording_to": "Saving to: {path}",
+      "recorded_to": "Recorded {s} s · {path}",
+      "record_unsupported": "This engine cannot record.",
+      "devices": "Pose devices",
+      "variant": "Model {v}",
+      "fused": "Fused",
+      "selftests": "Self-tests",
+      "cache": "cache",
+      "max_err": "max error {e}",
+      "no_pose": "The engine did not report its devices",
+      "engine_log": "Engine log",
+      "app_log": "Application log",
+      "log_empty": "No log lines",
+      "camera": "Camera details",
+      "camera_none": "No camera details yet",
+      "system": "System",
+      "ping": "Check engine response",
+      "ping_ms": "Round trip {ms} ms",
+      "ping_failed": "No answer",
+      "store": "Database",
+      "store_rows": "{n} rows written",
+      "store_state": {
+        "idle": "Idle",
+        "open": "Open",
+        "closed": "Closed",
+        "locked": "Locked (retrying)",
+        "unavailable": "Unavailable"
+      },
+      "sys": {
+        "python": "Python",
+        "qt": "Qt",
+        "os": "Operating system",
+        "protocol": "Engine protocol"
+      },
+      "path": {
+        "data_root": "Data folder",
+        "config_file": "Settings file",
+        "database_file": "Database file",
+        "log_dir": "Log folder",
+        "user_library_dir": "Custom exercise folder",
+        "recordings_dir": "Recordings folder",
+        "exports_dir": "Exports folder"
+      },
+      "cam": {
+        "ok": "Status",
+        "ok_yes": "Working",
+        "ok_no": "Problem",
+        "none": "None",
+        "device": "Device",
+        "mode": "Mode",
+        "fps": "Actual rate",
+        "frames": "Frames received",
+        "repeats_ratio": "Repeated frames",
+        "reconnects": "Reconnects",
+        "delay_ms": "Delay",
+        "rotation_deg": "Rotation",
+        "exposure_locked": "Exposure locked",
+        "controls": "Controls",
+        "devices": "Cameras found",
+        "modes": "Supported modes",
+        "error": "Last error"
+      },
+      "exit": "Exit to desktop",
+      "exit_caption": "Quits the application cleanly (exit code 0): the supervisor does not restart the kiosk. To start again, restart the PC or launch the kiosk by hand.",
+      "exit_now": "Exit to desktop",
+      "exit_q": "Turn the kiosk off and go to the desktop?",
+      "exit_body": "Visitors can no longer use the kiosk. It stays off until someone starts it again.",
+      "msg": {
+        "recording": "Recording. Please remember to stop it.",
+        "record_failed": "Recording could not start",
+        "recorded": "Recording stopped"
+      }
+    },
+    "drafts": {
+      "title": "Save changes?",
+      "body": "Your changes to {pages} are not saved yet. Save them or discard them?",
+      "save": "Save",
+      "discard": "Discard",
+      "badge": "Not saved"
+    }
+  }
+}

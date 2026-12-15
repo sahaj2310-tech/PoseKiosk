@@ -1,0 +1,830 @@
+{
+  "_comment": "관리자 화면(패키지 admin)의 문구. 키는 모두 admin.* 이며 en.json 과 같은 키를 가져야 합니다. posekiosk/app/i18n/*.json 의 admin.* 키(title, pin, exit ...)는 그대로 두고 겹치지 않는 키만 씁니다.",
+  "admin": {
+    "common": {
+      "on": "켜짐",
+      "off": "꺼짐",
+      "cancel": "취소",
+      "confirm": "확인",
+      "close": "닫기",
+      "back": "이전",
+      "next": "다음",
+      "refresh": "새로고침",
+      "hold_to_confirm": "버튼을 꾹 누르고 있으면 실행돼요",
+      "details": "자세히",
+      "hide_details": "접기"
+    },
+    "unit": {
+      "s": "초"
+    },
+    "shell": {
+      "title": "관리자",
+      "lock": "잠금",
+      "exit": "방문객 화면으로",
+      "closing": "움직임이 없어 {seconds}초 뒤에 관리자 화면이 닫혀요",
+      "stay": "계속 쓰기",
+      "engine_ok": "엔진 연결됨",
+      "engine_sim": "시뮬레이터 연결됨",
+      "engine_off": "엔진 연결 안 됨",
+      "window_kiosk": "키오스크 모드 · 전체 화면",
+      "window_normal": "점검 모드 · 일반 창",
+      "window_preview": "개발용 미리보기 창"
+    },
+    "nav": {
+      "dashboard": "대시보드",
+      "camera": "카메라·보정",
+      "zone": "체험 구역",
+      "library": "라이브러리",
+      "studio": "포즈 스튜디오",
+      "courses": "코스",
+      "settings": "설정",
+      "data": "데이터·보고서",
+      "diagnostics": "진단"
+    },
+    "pin": {
+      "title": "관리자 잠금 해제",
+      "title_new": "새 PIN 정하기",
+      "title_confirm": "새 PIN 확인",
+      "title_current": "지금 PIN 확인",
+      "title_locked": "잠시 잠겼어요",
+      "title_unavailable": "관리자 기능을 쓸 수 없어요",
+      "sub": "PIN을 입력하고 확인을 누르세요",
+      "sub_new": "숫자 {min}~{max}자리로 정해 주세요. 1234나 0000처럼 쉬운 번호는 쓸 수 없어요.",
+      "sub_confirm": "같은 PIN을 한 번 더 입력하세요",
+      "sub_current": "PIN을 바꾸기 전에 지금 PIN을 입력하세요",
+      "sub_locked": "잘못된 PIN이 여러 번 입력되었어요. 기다린 뒤 다시 시도하세요.",
+      "checking": "확인하고 있어요…",
+      "step_current": "지금 PIN",
+      "step_new": "새 PIN",
+      "step_confirm": "확인",
+      "factory_hint": "처음 설정이에요. 운영 매뉴얼에 적힌 초기 PIN을 입력하면 새 PIN을 정하게 돼요.",
+      "enter_current": "지금 쓰는 PIN을 입력하세요",
+      "too_short": "PIN은 {n}자리 이상이에요",
+      "must_change": "초기 PIN은 바꿔야 해요. 새 PIN을 정해 주세요.",
+      "choose_new": "확인됐어요. 이제 새 PIN을 입력하세요.",
+      "confirm_new": "좋아요. 같은 PIN을 한 번 더 입력하세요.",
+      "mismatch": "두 PIN이 달라요. 새 PIN부터 다시 입력하세요.",
+      "wrong": "PIN이 맞지 않아요 · 남은 기회 {n}번",
+      "locked": "{seconds}초 뒤에 다시 시도할 수 있어요",
+      "locked_note": "재시작해도 대기 시간은 그대로예요",
+      "try_again": "다시 입력할 수 있어요",
+      "changed": "PIN을 바꿨어요",
+      "changed_not_saved": "PIN을 바꿨지만 저장하지 못했어요. 재시작하면 이전 PIN으로 돌아가요.",
+      "change_locked": "잘못된 PIN이 많아 PIN 변경을 멈췄어요 ({seconds}초 대기)",
+      "not_saved": "새 PIN을 저장할 수 없어요. 설정 파일을 확인하세요.",
+      "unavailable": "설정을 읽을 수 없어 PIN을 확인할 수 없어요. 로그를 확인하세요.",
+      "back_to_visitors": "방문객 화면으로",
+      "problem": {
+        "not_digits": "숫자만 쓸 수 있어요",
+        "too_short": "{min}자리 이상이어야 해요",
+        "too_long": "{max}자리까지만 쓸 수 있어요",
+        "factory_pin": "초기 PIN은 다시 쓸 수 없어요",
+        "too_simple": "같은 숫자나 연속된 숫자는 쓸 수 없어요",
+        "unchanged": "지금 PIN과 다른 번호로 정해 주세요"
+      },
+      "ok": "확인",
+      "backspace": "지우기"
+    },
+    "msg": {
+      "no_config": "설정을 읽지 못해 저장할 수 없어요"
+    },
+    "mode": {
+      "course": "스트레칭 코스",
+      "duel": "2인 대결",
+      "wall": "포즈 월",
+      "game": "게임",
+      "quiz": "퀴즈",
+      "unknown": "기타"
+    },
+    "stage": {
+      "capture_to_start": "대기",
+      "decode": "디코딩",
+      "detect": "사람 찾기",
+      "pose": "자세 추정",
+      "post": "후처리",
+      "runners": "채점",
+      "evaluate": "채점",
+      "publish": "전송",
+      "landmarks": "관절점"
+    },
+    "dash": {
+      "title": "대시보드",
+      "subtitle": "키오스크가 지금 어떻게 돌아가는지 한눈에 봐요",
+      "subtitle_off": "엔진과 연결되지 않았어요. 진단 화면에서 로그를 확인하세요.",
+      "live": "실시간 화면",
+      "live_badge": "실시간",
+      "people_n": "{n}명",
+      "kiosk": "키오스크 운영",
+      "window_kiosk": "전체 화면 키오스크 모드예요. 창이 맨 앞에 있고 방문객에게는 마우스가 보이지 않아요.",
+      "window_normal": "점검 모드예요. 일반 창이라 바탕화면과 다른 프로그램을 쓸 수 있어요.",
+      "window_preview": "개발용 미리보기 창이에요. 전체 화면 전환은 실제 키오스크에서만 해요.",
+      "paused_note": "관리자 화면이 열려 있는 동안 방문객 체험은 멈춰 있어요.",
+      "start_kiosk": "키오스크 시작",
+      "stop_kiosk": "키오스크 모드 정지",
+      "engine": "엔진 상태",
+      "connected": "연결됨",
+      "sim": "시뮬레이터",
+      "offline": "연결 안 됨",
+      "fps": "처리 속도",
+      "fps_target": "목표 15 fps 이상",
+      "latency": "처리 시간 (p95)",
+      "latency_target": "목표 66 ms 이하 (15 fps)",
+      "camera_fps": "카메라",
+      "dropped": "건너뛴 프레임 {n}",
+      "memory": "엔진 메모리",
+      "no_status": "엔진 상태 정보가 들어오지 않아요",
+      "engine_off_note": "엔진이 꺼져 있거나 다시 연결하는 중이에요",
+      "timing": "프레임 처리 시간",
+      "timing_caption": "한 프레임에 걸리는 시간: 중앙값 {ms} ms",
+      "fps_history": "처리 속도 · 최근 2분 (선: 15 fps)",
+      "p95_history": "응답 지연 p95 · 최근 2분 (선: 100 ms)",
+      "people": "사람",
+      "in_view": "화면 안",
+      "in_zone": "체험 구역 안",
+      "engaged": "참여 중",
+      "today": "오늘",
+      "sessions": "세션",
+      "participants": "참여자",
+      "completed": "끝까지 완료",
+      "satisfaction": "만족도",
+      "answers": "응답 {n}개",
+      "health": "상태 기록",
+      "health_empty": "아직 기록이 없어요",
+      "timing_parts": "자세 추정 안에 포함: {parts} (사람 찾기는 사람을 찾는 프레임에서만 돌아요)",
+      "npu": {
+        "title": "프로세서 (NPU와 그래픽)",
+        "state": {
+          "active": "NPU 정상",
+          "lost": "그래픽이 이어받음",
+          "quarantined": "NPU 쉬는 중",
+          "unused": "NPU 안 씀"
+        },
+        "detail": {
+          "active": "AI 프로세서(NPU)가 자세 추정 신경망을 돌리고 있어요. 그래픽 프로세서가 대기하다가 NPU가 응답하지 않으면 같은 프레임 안에 바로 이어받아요.",
+          "lost_restart": "{time}에 NPU가 응답하지 않아 그래픽 프로세서가 같은 프레임 안에 이어받았어요. 방문객 체험은 끊기지 않았어요. 아무도 체험하지 않는 상태가 10초 이어지면 엔진이 스스로 다시 시작해 NPU를 되찾아요 (24시간 동안 허용된 {max}번 중 {n}번째 NPU 문제).",
+          "lost_quarantine": "{time}에 NPU가 응답하지 않아 그래픽 프로세서가 같은 프레임 안에 이어받았고 계속 돌아가요. 24시간 안에 {n}번째 NPU 문제라(한도 {max}번) NPU를 위해 다시 시작하지 않고, 다음 시작부터 최대 하루 동안 NPU를 쓰지 않아요(쉬기).",
+          "lost_stay": "{time}에 NPU가 응답하지 않아 그래픽 프로세서가 같은 프레임 안에 이어받았어요. 엔진이 다음에 시작할 때까지 그래픽 프로세서로 돌아가요 (NPU를 위한 자동 재시작이 꺼져 있음: perception.npu_restart_on_loss).",
+          "quarantined": "24시간 안에 NPU 문제가 {n}번 있어서(한도 {max}번) 엔진이 그래픽 프로세서만 써요. 가장 오래된 문제가 하루 지나면 다시 NPU를 써요.",
+          "unused": "NPU에서 도는 자세 추정 신경망이 없어요. 설정(perception.devices)이 NPU를 쓰지 않거나, 시작할 때 NPU 점검에 실패했어요(아래 참고).",
+          "unused_restart": "NPU 쉬는 기간이 끝났어요. 아무도 체험하지 않는 상태가 10초 이어지면 엔진이 다시 시작해 NPU를 다시 써요."
+        }
+      },
+      "dev": {
+        "detector": "사람 찾기",
+        "pose": "관절점",
+        "crop": "NPU 입력 자르기",
+        "standby": "대기 (바로 이어받음)"
+      },
+      "reason": {
+        "npu_lost": "NPU가 멈춘 이유: {detail}",
+        "npu_quarantined": "24시간 안에 {n}번 문제가 있어 NPU 쉬는 중, {until}까지",
+        "npu_quarantined_other": "NPU 쉬는 중: {detail}",
+        "npu_quarantine_over_restart": "NPU 쉬는 기간 끝: 키오스크가 한가할 때 엔진이 다시 시작해 NPU를 다시 써요",
+        "npu_quarantine_over_next_start": "NPU 쉬는 기간 끝: 엔진이 다음에 시작할 때부터 NPU를 다시 써요",
+        "npu_selftest_failed_detector": "사람 찾기 신경망이 시작할 때 NPU 점검에 실패해 다른 프로세서에서 돌아가요",
+        "npu_selftest_failed_pose": "관절점 신경망이 시작할 때 NPU 점검에 실패해 다른 프로세서에서 돌아가요",
+        "npu_crop_unavailable_detector": "NPU 입력 자르기를 준비하지 못해 사람 찾기 신경망이 NPU를 쓰지 않아요",
+        "npu_crop_unavailable_pose": "NPU 입력 자르기를 준비하지 못해 관절점 신경망이 NPU를 쓰지 않아요"
+      }
+    },
+    "cam": {
+      "title": "카메라와 보정",
+      "subtitle": "카메라 상태를 보고, 바닥 기준으로 카메라 위치와 기울기를 맞춰요",
+      "live": "카메라 화면",
+      "show_grid": "바닥 격자",
+      "grid_caption": "보정이 맞으면 격자가 실제 바닥에 평평하게 놓이고 주황색 체험 구역이 바닥 표시와 겹쳐요",
+      "calibrated": "보정됨",
+      "nominal": "기본값 (보정 전)",
+      "status": "카메라 상태",
+      "ok": "정상",
+      "not_ok": "문제 있음",
+      "device": "장치",
+      "mode": "카메라 화질",
+      "rate": "실제 속도",
+      "repeats": "같은 화면 반복",
+      "error": "오류",
+      "controls": "카메라 설정",
+      "controls_caption": "설정은 저장되고 엔진에 바로 전달돼요. 엔진이 지원하지 않으면 다음 시작 때 적용돼요.",
+      "rotation": "회전",
+      "power_line": "깜빡임 방지 (전원 주파수)",
+      "exposure": "노출",
+      "exposure_auto": "자동",
+      "exposure_lock": "고정",
+      "backlight": "역광 보정",
+      "backlight_driver": "카메라 기본값",
+      "backlight_now": "카메라의 현재 값: {value}",
+      "modes": "카메라 모드",
+      "modes_caption": "카메라가 지원하는 해상도와 속도예요. 누르면 다음부터 그 모드를 먼저 써요.",
+      "mode_current": "사용 중",
+      "mode_preferred": "선호",
+      "mode_confirm": "{mode} 모드를 먼저 쓸까요?",
+      "mode_confirm_body": "설정에 저장돼요. 엔진이 바로 바꾸지 못하면 다음 시작 때부터 이 모드를 먼저 시도해요.",
+      "mode_use": "이 모드 쓰기",
+      "no_modes": "엔진이 카메라 모드 목록을 보내지 않았어요",
+      "model": "카메라 모델",
+      "hfov": "가로 화각",
+      "pitch": "아래로 기울기",
+      "height": "렌즈 높이",
+      "image": "이미지 크기",
+      "msg": {
+        "applied": "카메라에 적용했어요",
+        "saved_restart": "저장했어요. 엔진이 바로 바꾸지 못해 다음 시작 때 적용돼요.",
+        "exposure_saved": "저장했어요. 노출 고정은 카메라를 다시 열 때 적용돼요.",
+        "not_applied": "카메라가 이 설정을 받아들이지 않았어요"
+      },
+      "calib_not_used": "저장된 보정을 쓰지 않고 있어요. 다시 보정하세요.",
+      "devices": "카메라 선택",
+      "device_auto": "자동 (잘 되는 카메라를 골라요)",
+      "mode_plain": "{w}×{h}, {fps}fps"
+    },
+    "calib": {
+      "title": "카메라 보정",
+      "intro": "사람이 바닥에 똑바로 서 있는 모습으로 카메라의 높이·기울기·화각을 계산해요. 바닥에 약 {near} m와 {far} m 표시를 붙이고, 한 사람이 두 표시 위에 차례로 서면 돼요.",
+      "start": "보정 시작",
+      "starting": "엔진에 보정을 시작하라고 알리는 중이에요",
+      "applying": "카메라를 계산하고 있어요. 잠시만 기다려 주세요.",
+      "step_near": "가까운 표시",
+      "step_far": "먼 표시",
+      "step_sides": "좌우",
+      "samples": "모은 자세",
+      "depth": "거리 차이",
+      "sides": "좌우 범위",
+      "need": "필요",
+      "ready": "충분히 모였어요. 적용할 수 있어요.",
+      "no_progress": "이 엔진은 진행 상황을 알려 주지 않아요. 안내대로 움직인 뒤 적용을 누르세요.",
+      "known": "알고 있는 값 (선택)",
+      "known_caption": "줄자로 잰 렌즈 높이나 렌즈 화각, 서 있는 사람의 키를 넣으면 더 정확해져요.",
+      "known_height": "렌즈 높이",
+      "known_fov": "가로 화각",
+      "known_stature": "서 있는 사람의 키",
+      "apply": "적용",
+      "done": "완료",
+      "again": "다시 하기",
+      "reset": "보정 초기화",
+      "reset_q": "카메라 보정을 지울까요?",
+      "reset_body": "엔진이 기본 카메라 값으로 돌아가요. 점수와 체험 구역 판단이 덜 정확해질 수 있어요.",
+      "check_grid": "카메라 화면에서 격자가 실제 바닥과 맞는지 확인하세요.",
+      "msg": {
+        "reset": "보정을 초기화했어요"
+      },
+      "guide": {
+        "near": "한 사람이 가까운 표시({near} m)에 서서 팔을 내리고 발을 모은 채 2초간 가만히 서 주세요",
+        "far": "이제 먼 표시({far} m)로 걸어가서 같은 자세로 2초간 가만히 서 주세요",
+        "sides": "좋아요! 가능하면 왼쪽과 오른쪽 끝에도 잠깐씩 서 주세요",
+        "ready": "충분해요. 적용을 누르거나, 더 모으려면 계속 움직여도 돼요"
+      },
+      "verdict": {
+        "good": "보정이 잘 됐어요",
+        "usable": "쓸 수 있지만 확인이 필요해요",
+        "poor": "보정을 믿기 어려워요",
+        "failed": "보정에 실패했어요"
+      },
+      "note": {
+        "no_diagnostics": "엔진이 진단 정보를 보내지 않았어요. 격자로 직접 확인하세요.",
+        "not_converged": "계산이 수렴하지 않았어요. 다시 시도하세요.",
+        "few_samples": "쓸 수 있는 자세가 {n}개뿐이에요. 더 오래 서서 다시 하세요.",
+        "one_depth": "모두 거의 같은 거리에 서 있었어요 (거리 비 {ratio}). 한 사람이 가까이, 그다음 멀리 서야 해요.",
+        "one_depth_person": "한 사람이 서로 다른 거리에 선 기록이 부족해요 (거리 비 {ratio}). 같은 사람이 두 표시에 모두 서 주세요.",
+        "level_camera": "카메라가 거의 수평이라 사람 모습만으로는 화각을 알 수 없어요. 렌즈 화각을 직접 입력하세요.",
+        "fov_unknown": "화각을 정하지 못했어요 (±{sigma}°). 렌즈 화각을 입력하거나 더 여러 거리에서 모으세요.",
+        "fov_loose": "화각의 오차가 조금 커요 (±{sigma}°)",
+        "pitch_unknown": "카메라 기울기를 정하지 못했어요 (±{sigma}°)",
+        "pitch_loose": "카메라 기울기의 오차가 조금 커요 (±{sigma}°)",
+        "ill_conditioned": "측정값이 카메라를 확실히 정하기에 부족해요. 서 있는 위치를 더 다양하게 하세요.",
+        "poor_fit": "사람 모습이 계산과 잘 맞지 않아요 (예상의 {times}배). 똑바로 서지 않았거나 카메라가 돌아가 있을 수 있어요.",
+        "scale_assumed": "실제 크기는 평균 키 1.70 m로 가정했어요. 렌즈 높이나 사람 키를 넣으면 거리가 정확해져요.",
+        "not_identifiable": "모은 자세만으로는 카메라를 확실히 정할 수 없어요.",
+        "residual": "남은 오차 {px} px",
+        "all_good": "자세 {n}개가 계산과 잘 맞아요."
+      },
+      "num": {
+        "residual": "남은 오차",
+        "conditioning": "조건수",
+        "depth_ratio": "거리 비",
+        "samples": "쓴 자세",
+        "sigma_fov": "화각 오차",
+        "sigma_pitch": "기울기 오차"
+      },
+      "err": {
+        "not_collecting": "먼저 보정을 시작하세요",
+        "height_m": "렌즈 높이는 0.3~4 m 사이로 입력하세요",
+        "hfov_deg": "화각은 20~170° 사이로 입력하세요",
+        "stature_m": "키는 1.0~2.3 m 사이로 입력하세요",
+        "start": "엔진이 보정을 시작하지 못했어요",
+        "apply": "카메라를 계산하지 못했어요",
+        "reset": "보정을 초기화하지 못했어요"
+      },
+      "eg": "예: {v}",
+      "details": "자세한 수치"
+    },
+    "zone": {
+      "title": "체험 구역",
+      "subtitle": "이 바닥 사각형 안에 선 사람만 참여자로 봐요. 끌어서 맞추고 적용하세요.",
+      "map": "바닥 지도",
+      "map_caption": "변·모서리를 끌면 크기가, 가운데를 끌면 위치가 바뀌어요. 화살표 키로도 움직여요 (Shift: 변).",
+      "kiosk": "키오스크",
+      "mirrored_note": "거울처럼 보여요",
+      "legend_player": "참여자",
+      "legend_person": "지나가는 사람",
+      "legend_inside": "새 구역 안",
+      "presets": "빠른 설정",
+      "preset_one": "1인용",
+      "preset_one_sub": "폭 1.4 m · 1.6~3.0 m",
+      "preset_two": "2인용",
+      "preset_two_sub": "폭 2.6 m · 1.8~3.4 m, 대결에 알맞아요",
+      "numbers": "치수",
+      "width": "폭",
+      "depth": "깊이",
+      "distance": "키오스크에서 거리",
+      "lateral": "가운데에서 왼쪽 / 오른쪽",
+      "lateral_note": "방문객 기준",
+      "unsaved": "아직 적용하지 않았어요",
+      "on_camera": "카메라에서 본 구역",
+      "on_camera_caption": "주황색 선이 실제 바닥의 구역이에요. 카메라 보정이 맞아야 정확해요.",
+      "revert": "되돌리기",
+      "apply": "적용",
+      "issue": {
+        "invalid": "값이 올바르지 않아요",
+        "x_limit": "좌우는 5 m 안에서만 정할 수 있어요",
+        "d_limit": "거리는 0.3~10 m 사이여야 해요",
+        "too_narrow": "폭이 너무 좁아요 (0.6 m 이상)",
+        "too_shallow": "깊이가 너무 얕아요 (0.5 m 이상)"
+      },
+      "warn": {
+        "outside_view": "구역 앞쪽 모서리가 카메라 화면 밖으로 나가요",
+        "too_near": "1 m보다 가까우면 온몸이 화면에 들어오지 않을 수 있어요",
+        "very_wide": "폭이 넓어 지나가는 사람까지 참여자로 볼 수 있어요"
+      },
+      "msg": {
+        "applied": "체험 구역을 적용했어요",
+        "saved_only": "저장했어요. 엔진에는 다시 연결되면 적용돼요.",
+        "invalid": "구역 값에 문제가 있어 적용할 수 없어요",
+        "refused": "설정이 받아들이지 않았어요: {detail}"
+      }
+    },
+    "cat": {
+      "neck": "목",
+      "shoulder": "어깨",
+      "trunk": "몸통",
+      "hip": "엉덩이",
+      "leg": "다리",
+      "balance": "균형",
+      "full": "전신"
+    },
+    "lib": {
+      "title": "동작 라이브러리",
+      "subtitle": "기본 동작과 직접 만든 동작 {n}개",
+      "new": "새 동작 만들기",
+      "preview_keys": "{start} → {goal}",
+      "f_all": "전체",
+      "f_builtin": "기본",
+      "f_custom": "직접 만든",
+      "f_problems": "확인 필요",
+      "f_disabled": "꺼짐",
+      "loading": "라이브러리를 읽는 중이에요",
+      "empty": "보여 줄 동작이 없어요",
+      "builtin": "기본",
+      "custom": "직접 만든",
+      "role_course": "코스",
+      "role_duel": "대결",
+      "role_wall": "포즈 월",
+      "legs_n": "단계 {n}개",
+      "hold_s": "버티기 {n}초",
+      "facing": {
+        "auto": "방향 자동",
+        "front": "정면",
+        "left": "왼쪽 옆",
+        "right": "오른쪽 옆",
+        "back": "뒤",
+        "any": "아무 방향"
+      },
+      "sides": {
+        "none": "한쪽",
+        "alternate": "좌우 번갈아",
+        "left_then_right": "왼쪽 다음 오른쪽"
+      },
+      "check": "카메라 기준 점검",
+      "check_ok": "문제없어요 · 추천 방향 {deg}°",
+      "check_warn": "확인할 점 {n}개 · 추천 방향 {deg}°",
+      "check_failed": "점검하지 못했어요",
+      "open_studio": "포즈 스튜디오에서 열기",
+      "duplicate": "복제",
+      "delete": "삭제",
+      "delete_q": "‘{name}’ 동작을 삭제할까요?",
+      "delete_body": "코스와 대결·포즈 월 목록에서도 빠져요. 파일은 라이브러리의 .trash 폴더로 옮겨져서 되살릴 수 있어요.",
+      "delete_body_replaces": "직접 고친 이 파일을 지우면 원래 기본 동작으로 돌아가요. 파일은 .trash 폴더로 옮겨져요.",
+      "copy_suffix": " (사본)",
+      "no_studio_note": "포즈 스튜디오가 아직 설치되지 않았어요",
+      "msg": {
+        "enabled": "방문객에게 다시 보여 줘요",
+        "disabled": "이제 방문객에게 보여 주지 않아요",
+        "duplicated": "{id|으로} 복제했어요",
+        "deleted": "{id|을} 삭제했어요",
+        "failed": "할 수 없었어요: {detail}",
+        "no_studio": "포즈 스튜디오를 열 수 없어요"
+      },
+      "start_pose": "준비 자세",
+      "goal_pose": "목표 자세"
+    },
+    "courses": {
+      "title": "코스",
+      "subtitle": "코스 순서와 쉬는 시간, 대결·포즈 월에 쓸 동작을 정해요",
+      "subtitle_dirty": "바뀐 내용이 있어요. 저장해야 키오스크에 반영돼요.",
+      "list": "코스 목록",
+      "add": "코스 추가",
+      "default_name": "기본 스트레칭",
+      "new_name": "새 코스 {n}",
+      "unnamed": "이름 없는 코스",
+      "count": "동작 {n}개",
+      "default": "기본 코스",
+      "edit": "코스 편집",
+      "make_default": "기본 코스로",
+      "remove": "코스 삭제",
+      "remove_q": "‘{name}’ 코스를 삭제할까요?",
+      "remove_body": "이 코스의 순서가 사라져요. 동작 자체는 라이브러리에 그대로 남아요.",
+      "name_ko": "이름 (한국어)",
+      "name_en": "이름 (영어)",
+      "sequence": "순서와 쉬는 시간",
+      "unknown": "라이브러리에 없는 동작",
+      "skipped": "꺼진 동작이라 건너뛰어요",
+      "empty": "아래에서 동작을 눌러 코스에 넣으세요",
+      "add_exercise": "동작 넣기",
+      "pools": "대결·포즈 월 동작",
+      "pools_caption": "정면에서 잘 보이는 동작이 알맞아요",
+      "pool_duel": "대결",
+      "pool_wall": "포즈 월",
+      "checks": "점검",
+      "all_good": "문제없어요",
+      "save": "저장",
+      "revert": "되돌리기",
+      "source": {
+        "user": "관리자가 저장한 courses.json을 쓰고 있어요",
+        "builtin": "기본 courses.json을 쓰고 있어요. 저장하면 관리자용 파일이 만들어져요.",
+        "derived": "엔진이 알려 준 목록으로 시작했어요. 저장하면 courses.json이 만들어져요.",
+        "new": "새 목록이에요"
+      },
+      "issue": {
+        "no_course": "코스가 하나도 없어요",
+        "empty_course": "‘{course}’ 코스가 비어 있어요",
+        "unknown_exercise": "‘{course}’의 {exercise}는 라이브러리에 없어요",
+        "disabled_in_course": "‘{course}’의 {exercise}는 꺼져 있어 건너뛰어요",
+        "default_empty": "기본 코스에 켜진 동작이 없어요",
+        "duel_small": "대결 동작이 {n}개예요 ({need}개 이상 필요)",
+        "wall_small": "포즈 월 동작이 {n}개예요 ({need}개 이상 권장)",
+        "not_front": "{exercise}는 정면에서 잘 안 보일 수 있어요"
+      },
+      "msg": {
+        "saved": "저장하고 엔진에 다시 읽게 했어요",
+        "saved_only": "저장했어요. 엔진은 다시 연결되면 읽어요.",
+        "invalid": "고쳐야 할 점이 있어 저장할 수 없어요",
+        "failed": "저장하지 못했어요: {detail}"
+      },
+      "hold_scale": "버티기 ×{x}",
+      "reps": "{n}회",
+      "gated": "주의 안내 동작",
+      "rest": "쉬는 시간",
+      "rest_auto": "기본"
+    },
+    "set": {
+      "title": "설정",
+      "subtitle": "바꾸면 바로 저장돼요. 방문객 체험은 다음 세션부터 바뀌어요.",
+      "unavailable": "설정 파일을 읽지 못해 바꿀 수 없어요",
+      "group": {
+        "language": "언어와 소리",
+        "difficulty": "난이도",
+        "flow": "체험 흐름",
+        "admin": "관리자",
+        "display": "화면",
+        "perception": "자세 인식"
+      },
+      "lang": {
+        "ko": "한국어",
+        "en": "English"
+      },
+      "relaxed": "너그럽게",
+      "strict": "엄격하게",
+      "reset": "기본값으로 ({value})",
+      "msg": {
+        "saved": "저장했어요"
+      },
+      "err": {
+        "unknown": "알 수 없는 설정이에요",
+        "locked": "키오스크가 켜져 있는 동안은 바꿀 수 없는 설정이에요",
+        "invalid": "받아들일 수 없는 값이에요",
+        "not_saved": "적용했지만 파일에 저장하지 못했어요"
+      },
+      "pin": {
+        "label": "관리자 PIN",
+        "desc": "4~12자리 숫자. 잘못 여러 번 누르면 점점 오래 잠겨요.",
+        "change": "PIN 바꾸기"
+      },
+      "app_default_language": {
+        "label": "기본 언어",
+        "desc": "새 방문객이 처음 보는 언어예요. 방문객은 언제든 바꿀 수 있어요."
+      },
+      "audio_effects": {
+        "label": "효과음",
+        "desc": "선택, 카운트다운, 성공 소리"
+      },
+      "audio_speech": {
+        "label": "음성 안내",
+        "desc": "음성이 설치된 언어에서 동작 안내를 읽어 줘요"
+      },
+      "audio_music": {
+        "label": "배경 음악",
+        "desc": "체험하는 동안 잔잔한 음악"
+      },
+      "audio_volume_master": {
+        "label": "전체 음량",
+        "desc": "효과음·음성·음악에 함께 적용돼요"
+      },
+      "scoring_difficulty_scale": {
+        "label": "채점 엄격함",
+        "desc": "오른쪽일수록 정확한 자세를 요구해요. 기본값은 ×1.0이에요."
+      },
+      "scoring_hold_scale": {
+        "label": "버티기 시간 배율",
+        "desc": "모든 동작의 버티는 시간에 곱해요. 바쁜 행사에서는 줄여 보세요."
+      },
+      "content_hold_seconds_override": {
+        "label": "버티기 시간 고정",
+        "desc": "켜면 모든 버티기를 이 시간으로 맞춰요 (배율보다 우선)"
+      },
+      "scoring_adapt_range": {
+        "label": "몸에 맞춘 목표",
+        "desc": "방문객이 편하게 닿는 범위에 맞춰 목표를 조금 조정해요"
+      },
+      "app_idle_timeout_s": {
+        "label": "대기 후 처음 화면으로",
+        "desc": "아무도 없거나 움직임이 없으면 이 시간 뒤 처음 화면으로 돌아가요"
+      },
+      "app_survey_enabled": {
+        "label": "만족도 질문",
+        "desc": "체험이 끝나면 별 1~5개로 물어봐요 (만족도 KPI)"
+      },
+      "content_duel_rounds": {
+        "label": "대결 라운드",
+        "desc": "2인 대결의 라운드 수"
+      },
+      "privacy_notice_required": {
+        "label": "개인정보 안내",
+        "desc": "체험 전에 영상을 저장하지 않는다는 안내를 보여 줘요"
+      },
+      "app_admin_idle_timeout_s": {
+        "label": "관리자 화면 자동 닫힘",
+        "desc": "관리자 화면에서 이 시간 동안 아무 입력이 없으면 닫혀요. 포즈 스튜디오에 저장하지 않은 변경이 있으면 10분 이상 기다리고, 닫을 때 복구용 사본을 남겨요"
+      },
+      "privacy_off_q": "방문객 개인정보 안내를 끌까요?",
+      "privacy_off_body": "체험을 시작하기 전에 '영상은 저장하지 않아요' 안내가 더 이상 나오지 않아요. 공공장소에서는 켜 두기를 권해요.",
+      "privacy_off": "끄기",
+      "display_contrast": {
+        "label": "화면 대비",
+        "desc": "높게: 글자와 테두리를 더 밝게, 패널을 불투명하게 그려요. 밝은 곳이나 잘 보이지 않는 분께 좋아요. 바로 적용돼요"
+      },
+      "contrast": {
+        "normal": "보통",
+        "high": "높게"
+      },
+      "display_fit_mode": {
+        "label": "화면 맞춤",
+        "desc": "맞추기: 이 화면에 맞게 자동으로 돌리고 다시 배치해요(추천). 타워: 1337 × 3840 배치 그대로, 남는 곳은 검은 여백. 90° / 270°: Windows가 돌리지 않은 세로 패널용. 바로 적용돼요"
+      },
+      "fit_mode": {
+        "auto": "맞추기",
+        "tower": "타워",
+        "rotate_90": "90°",
+        "rotate_270": "270°"
+      },
+      "display_fit_prompt": {
+        "label": "시작할 때 화면 확인",
+        "desc": "바뀌면: 처음 시작할 때와 다른 화면이 연결될 때만 물어요(추천). 매번: 시작할 때마다 물어요. 안 함: 묻지 않고 저장된 맞춤을 써요. 묻는 화면은 잠깐 기다린 뒤 저절로 넘어가요"
+      },
+      "fit_prompt": {
+        "on_change": "바뀌면",
+        "always": "매번",
+        "never": "안 함"
+      },
+      "fit_check": {
+        "label": "화면 확인",
+        "desc": "시작할 때 나오는 화면 확인을 지금 다시 보여 줘요. 연결된 화면과 맞춤 방식을 확인할 수 있어요",
+        "button": "지금 확인하기",
+        "screen": "연결된 화면: {name} · {w} × {h}"
+      },
+      "perception_model_size": {
+        "label": "자세 인식 모델",
+        "desc": "정확: 가장 정밀하지만 NPU를 더 많이 써요. 표준: 균형 잡힌 기본. 가벼움: 성능이 낮은 PC용. 엔진을 다시 시작하면 적용돼요"
+      },
+      "model": {
+        "lite": "가벼움",
+        "full": "표준",
+        "heavy": "정확",
+        "in_use": "사용 중: {name}",
+        "in_use_unknown": "사용 중인 모델은 엔진이 연결되면 보여요",
+        "pending": "저장됨: {name} · 엔진을 다시 시작하면 적용돼요",
+        "restart": "엔진 다시 시작",
+        "restart_q": "새 모델을 쓰도록 엔진을 지금 다시 시작할까요?",
+        "restart_body": "‘{name}’ 모델은 엔진이 다시 시작할 때부터 쓰여요. 지금 다시 시작하면 방문객 화면에 잠시 ‘준비하고 있어요’가 보이고, 키오스크도 함께 다시 시작하면서 관리자 화면이 닫혀요. ‘나중에’를 고르면 다음에 시작할 때부터 쓰여요.",
+        "restart_now": "지금 다시 시작",
+        "later": "나중에",
+        "restarting": "엔진을 다시 시작하고 있어요",
+        "restart_failed": "엔진에 다시 시작을 요청하지 못했어요"
+      }
+    },
+    "data": {
+      "title": "데이터와 보고서",
+      "subtitle": "회사 목표(KPI)와 비교하고, 기록을 내보내거나 지워요",
+      "range": "기간",
+      "range_all": "모든 기록",
+      "r_today": "오늘",
+      "r_week": "7일",
+      "r_month": "30일",
+      "r_all": "전체",
+      "r_custom": "직접",
+      "apply_range": "적용",
+      "updated": "{time} 갱신",
+      "loading": "보고서를 계산하는 중이에요",
+      "no_kpis": "보고서가 아직 없어요",
+      "kpi": {
+        "throughput_fps": "실시간 처리 속도",
+        "joint_accuracy": "관절 인식 정확도",
+        "latency_ms": "응답 지연",
+        "simultaneous_people": "동시 인식 인원",
+        "satisfaction": "참여자 만족도"
+      },
+      "status": {
+        "pass": "달성",
+        "fail": "미달",
+        "insufficient": "데이터 부족",
+        "on_site": "현장 측정 필요"
+      },
+      "target": "목표 {cmp} {value} {unit}",
+      "basis": {
+        "throughput_fps": "사람이 있는 동안의 5초 구간 {n}개 중앙값 (1% 최저도 10 fps 이상이어야 해요)",
+        "joint_accuracy": "현장 검증 측정값 (키오스크 기록으로는 알 수 없어요) · 표본 {n}",
+        "latency_ms": "프레임이 들어와 화면에 보이기까지의 95번째 백분위 · 구간 {n}개",
+        "simultaneous_people": "한 세션의 최대 참여자 수 · 세션 {n}개",
+        "satisfaction": "체험 뒤 별점 평균 · 응답 {n}개 (10개 이상 필요)"
+      },
+      "visits": "방문",
+      "mean_duration": "평균 체험 시간",
+      "survey_bars": "별점 분포",
+      "export": "내보내기",
+      "export_caption": "선택한 기간의 모든 표를 CSV(엑셀용)로, KPI 보고서를 Markdown으로 저장해요. 영상은 없어요.",
+      "export_now": "CSV와 보고서 내보내기",
+      "export_done": "파일 {files}개, 행 {rows}개를 저장했어요",
+      "export_partial": "일부 문제가 있었어요 (파일 {files}개)",
+      "open_folder": "폴더 열기",
+      "folder_note": "키오스크 모드에서는 폴더 창이 뒤에 열려요. 대시보드에서 키오스크 모드를 잠시 멈추세요.",
+      "purge": "기록 지우기",
+      "purge_caption": "자동 보관 기간은 {days}일이에요. 지운 기록은 되살릴 수 없어요.",
+      "purge_older": "오래된 방문 기록 지우기",
+      "days": "{n}일",
+      "purge_now": "지우기",
+      "purge_q": "{n}일보다 오래된 방문 기록을 지울까요?",
+      "purge_body": "그 기간의 세션·시도·설문과 오래된 내보내기 폴더가 지워져요. 되살릴 수 없어요.",
+      "wipe": "방문객 기록 모두 지우기",
+      "wipe_q": "방문객 기록을 모두 지울까요?",
+      "wipe_body": "모든 세션·참여자·시도·설문·이벤트와 내보낸 파일이 지워져요. 성능 기록과 상태 기록은 남아요. 되살릴 수 없어요.",
+      "table": {
+        "session": "세션",
+        "attempt": "시도",
+        "survey": "설문",
+        "perf_sample": "성능 구간"
+      },
+      "err": {
+        "date_format": "날짜는 2026-11-14 형식으로 입력하세요",
+        "date_order": "끝 날짜가 시작 날짜보다 빨라요",
+        "no_store": "데이터베이스를 열 수 없어요",
+        "report": "보고서를 계산하지 못했어요"
+      },
+      "msg": {
+        "exported": "내보내기 완료 · 파일 {n}개",
+        "export_problem": "내보내기에 일부 문제가 있었어요",
+        "no_folder": "폴더를 열 수 없어요",
+        "purged": "기록 {n}행을 지웠어요",
+        "purge_failed": "지우지 못했어요",
+        "wall_exported": "포즈 월 순위표를 저장했어요 · {n}회",
+        "wall_export_failed": "포즈 월 순위표를 저장하지 못했어요",
+        "wall_reset": "오늘의 포즈 월 순위표를 비웠어요",
+        "wall_reset_unsaved": "순위표는 비웠지만 기록에 남기지 못했어요: 다시 시작하면 돌아와요"
+      },
+      "unit_people": "명",
+      "wall": {
+        "title": "포즈 월 순위표",
+        "caption": "방문자에게 보이는 오늘의 상위 5명이에요. 순위표는 방문 기록에서 나오고, 초기화하면 오늘 순위표만 비우고 기록은 남겨요.",
+        "runs_today": "오늘 순위표에 {n}회",
+        "empty": "오늘 순위표에 아직 포즈 월 기록이 없어요",
+        "rank": "{n}",
+        "points": "{n}점",
+        "export": "순위표 CSV 내보내기",
+        "export_caption": "기간 안의 모든 포즈 월 기록과 그날 순위표의 순위를 저장해요 (익명 별명만).",
+        "exported": "{rows}회를 저장했어요",
+        "reset": "오늘 순위표 초기화",
+        "reset_q": "오늘의 포즈 월 순위표를 초기화할까요?",
+        "reset_body": "오늘의 상위 5명이 다시 비어요. 기록은 방문 기록과 보고서에 그대로 남아요."
+      },
+      "sec": {
+        "kpi": "KPI",
+        "visits": "방문·내보내기",
+        "purge": "기록 지우기",
+        "wall": "포즈 월"
+      },
+      "kpi_protocol": "키오스크 혼자서는 잴 수 없어 현장에서 측정해요 · 방법: docs/KPI_PROTOCOL.md"
+    },
+    "diag": {
+      "title": "진단",
+      "subtitle": "장치, 로그, 카메라 정보, 테스트 녹화와 종료",
+      "record": "테스트 세션 녹화",
+      "rec": "녹화 중",
+      "privacy_title": "개인정보 주의",
+      "privacy_body": "녹화하는 동안 카메라 앞 사람들의 자세 데이터가 파일로 저장돼요. 시험할 때만 켜고, 주변 사람에게 알리고, 끝나면 바로 멈추세요. 관리자 화면을 나가면 자동으로 멈춰요.",
+      "frames": "카메라 영상 포함",
+      "frames_allowed": "설정에서 영상 저장이 허용되어 있어요. 영상이 포함되면 얼굴도 저장돼요.",
+      "frames_blocked": "영상 저장은 막혀 있어요. 자세 데이터만 저장해요.",
+      "record_start": "녹화 시작",
+      "record_stop": "녹화 멈추기",
+      "record_q": "테스트 녹화를 시작할까요?",
+      "record_body": "카메라 앞 사람들의 자세 데이터(영상 없음)가 저장돼요. 최대 10분 뒤 자동으로 멈춰요.",
+      "record_body_frames": "자세 데이터와 카메라 영상이 함께 저장돼요. 찍히는 사람에게 꼭 알리세요. 최대 10분 뒤 자동으로 멈춰요.",
+      "recording_to": "저장 위치: {path}",
+      "recorded_to": "{s}초 녹화 · {path}",
+      "record_unsupported": "이 엔진은 녹화를 지원하지 않아요.",
+      "devices": "자세 추정 장치",
+      "variant": "모델 {v}",
+      "fused": "통합",
+      "selftests": "자가 점검",
+      "cache": "캐시",
+      "max_err": "최대 오차 {e}",
+      "no_pose": "엔진이 장치 정보를 보내지 않았어요",
+      "engine_log": "엔진 로그",
+      "app_log": "앱 로그",
+      "log_empty": "로그가 없어요",
+      "camera": "카메라 정보",
+      "camera_none": "카메라 정보가 아직 없어요",
+      "system": "시스템",
+      "ping": "엔진 응답 확인",
+      "ping_ms": "왕복 {ms} ms",
+      "ping_failed": "응답 없음",
+      "store": "데이터베이스",
+      "store_rows": "{n}행 기록",
+      "store_state": {
+        "idle": "대기",
+        "open": "정상",
+        "closed": "닫힘",
+        "locked": "잠김 (다시 시도 중)",
+        "unavailable": "쓸 수 없음"
+      },
+      "sys": {
+        "python": "Python",
+        "qt": "Qt",
+        "os": "운영체제",
+        "protocol": "엔진 통신 규약"
+      },
+      "path": {
+        "data_root": "데이터 폴더",
+        "config_file": "설정 파일",
+        "database_file": "데이터베이스 파일",
+        "log_dir": "로그 폴더",
+        "user_library_dir": "직접 만든 동작 폴더",
+        "recordings_dir": "녹화 폴더",
+        "exports_dir": "내보내기 폴더"
+      },
+      "cam": {
+        "ok": "상태",
+        "ok_yes": "정상",
+        "ok_no": "문제 있음",
+        "none": "없음",
+        "device": "장치",
+        "mode": "모드",
+        "fps": "실제 속도",
+        "frames": "받은 프레임",
+        "repeats_ratio": "같은 화면 반복",
+        "reconnects": "다시 연결",
+        "delay_ms": "지연",
+        "rotation_deg": "회전",
+        "exposure_locked": "노출 고정",
+        "controls": "제어값",
+        "devices": "찾은 카메라",
+        "modes": "지원 모드",
+        "error": "마지막 오류"
+      },
+      "exit": "바탕화면으로 나가기",
+      "exit_caption": "앱을 정상 종료해요 (종료 코드 0). 감시 프로그램은 키오스크를 다시 켜지 않아요. 다시 시작하려면 PC를 재시작하거나 키오스크를 직접 실행하세요.",
+      "exit_now": "바탕화면으로 나가기",
+      "exit_q": "키오스크를 끄고 바탕화면으로 나갈까요?",
+      "exit_body": "방문객은 키오스크를 쓸 수 없게 돼요. 누군가 다시 실행할 때까지 꺼져 있어요.",
+      "msg": {
+        "recording": "녹화 중이에요. 끝나면 꼭 멈추세요.",
+        "record_failed": "녹화를 시작하지 못했어요",
+        "recorded": "녹화를 멈췄어요"
+      }
+    },
+    "drafts": {
+      "title": "저장하지 않은 변경이 있어요",
+      "body": "{pages}에서 바꾼 내용을 아직 저장하지 않았어요. 저장할까요, 버릴까요?",
+      "save": "저장하기",
+      "discard": "버리기",
+      "badge": "저장 안 됨"
+    }
+  }
+}

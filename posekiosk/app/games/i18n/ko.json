@@ -1,0 +1,78 @@
+{
+  "_comment": "Strings of the games package (APP_CONTRACT 7): Pose Wall, body quiz, duel extras. Korean first.",
+  "games": {
+    "wall": {
+      "title": "포즈 월",
+      "tagline": "다가오는 벽의 구멍에 몸을 맞춰요!",
+      "rule_fit": "벽이 닿을 때 그 모양 그대로!",
+      "rule_lives": "세 번 부딪히면 끝나요",
+      "ready": "준비",
+      "hold": "그대로!",
+      "pass": "통과!",
+      "perfect": "완벽해요!",
+      "crash": "쿵!",
+      "crash_sub": "괜찮아요, 다음 벽!",
+      "crash_last": "마지막 하트였어요",
+      "well_done": "수고했어요!",
+      "well_done_sub": "끝까지 몸을 잘 움직였어요",
+      "points": "+{n}",
+      "multiplier": "×{n}",
+      "streak": "{n}연속 통과",
+      "wall_n": "{n}번째 벽",
+      "next": "다음 모양",
+      "this_pose": "이 모양을 만들어요",
+      "game_over": "게임 끝!",
+      "best_streak": "최고 연속 {n}",
+      "walls_passed": "통과한 벽 {n}개",
+      "new_best": "오늘 최고 기록!",
+      "rank": "오늘 {n}위",
+      "board": "오늘의 순위",
+      "together": "둘이 함께 통과해요",
+      "player_fit": "P{n} 통과",
+      "player_miss": "P{n} 아쉬워요"
+    },
+    "quiz": {
+      "title": "몸 퀴즈",
+      "intro": "몸 퀴즈 시간!",
+      "how": "정답이라고 생각하는 자세를 따라 해 보세요",
+      "how_pose": "거울을 보며 자세를 맞춰 보세요",
+      "how_point": "손으로 카드를 가리켜도 돼요",
+      "how_ox": "O면 두 팔을 위로, X면 팔다리를 쫙! 별 자세",
+      "kind_which": "어떤 동작일까요?",
+      "kind_ox": "O일까요, X일까요?",
+      "mine": "내 답",
+      "near": "{letter} 자세와 닮았어요",
+      "hold_it": "{letter}, 그대로 잠깐!",
+      "back_to_course": "곧 다음 동작으로 넘어가요",
+      "matching": "자세를 읽고 있어요…",
+      "correct": "정답이에요!",
+      "nice_try": "아쉬워요!",
+      "answer_is": "정답은 {label}",
+      "timeout": "시간이 다 됐어요",
+      "why": "알아 두면 좋아요",
+      "region": {
+        "neck": "목",
+        "shoulders": "어깨",
+        "trunk": "몸통",
+        "hips": "엉덩이·허벅지",
+        "legs": "다리",
+        "balance": "균형",
+        "full": "온몸",
+        "tips": "스트레칭 상식"
+      }
+    },
+    "duel": {
+      "lead": "{name|이} 앞서고 있어요!",
+      "even": "막상막하!",
+      "reach": "자세 맞춤",
+      "match_point": "매치 포인트!",
+      "round_n": "{n}라운드",
+      "winner": "승리",
+      "replay": "동점! 한 번 더!"
+    },
+    "target": {
+      "duel": "이 자세로!",
+      "wall": "이 모양으로!"
+    }
+  }
+}

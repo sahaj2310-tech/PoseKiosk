@@ -1,0 +1,73 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "standing_quad_stretch",
+  "name": {"ko": "서서 허벅지 앞쪽 늘리기", "en": "Standing quad stretch"},
+  "category": "balance",
+  "difficulty": 3,
+  "about": {
+    "ko": "허벅지 앞쪽(대퇴사두근)을 늘리고, 한 발로 균형 잡기를 연습합니다. 균형이 어려우면 한 손으로 손잡이를 잡으세요. 점수는 똑같이 매겨요. 허리를 젖히지 말고, 무릎이 아프면 하지 마세요.",
+    "en": "Stretches the front of the thigh (quadriceps) and practises balance on one leg. If balance is hard, hold the rail with one hand: it scores the same. Do not arch your back, and skip it if your knee hurts."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "left": {
+      "pose": {
+        "l_shoulder": {"flexion": -38, "abduction": -7, "rotation": 10},
+        "l_elbow": {"flexion": 15},
+        "r_shoulder": {"flexion": -28, "abduction": -22, "rotation": 7},
+        "l_hip": {"flexion": -5},
+        "l_knee": {"flexion": 140},
+        "l_ankle": {"dorsiflexion": -20}
+      },
+      "label": {"ko": "왼발 뒤로 잡기", "en": "Left foot to the buttock"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "l_ankle", "label": "hand_on_foot"}
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "left"], "seconds": 3},
+    {"hold": "left", "seconds": 12},
+    {"move": ["left", "neutral"], "seconds": 2.5}
+  ],
+  "sides": "alternate",
+  "repetitions": 1,
+  "scoring": {
+    "importance": {"r_upper_arm": 0, "r_forearm": 0, "r_hand": 0},
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": ["trunk"],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "hand_on_foot": {"ko": "손으로 발등을 잡으세요.", "en": "Hold your instep with your hand."},
+    "safety": {
+      "ko": "균형 잡기 어려우면 한 손으로 손잡이를 잡으세요.",
+      "en": "If balance is hard, hold the rail with one hand."
+    },
+    "shin": {"ko": "뒤꿈치를 엉덩이 쪽으로 천천히 당기세요.", "en": "Slowly draw your heel toward your buttock."},
+    "start": {
+      "ko": "옆으로 돌아 서서, 한쪽 발을 뒤로 접어 손으로 발등을 잡으세요.",
+      "en": "Stand side-on, bend one foot back and hold the instep."
+    },
+    "switch": {"ko": "천천히 내리고 반대쪽 다리입니다.", "en": "Lower it slowly; now the other leg."},
+    "thigh": {
+      "ko": "두 무릎을 나란히, 접은 무릎은 바닥을 향하게 하세요.",
+      "en": "Knees side by side; bent knee pointing down."
+    },
+    "trunk": {
+      "ko": "허리가 꺾이지 않게 배에 힘을 주고 곧게 서세요.",
+      "en": "Tighten your core so your back doesn't arch, and stand tall."
+    }
+  },
+  "_source": "Deck E11 (slide 21, stills e11_quad_stretch_a/b; slide 22 repeats its caption under E12's images). R9 section 5 E11: knee flexion T 130 (140 authored, no extra credit above), thigh vertical to slightly behind, trunk upright, side view. The deck shows both hands on the instep; R9 asks that the supported one-hand variant score identically, so the right arm carries importance 0 and its relations are removed. Pose derived in research/library_check/pose_design.py."
+}

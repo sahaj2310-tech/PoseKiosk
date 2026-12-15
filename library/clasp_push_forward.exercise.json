@@ -1,0 +1,85 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "clasp_push_forward",
+  "name": {"ko": "깍지 끼고 앞으로 밀기", "en": "Clasped push forward"},
+  "category": "shoulder",
+  "difficulty": 1,
+  "about": {
+    "ko": "등 윗부분(능형근, 승모근)과 어깨 뒤쪽을 늘렸다가 가슴을 열어 줍니다. 어깨가 귀 쪽으로 올라가지 않게 하고, 허리가 아닌 등 윗부분만 둥글게 마세요.",
+    "en": "Stretches the upper back (rhomboids, trapezius) and the back of the shoulders, then opens the chest. Keep your shoulders away from your ears and round only your upper back, not your lower back."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "pull": {
+      "pose": {
+        "l_shoulder": {"flexion": 67, "abduction": 73, "rotation": -23},
+        "l_elbow": {"flexion": 120},
+        "r_shoulder": {"flexion": 67, "abduction": 73, "rotation": -23},
+        "r_elbow": {"flexion": 120}
+      },
+      "label": {"ko": "깍지 낀 손을 가슴 앞으로", "en": "Clasped hands at the chest"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "r_wrist", "label": "hands_clasped"}
+        ]
+      }
+    },
+    "push": {
+      "pose": {
+        "chest": {"flexion": 15},
+        "neck": {"flexion": 8},
+        "l_clavicle": {"protraction": 20},
+        "l_shoulder": {"flexion": 106, "abduction": -25, "rotation": -33},
+        "r_clavicle": {"protraction": 20},
+        "r_shoulder": {"flexion": 106, "abduction": -25, "rotation": -33}
+      },
+      "label": {"ko": "앞으로 밀기", "en": "Push forward"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "r_wrist", "label": "hands_clasped"}
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["pull", "push"], "seconds": 3},
+    {"hold": "push", "seconds": 2},
+    {"move": ["push", "pull"], "seconds": 3},
+    {"hold": "pull", "seconds": 1}
+  ],
+  "sides": "none",
+  "repetitions": 4,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": [],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "forearm": {"ko": "팔꿈치를 쭉 펴세요.", "en": "Straighten your elbows."},
+    "hands_clasped": {"ko": "두 손은 깍지를 낀 채로 두세요.", "en": "Keep your fingers interlaced."},
+    "hold": {"ko": "가슴을 펴고 허리를 곧게 세우세요.", "en": "Open your chest and stand tall."},
+    "pull": {
+      "ko": "이번엔 팔꿈치를 옆으로 벌리며 손을 가슴 앞으로 당기세요.",
+      "en": "Now draw your hands to your chest, elbows out."
+    },
+    "shoulder_line": {
+      "ko": "어깨가 귀 쪽으로 올라가지 않게 하세요.",
+      "en": "Don't let your shoulders rise toward your ears."
+    },
+    "start": {
+      "ko": "깍지를 끼고 손을 가슴 앞에 두세요.",
+      "en": "Interlace your fingers and bring your hands to your chest."
+    },
+    "trunk": {"ko": "등 윗부분을 둥글게 말아 주세요.", "en": "Round your upper back."},
+    "upper_arm": {
+      "ko": "깍지 낀 손을 어깨 높이에서 앞으로 쭉 밀어 주세요.",
+      "en": "Push your clasped hands straight forward at shoulder height."
+    }
+  },
+  "_source": "Deck E03 (slide 12, stills e03_clasp_push_forward_a/b; 30 s block). Criteria and cues: R9 section 5 E03 (push: arms at shoulder height, elbows straight, hands clasped, upper back rounded; pull: hands at the chest, elbows out at shoulder height). R9 rates it side or 3/4 view: facing 'auto'. Poses derived in research/library_check/pose_design.py."
+}

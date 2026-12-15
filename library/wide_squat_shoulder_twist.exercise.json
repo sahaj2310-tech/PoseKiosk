@@ -1,0 +1,130 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "wide_squat_shoulder_twist",
+  "name": {"ko": "다리 벌려 앉아 어깨 넣기", "en": "Wide squat shoulder-in twist"},
+  "category": "hip",
+  "difficulty": 3,
+  "about": {
+    "ko": "허벅지 안쪽(내전근)과 등 윗부분, 눌러 넣는 쪽 어깨 뒤쪽을 늘려 줍니다. 손으로 무릎을 바깥으로 밀어 무릎이 안쪽으로 모이지 않게 하고, 허벅지가 바닥과 평행한 것보다 더 깊이 앉지 마세요.",
+    "en": "Stretches the inner thighs (adductors), the upper back and the back of the pressed shoulder. Push your knees outward with your hands so they do not cave in, and do not sit lower than thighs parallel to the floor."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "squat": {
+      "pose": {
+        "spine": {"flexion": 20},
+        "chest": {"flexion": 10},
+        "l_shoulder": {"flexion": 27, "abduction": 10, "rotation": -4},
+        "l_elbow": {"flexion": 25},
+        "r_shoulder": {"flexion": 27, "abduction": 10, "rotation": -4},
+        "r_elbow": {"flexion": 25},
+        "l_hip": {"flexion": 41, "abduction": 44, "rotation": 24},
+        "l_knee": {"flexion": 88},
+        "l_ankle": {"dorsiflexion": 30, "inversion": 26},
+        "r_hip": {"flexion": 41, "abduction": 44, "rotation": 24},
+        "r_knee": {"flexion": 88},
+        "r_ankle": {"dorsiflexion": 30, "inversion": 26}
+      },
+      "label": {"ko": "다리 벌려 앉아 손은 무릎", "en": "Wide squat, hands on knees"},
+      "scoring": {
+        "relations": [
+          {
+            "a": "l_wrist",
+            "b": "l_knee",
+            "radius": 0.05,
+            "tolerance": 0.06,
+            "label": "hand_on_knee"
+          },
+          {
+            "a": "r_wrist",
+            "b": "r_knee",
+            "radius": 0.05,
+            "tolerance": 0.06,
+            "label": "hand_on_knee"
+          }
+        ]
+      }
+    },
+    "press_left": {
+      "pose": {
+        "spine": {"flexion": 30, "lateral": -20, "twist": -10},
+        "chest": {"flexion": 10, "lateral": 10, "twist": -30},
+        "neck": {"twist": -15},
+        "head": {"twist": -10},
+        "l_clavicle": {"protraction": 25},
+        "l_shoulder": {"flexion": -34, "abduction": 36},
+        "l_elbow": {"flexion": 63},
+        "r_shoulder": {"flexion": 38, "abduction": -15, "rotation": -31},
+        "r_elbow": {"flexion": 35},
+        "l_hip": {"flexion": 41, "abduction": 44, "rotation": 24},
+        "l_knee": {"flexion": 88},
+        "l_ankle": {"dorsiflexion": 30, "inversion": 26},
+        "r_hip": {"flexion": 41, "abduction": 44, "rotation": 24},
+        "r_knee": {"flexion": 88},
+        "r_ankle": {"dorsiflexion": 30, "inversion": 26}
+      },
+      "label": {"ko": "왼쪽 어깨 넣기", "en": "Left shoulder in"},
+      "scoring": {
+        "relations": [
+          {
+            "a": "l_wrist",
+            "b": "l_knee",
+            "radius": 0.05,
+            "tolerance": 0.06,
+            "label": "hand_on_knee"
+          },
+          {
+            "a": "r_wrist",
+            "b": "r_knee",
+            "radius": 0.05,
+            "tolerance": 0.06,
+            "label": "hand_on_knee"
+          }
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["squat", "press_left"], "seconds": 2.5},
+    {"hold": "press_left", "seconds": 5},
+    {"move": ["press_left", "squat"], "seconds": 2}
+  ],
+  "sides": "alternate",
+  "repetitions": 2,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": [],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "face": {"ko": "시선은 반대쪽 어깨 너머로!", "en": "Look over the opposite shoulder."},
+    "hand_on_knee": {
+      "ko": "손으로 무릎을 바깥으로 밀어, 무릎이 안으로 모이지 않게 하세요.",
+      "en": "Push the knee outward so it doesn't cave in."
+    },
+    "safety": {"ko": "무릎이 아프면 덜 앉으세요.", "en": "If your knees hurt, don't squat as low."},
+    "shoulder_line": {
+      "ko": "한쪽 어깨를 안쪽으로 깊이 넣으며 몸통을 비트세요.",
+      "en": "Press one shoulder in and twist your torso."
+    },
+    "start": {
+      "ko": "다리를 넓게 벌리고 발끝은 바깥쪽으로, 엉덩이를 낮추고 양손으로 무릎 안쪽을 짚으세요.",
+      "en": "Stand wide with toes turned out, lower your hips and place your hands inside your knees."
+    },
+    "switch": {"ko": "반대쪽 어깨를 넣어 볼게요.", "en": "Now press the other shoulder in."},
+    "thigh": {
+      "ko": "엉덩이를 낮추되 허벅지가 바닥과 평행한 정도까지만!",
+      "en": "Lower your hips, but only until your thighs are level with the floor."
+    },
+    "trunk": {
+      "ko": "등은 길게 펴고 상체를 살짝 앞으로 기울이세요.",
+      "en": "Keep your back long and lean slightly forward."
+    }
+  },
+  "_source": "Deck E12 (slide 22, stills e12_wide_squat_twist_a/b; the slide carries E11's caption). R9 section 5 E12: stance 2.0-3.0 shoulder widths (2.2 authored), knee angle 85-120 (92 authored), knees over the feet, hands on the knees, shoulder line about 22 deg off horizontal (29 deg as seen from the front, inside R9's frontal proxy of 25-45) with the pressed shoulder lower and at the midline, about 43 deg of trunk rotation, head toward the high shoulder. Deviation: the deck's straight pressing arm cannot be reproduced inside the joint limits with this skeleton's proportions (the knees cannot go far enough out), so both elbows bend (pressed side 63, other 35); see library/README.md. Poses derived in research/library_check/pose_design.py."
+}

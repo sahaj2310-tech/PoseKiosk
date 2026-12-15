@@ -1,0 +1,145 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "neck_extension_flexion",
+  "name": {"ko": "손 받치고 목 젖히기·숙이기", "en": "Supported neck look-up and nod"},
+  "category": "neck",
+  "difficulty": 2,
+  "about": {
+    "ko": "목 앞쪽과 뒤쪽 근육을 번갈아 부드럽게 늘려 줍니다. 두 손은 목을 받치기만 하고 머리를 누르지 마세요. 끝까지 젖히지 말고, 어지러우면 바로 멈추세요.",
+    "en": "Gently stretches the front and the back of the neck in turn. Your hands only support your neck: never press on your head. Do not tip your head back as far as it goes, and stop at once if you feel dizzy."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "hands": {
+      "pose": {
+        "l_shoulder": {"flexion": 161, "abduction": 5, "rotation": -28},
+        "l_elbow": {"flexion": 148},
+        "r_shoulder": {"flexion": 161, "abduction": 5, "rotation": -28},
+        "r_elbow": {"flexion": 148}
+      },
+      "label": {"ko": "두 손으로 목 뒤 받치기", "en": "Hands behind the head"},
+      "scoring": {
+        "relations": [
+          {
+            "a": "nose",
+            "b": "l_ear",
+            "radius": 0,
+            "tolerance": 0.015,
+            "weight": 1,
+            "label": "head_pitch"
+          },
+          {
+            "a": "nose",
+            "b": "r_ear",
+            "radius": 0,
+            "tolerance": 0.015,
+            "weight": 1,
+            "label": "head_pitch"
+          }
+        ]
+      }
+    },
+    "up": {
+      "pose": {
+        "neck": {"flexion": -28},
+        "head": {"flexion": -17}
+      },
+      "inherit": "hands",
+      "label": {"ko": "위 보기", "en": "Look up"},
+      "scoring": {
+        "relations": [
+          {
+            "a": "nose",
+            "b": "l_ear",
+            "radius": 0,
+            "tolerance": 0.015,
+            "weight": 1,
+            "label": "head_pitch"
+          },
+          {
+            "a": "nose",
+            "b": "r_ear",
+            "radius": 0,
+            "tolerance": 0.015,
+            "weight": 1,
+            "label": "head_pitch"
+          }
+        ]
+      }
+    },
+    "down": {
+      "pose": {
+        "neck": {"flexion": 30},
+        "head": {"flexion": 12}
+      },
+      "inherit": "hands",
+      "label": {"ko": "턱 당기기", "en": "Chin down"},
+      "scoring": {
+        "relations": [
+          {
+            "a": "nose",
+            "b": "l_ear",
+            "radius": 0,
+            "tolerance": 0.015,
+            "weight": 1,
+            "label": "head_pitch"
+          },
+          {
+            "a": "nose",
+            "b": "r_ear",
+            "radius": 0,
+            "tolerance": 0.015,
+            "weight": 1,
+            "label": "head_pitch"
+          }
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["hands", "up"], "seconds": 3},
+    {"hold": "up", "seconds": 3},
+    {"move": ["up", "down"], "seconds": 4},
+    {"hold": "down", "seconds": 3},
+    {"move": ["down", "hands"], "seconds": 2}
+  ],
+  "sides": "none",
+  "repetitions": 2,
+  "scoring": {
+    "importance": {"neck": 0.3},
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": ["trunk"],
+    "safe_overshoot": 0.08,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "face": {
+      "ko": "턱을 천천히 들어 천장 쪽을 바라보세요. 끝까지 젖히지는 마세요.",
+      "en": "Slowly lift your chin and look toward the ceiling, but not as far as it goes."
+    },
+    "head_pitch": {"ko": "화면처럼 고개를 천천히 들거나 숙이세요.", "en": "Slowly lift or lower your head as shown."},
+    "head_pitch.lower": {
+      "ko": "턱을 가슴 쪽으로 조금 더 당겨 보세요.",
+      "en": "Tuck your chin a little more toward your chest."
+    },
+    "head_pitch.raise": {
+      "ko": "턱을 조금 더 들어 보세요. 끝까지는 아니에요.",
+      "en": "Lift your chin a little more, but not all the way."
+    },
+    "neck": {
+      "ko": "천천히 고개를 숙여 턱을 가슴 쪽으로 당기세요.",
+      "en": "Slowly lower your head, chin toward your chest."
+    },
+    "safety": {
+      "ko": "손으로 머리를 누르지 마세요. 어지러우면 바로 멈추세요.",
+      "en": "Don't press your head with your hands. Stop right away if you feel dizzy."
+    },
+    "start": {"ko": "두 손으로 목 뒤를 받치세요.", "en": "Support the back of your neck with both hands."},
+    "trunk": {"ko": "허리는 젖히지 말고 목만 움직이세요.", "en": "Don't arch your back; move only your neck."},
+    "upper_arm": {"ko": "팔꿈치는 앞으로 모아 주세요.", "en": "Keep your elbows forward."}
+  },
+  "_source": "Deck E02 (slide 11, stills e02_neck_extension_flexion_a/b). R9 section 5 E02 corrects the deck's 'face straight up' criterion: extension is scored to a sub-maximal 45 deg (F >= 35, ceiling 55) and the chin-down phase to 42 deg (T 35, ceiling 50; 38 was still below the distinguishability threshold). safe_overshoot is 0.08 instead of the default 0.15: the chin-down move starts from the look-up, and 15 % of its 87 deg excursion would still count 55 deg of flexion as on target, past R9's 50 deg ceiling; with 0.08 the reward stops near 49 deg in both directions. R9 prefers a side or 3/4 view, but with the elbows forward the near arm hides the face from the side and the occlusion model hides ear_mid off-front, so the compiler plans the front. Seen from the front the face and neck segments point almost at the camera (coverage about 0.4, the gate stays shut), so head pitch is scored as R9 measures it: the vertical offset of the nose from each ear (relations 'head_pitch', radius 0, tolerance 0.015 stature, weight 1; a 0.015 radius let a half-way look-up score about 80 %), with the neck segment down-weighted to 0.3. The wrist-to-ear_mid relation was dropped: the head moves 12 cm relative to the supporting hands between look-up and chin-down, mostly in depth, which closed the coverage gate; the arm segments keep the hands-behind-the-head posture as constraints. Amplitudes are the smallest one camera can tell apart from neutral at the front. Hands-behind-the-head pose derived in research/library_check/pose_design.py."
+}

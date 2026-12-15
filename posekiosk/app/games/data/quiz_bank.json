@@ -1,0 +1,246 @@
+{
+  "schema": "posekiosk.quiz/1",
+  "_comment": "Body quiz bank (docs/UI_DESIGN.md 6.6). Every answer is a key pose of a library exercise that the visitor answers by doing it (pose identification) or by pointing at it. 'which' questions show two stretches; 'ox' questions use two fixed gesture poses: O = both arms up, X = star. 'after' lists the exercises a question suits best (asked right after them). Sources for the facts: research/notes/R9_exercise_specs.md sections 4-5 (ACSM 2011, AAOS, NHS).",
+  "gestures": {
+    "o": {"exercise": "overhead_reach", "key": "up", "label": {"ko": "두 팔을 위로", "en": "Both arms up"}},
+    "x": {"exercise": "star_stretch", "key": "star", "label": {"ko": "별 자세", "en": "Star pose"}}
+  },
+  "questions": [
+    {
+      "id": "neck_side_muscles",
+      "kind": "which",
+      "region": "neck",
+      "after": ["neck_side_tilt", "neck_extension_flexion"],
+      "question": {"ko": "목 옆과 어깨 위쪽 근육(상부 승모근)을 늘여 주는 동작은?",
+                   "en": "Which move stretches the side of the neck and the top of the shoulder (upper trapezius)?"},
+      "answers": [
+        {"exercise": "neck_side_tilt", "key": "left", "label": {"ko": "고개 옆으로 기울이기", "en": "Tilt your head"}},
+        {"exercise": "star_stretch", "key": "star", "label": {"ko": "별 자세", "en": "Star pose"}}
+      ],
+      "correct": 0,
+      "highlight": ["neck"],
+      "explain": {"ko": "귀를 어깨 쪽으로 기울이면 반대쪽 목과 어깨 위 근육이 늘어나요. 어깨는 내리고 천천히!",
+                  "en": "Tilting an ear toward the shoulder stretches the other side of the neck. Keep the shoulders down and go slowly."}
+    },
+    {
+      "id": "side_trunk",
+      "kind": "which",
+      "region": "trunk",
+      "after": ["standing_side_bend", "star_stretch"],
+      "question": {"ko": "옆구리 근육(복사근)을 길게 늘여 주는 동작은?",
+                   "en": "Which move lengthens the side of your trunk (the obliques)?"},
+      "answers": [
+        {"exercise": "standing_side_bend", "key": "left", "label": {"ko": "옆으로 기울이기", "en": "Side bend"}},
+        {"exercise": "goalpost_chest_opener", "key": "open", "label": {"ko": "팔 벌려 W", "en": "Arms in a W"}}
+      ],
+      "correct": 0,
+      "highlight": ["trunk"],
+      "explain": {"ko": "한 팔을 귀 옆으로 뻗고 옆으로 기울이면 옆구리와 등 옆 근육이 늘어나요. 가슴은 정면을 향하게!",
+                  "en": "Reaching one arm up and leaning sideways lengthens the side of the trunk. Keep your chest facing forward."}
+    },
+    {
+      "id": "chest_opener",
+      "kind": "which",
+      "region": "shoulders",
+      "after": ["goalpost_chest_opener", "hands_behind_back_opener", "clasp_push_forward"],
+      "question": {"ko": "오래 앉아 있느라 움츠러든 가슴 앞쪽(대흉근)을 펴 주는 동작은?",
+                   "en": "Which move opens a chest that got tight from sitting (pectorals)?"},
+      "answers": [
+        {"exercise": "goalpost_chest_opener", "key": "open", "label": {"ko": "팔 벌려 W", "en": "Arms in a W"}},
+        {"exercise": "neck_side_tilt", "key": "left", "label": {"ko": "고개 옆으로 기울이기", "en": "Tilt your head"}}
+      ],
+      "correct": 0,
+      "highlight": ["shoulders", "chest"],
+      "explain": {"ko": "팔을 W 모양으로 벌리고 날개뼈를 살짝 모으면 가슴 근육이 열려요. 허리는 젖히지 않아요.",
+                  "en": "Opening the arms into a W and gently squeezing the shoulder blades opens the chest. Don't arch your back."}
+    },
+    {
+      "id": "triceps",
+      "kind": "which",
+      "region": "shoulders",
+      "after": ["overhead_triceps", "cross_body_shoulder"],
+      "question": {"ko": "위팔 뒤쪽 근육(삼두근)을 늘이는 동작은?",
+                   "en": "Which move stretches the back of your upper arm (triceps)?"},
+      "answers": [
+        {"exercise": "overhead_triceps", "key": "left", "label": {"ko": "머리 뒤로 팔꿈치 당기기", "en": "Elbow behind the head"}},
+        {"exercise": "cross_body_shoulder", "key": "left", "label": {"ko": "팔 가슴 앞으로 당기기", "en": "Arm across the chest"}}
+      ],
+      "correct": 0,
+      "highlight": ["arms"],
+      "explain": {"ko": "팔꿈치를 머리 뒤로 접어 당기면 삼두근이 늘어나요. 팔을 가슴 앞으로 당기면 어깨 뒤쪽이 늘어나요.",
+                  "en": "Folding the elbow behind your head stretches the triceps; pulling the arm across the chest stretches the back of the shoulder."}
+    },
+    {
+      "id": "rear_shoulder",
+      "kind": "which",
+      "region": "shoulders",
+      "after": ["cross_body_shoulder", "overhead_triceps"],
+      "question": {"ko": "어깨 뒤쪽 근육(후면 삼각근)을 늘이는 동작은?",
+                   "en": "Which move stretches the back of your shoulder (rear deltoid)?"},
+      "answers": [
+        {"exercise": "cross_body_shoulder", "key": "left", "label": {"ko": "팔 가슴 앞으로 당기기", "en": "Arm across the chest"}},
+        {"exercise": "overhead_reach", "key": "up", "label": {"ko": "두 팔 위로 뻗기", "en": "Reach overhead"}}
+      ],
+      "correct": 0,
+      "highlight": ["shoulders"],
+      "explain": {"ko": "팔을 가슴 앞으로 가로질러 당기면 어깨 뒤쪽이 늘어나요. 팔꿈치 관절이 아니라 위팔을 감싸 당겨요.",
+                  "en": "Pulling the arm across the chest stretches the back of the shoulder. Hold the upper arm, not the elbow joint."}
+    },
+    {
+      "id": "inner_thigh",
+      "kind": "which",
+      "region": "hips",
+      "after": ["side_lunge", "wide_squat_shoulder_twist"],
+      "question": {"ko": "허벅지 안쪽 근육(내전근)을 늘이는 동작은?",
+                   "en": "Which move stretches your inner thighs (adductors)?"},
+      "answers": [
+        {"exercise": "side_lunge", "key": "left", "label": {"ko": "옆으로 런지", "en": "Side lunge"}},
+        {"exercise": "neck_side_tilt", "key": "left", "label": {"ko": "고개 옆으로 기울이기", "en": "Tilt your head"}}
+      ],
+      "correct": 0,
+      "highlight": ["legs"],
+      "explain": {"ko": "다리를 넓게 벌리고 한쪽 무릎을 굽히면 쭉 편 다리의 허벅지 안쪽이 늘어나요. 무릎은 발끝 방향으로!",
+                  "en": "With a wide stance, bending one knee stretches the inner thigh of the straight leg. Keep the knee over the toes."}
+    },
+    {
+      "id": "shoulder_twist",
+      "kind": "which",
+      "region": "hips",
+      "after": ["wide_squat_shoulder_twist", "side_lunge"],
+      "question": {"ko": "허벅지 안쪽과 등 윗부분을 한 번에 풀어 주는 동작은?",
+                   "en": "Which move loosens the inner thighs and the upper back at the same time?"},
+      "answers": [
+        {"exercise": "goalpost_chest_opener", "key": "open", "label": {"ko": "팔 벌려 W", "en": "Arms in a W"}},
+        {"exercise": "wide_squat_shoulder_twist", "key": "press_left", "label": {"ko": "앉아서 어깨 넣기", "en": "Squat and press a shoulder in"}}
+      ],
+      "correct": 1,
+      "highlight": ["hips", "back"],
+      "explain": {"ko": "넓게 앉아 어깨를 넣으며 몸통을 비틀면 허벅지 안쪽과 등 윗부분이 함께 풀려요. 무릎이 안으로 모이지 않게!",
+                  "en": "Twisting from a wide squat loosens the inner thighs and the upper back together. Don't let the knees cave in."}
+    },
+    {
+      "id": "full_body",
+      "kind": "which",
+      "region": "full",
+      "after": ["star_stretch", "overhead_reach"],
+      "question": {"ko": "팔다리를 크게 벌려 온몸을 한 번에 깨우는 동작은?",
+                   "en": "Which move wakes up the whole body at once, arms and legs wide?"},
+      "answers": [
+        {"exercise": "neck_side_tilt", "key": "left", "label": {"ko": "고개 옆으로 기울이기", "en": "Tilt your head"}},
+        {"exercise": "star_stretch", "key": "star", "label": {"ko": "별 자세", "en": "Star pose"}}
+      ],
+      "correct": 1,
+      "highlight": ["arms", "legs", "trunk"],
+      "explain": {"ko": "별 자세는 팔, 옆구리, 다리를 한꺼번에 길게 펴 줘요. 숨을 내쉬며 손끝과 발끝을 멀리!",
+                  "en": "The star pose lengthens the arms, the sides and the legs together. Breathe out and reach far."}
+    },
+    {
+      "id": "hold_time",
+      "kind": "ox",
+      "region": "",
+      "after": [],
+      "question": {"ko": "스트레칭 한 동작은 10~30초쯤 편하게 유지하는 게 좋다!",
+                   "en": "Hold each stretch comfortably for about 10 to 30 seconds."},
+      "correct": "o",
+      "highlight": [],
+      "explain": {"ko": "맞아요! 근육이 충분히 늘어나도록 10~30초 정도 편하게 유지해요. (미국스포츠의학회 권고)",
+                  "en": "Right! Hold about 10 to 30 seconds so the muscle has time to lengthen (ACSM guidance)."}
+    },
+    {
+      "id": "no_bouncing",
+      "kind": "ox",
+      "region": "",
+      "after": ["standing_side_bend", "side_lunge"],
+      "question": {"ko": "스트레칭할 때 통통 반동을 주면 더 잘 늘어난다!",
+                   "en": "Bouncing during a stretch makes it work better."},
+      "correct": "x",
+      "highlight": [],
+      "explain": {"ko": "아니에요. 반동을 주면 근육이 오히려 버티며 다칠 수 있어요. 천천히 늘이고 멈춰서 숨을 쉬어요.",
+                  "en": "No. Bouncing makes the muscle tense up and can hurt it. Stretch slowly, then pause and breathe."}
+    },
+    {
+      "id": "no_pain",
+      "kind": "ox",
+      "region": "",
+      "after": [],
+      "question": {"ko": "스트레칭은 아플 때까지 해야 효과가 있다!",
+                   "en": "A stretch only works if it hurts."},
+      "correct": "x",
+      "highlight": [],
+      "explain": {"ko": "아니에요. 시원하게 당기는 느낌까지만 가요. 아프면 바로 조금 풀어 주세요.",
+                  "en": "No. Go only to a comfortable pull. If it hurts, ease off right away."}
+    },
+    {
+      "id": "breathe",
+      "kind": "ox",
+      "region": "",
+      "after": ["overhead_reach", "goalpost_chest_opener"],
+      "question": {"ko": "스트레칭하는 동안에는 숨을 꾹 참는 게 좋다!",
+                   "en": "Hold your breath while you stretch."},
+      "correct": "x",
+      "highlight": [],
+      "explain": {"ko": "아니에요. 숨을 참으면 몸이 굳어요. 천천히 내쉬면서 늘이면 더 부드럽게 풀려요.",
+                  "en": "No. Holding your breath stiffens the body. Breathe out slowly as you stretch and it eases."}
+    },
+    {
+      "id": "shoulders_down",
+      "kind": "ox",
+      "region": "neck",
+      "after": ["neck_side_tilt", "neck_extension_flexion"],
+      "question": {"ko": "목 스트레칭을 할 때 어깨는 귀 쪽으로 으쓱 올린다!",
+                   "en": "During a neck stretch, shrug your shoulders up toward your ears."},
+      "correct": "x",
+      "highlight": ["neck"],
+      "explain": {"ko": "아니에요. 어깨는 편하게 내리고 고개만 움직여야 목 옆이 제대로 늘어나요.",
+                  "en": "No. Keep the shoulders relaxed and down and move only your head, so the neck really stretches."}
+    },
+    {
+      "id": "start_easy",
+      "kind": "ox",
+      "region": "",
+      "after": [],
+      "question": {"ko": "몸이 아직 덜 풀렸다면, 처음에는 편한 범위에서 살살 시작한다!",
+                   "en": "When you are not warmed up yet, start gently within an easy range."},
+      "correct": "o",
+      "highlight": [],
+      "explain": {"ko": "맞아요! 처음엔 70~80% 정도만 늘이고, 몸이 데워지면 조금씩 넓혀 가요.",
+                  "en": "Right! Start at about 70 to 80 percent of your range and widen it as you warm up."}
+    },
+    {
+      "id": "how_often",
+      "kind": "ox",
+      "region": "",
+      "after": [],
+      "question": {"ko": "스트레칭은 일주일에 한 번만 해도 충분하다!",
+                   "en": "Stretching once a week is enough."},
+      "correct": "x",
+      "highlight": [],
+      "explain": {"ko": "아니에요. 일주일에 2~3번 이상, 매일 하면 더 좋아요. 짧게라도 자주!",
+                  "en": "No. At least two or three times a week, and daily is even better. Short and often!"}
+    },
+    {
+      "id": "chest_forward",
+      "kind": "ox",
+      "region": "trunk",
+      "after": ["standing_side_bend"],
+      "question": {"ko": "옆구리 늘리기를 할 때는 가슴을 앞으로 숙여야 한다!",
+                   "en": "In a side bend you should fold your chest forward."},
+      "correct": "x",
+      "highlight": ["trunk"],
+      "explain": {"ko": "아니에요. 가슴은 정면을 향한 채 옆으로만 기울여야 옆구리가 길게 늘어나요.",
+                  "en": "No. Keep your chest facing forward and lean only sideways, so the side really lengthens."}
+    },
+    {
+      "id": "balance_support",
+      "kind": "ox",
+      "region": "balance",
+      "after": ["standing_knee_hug", "standing_quad_stretch", "knee_lift_march"],
+      "question": {"ko": "한 발로 서는 동작이 흔들리면 벽이나 손잡이를 잡아도 된다!",
+                   "en": "If a one-leg stretch wobbles, it's fine to hold a wall or a rail."},
+      "correct": "o",
+      "highlight": ["legs"],
+      "explain": {"ko": "맞아요! 균형을 잡으면 늘이는 근육에 더 집중할 수 있어요. 안전이 먼저예요.",
+                  "en": "Right! With support you can focus on the stretch itself. Safety first."}
+    }
+  ]
+}

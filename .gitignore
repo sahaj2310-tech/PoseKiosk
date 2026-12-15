@@ -1,0 +1,25 @@
+# environment / caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# pose networks (not distributed; see README)
+models/
+
+# runtime data: local database, logs, recordings
+var/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+
+# documents and media are not part of this repository
+*.docx
+*.pptx
+*.pdf
+*.mp4
+*.wav
+!posekiosk/app/assets/sounds/*.wav

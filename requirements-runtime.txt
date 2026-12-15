@@ -1,0 +1,23 @@
+# PoseKiosk - the DELIVERED runtime environment (allow-list).
+# Rules: PROJECT_CONTEXT.md section 7.1/7.3, docs/ARCHITECTURE.md 13.3/13.4, research/notes/R6 and L1.
+# Installed only by scripts/deploy_env.ps1 into a fresh venv of the python.org (PSF-signed) CPython 3.13:
+#     python -m pip install --no-deps --only-binary=:all: -r requirements-runtime.txt
+# --no-deps is deliberate: openvino declares openvino-telemetry, which the runtime never imports and which must not
+# ship (telemetry). Nothing else may be added here; tests/scripts/test_scripts_static.py enforces the allow-list.
+# Versions pinned to the development venv (.venv) as installed on 2026-11-14.
+
+# NumPy: unsigned binaries, unavoidable (OpenVINO's Python API needs it) - the one set to sign or trust (R6 3.7).
+numpy==2.4.6
+# OpenVINO runtime (Intel-signed); pose models run on the GPU.
+openvino==2026.4.1
+# Qt for Python, LGPL modules only (The Qt Company-signed). Essentials = QtCore/Gui/Qml/Quick (+Shapes/Effects)/...
+PySide6-Essentials==6.12.0
+# Add-ons wheel is needed only for QtMultimedia (VideoOutput, sound) and QtTextToSpeech (both LGPL).
+# deploy_env.ps1 deletes every GPL-only or unused module it contains (Quick3D, Graphs, Charts, DataVisualization,
+# CanvasPainter, VirtualKeyboard, QuickTimeline, Lottie, HttpServer, NetworkAuth, QmlCompiler, Qt 3D, WebEngine, Pdf,
+# Designer, developer tools) and writes a manifest of what it removed.
+PySide6-Addons==6.12.0
+# Binding runtime required by PySide6-Essentials (same licence, Qt-signed).
+shiboken6==6.12.0
+# Pure Python: Media Foundation capture through COM (MIT).
+comtypes==1.5.0

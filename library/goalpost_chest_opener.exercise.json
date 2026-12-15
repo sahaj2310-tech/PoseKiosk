@@ -1,0 +1,64 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "goalpost_chest_opener",
+  "name": {"ko": "팔 벌려 가슴 열기", "en": "Goalpost chest opener"},
+  "category": "shoulder",
+  "difficulty": 1,
+  "about": {
+    "ko": "가슴(대흉근)과 어깨 앞쪽을 열어 줍니다. 날개뼈를 가볍게 모으고, 어깨가 아프면 팔을 조금 낮추세요.",
+    "en": "Opens the chest (pectorals) and the front of the shoulders. Squeeze your shoulder blades gently together, and lower your arms a little if your shoulders hurt."
+  },
+  "facing": "front",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "open": {
+      "pose": {
+        "l_clavicle": {"protraction": -15},
+        "l_shoulder": {"abduction": 90, "rotation": 90},
+        "l_elbow": {"flexion": 90},
+        "r_clavicle": {"protraction": -15},
+        "r_shoulder": {"abduction": 90, "rotation": 90},
+        "r_elbow": {"flexion": 90}
+      },
+      "label": {"ko": "팔 벌려 W 자세", "en": "Arms out like a goalpost"}
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "open"], "seconds": 3},
+    {"hold": "open", "seconds": 10},
+    {"move": ["open", "neutral"], "seconds": 3}
+  ],
+  "sides": "none",
+  "repetitions": 2,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": [],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "forearm": {
+      "ko": "손이 천장을 향하게 팔꿈치를 직각으로 굽히세요.",
+      "en": "Bend your elbows to a right angle, hands toward the ceiling."
+    },
+    "hold": {"ko": "숨을 천천히 내쉬세요. 숨을 참지 마세요.", "en": "Breathe out slowly; don't hold your breath."},
+    "shoulder_line": {
+      "ko": "날개뼈를 가볍게 모으고 가슴을 펴세요.",
+      "en": "Gently squeeze your shoulder blades and open your chest."
+    },
+    "start": {
+      "ko": "팔을 어깨 높이로 벌리고 팔꿈치를 굽혀 손이 위를 향하게 하세요.",
+      "en": "Raise your arms out to shoulder height and bend your elbows so your hands point up."
+    },
+    "trunk": {"ko": "허리가 꺾이지 않게 곧게 서세요.", "en": "Stand tall without arching your back."},
+    "upper_arm": {"ko": "팔꿈치를 어깨 높이에 맞추세요.", "en": "Bring your elbows level with your shoulders."}
+  },
+  "_source": "Additional safe classic (chest opener with the arms out) for walk-up use and the duel: front-observable and symmetric. Upper arms at shoulder height, forearms vertical (external rotation 90), shoulder blades drawn back."
+}

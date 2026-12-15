@@ -1,0 +1,88 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "side_lunge",
+  "name": {"ko": "옆으로 런지", "en": "Side lunge"},
+  "category": "hip",
+  "difficulty": 2,
+  "about": {
+    "ko": "펴진 다리의 허벅지 안쪽(내전근)을 늘려 줍니다. 굽힌 무릎이 발끝과 같은 방향을 향하게 하고, 무릎이 아프면 덜 굽히세요.",
+    "en": "Stretches the inner thigh (adductors) of the straight leg. Keep the bent knee pointing the same way as your toes, and bend it less if your knee hurts."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "wide": {
+      "pose": {
+        "l_shoulder": {"flexion": -20, "abduction": 41, "rotation": -66},
+        "l_elbow": {"flexion": 94},
+        "r_shoulder": {"flexion": -20, "abduction": 41, "rotation": -66},
+        "r_elbow": {"flexion": 94},
+        "l_hip": {"abduction": 23},
+        "l_ankle": {"inversion": 23},
+        "r_hip": {"abduction": 23},
+        "r_ankle": {"inversion": 23}
+      },
+      "label": {"ko": "다리 넓게, 양손 허리", "en": "Wide stance, hands on hips"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "l_hip", "radius": 0.04, "tolerance": 0.06, "label": "hand_on_hip"},
+          {"a": "r_wrist", "b": "r_hip", "radius": 0.04, "tolerance": 0.06, "label": "hand_on_hip"}
+        ]
+      }
+    },
+    "left": {
+      "pose": {
+        "spine": {"flexion": 10},
+        "l_shoulder": {"flexion": -20, "abduction": 41, "rotation": -66},
+        "l_elbow": {"flexion": 94},
+        "r_shoulder": {"flexion": -20, "abduction": 41, "rotation": -66},
+        "r_elbow": {"flexion": 94},
+        "l_hip": {"flexion": 37, "abduction": 14},
+        "l_knee": {"flexion": 74},
+        "l_ankle": {"dorsiflexion": 30, "inversion": 14},
+        "r_hip": {"flexion": 12, "abduction": 37},
+        "r_knee": {"flexion": 24},
+        "r_ankle": {"dorsiflexion": 12, "inversion": 35}
+      },
+      "label": {"ko": "왼쪽 무릎 굽히기", "en": "Bend the left knee"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "l_hip", "radius": 0.04, "tolerance": 0.06, "label": "hand_on_hip"},
+          {"a": "r_wrist", "b": "r_hip", "radius": 0.04, "tolerance": 0.06, "label": "hand_on_hip"}
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["wide", "left"], "seconds": 3},
+    {"hold": "left", "seconds": 10},
+    {"move": ["left", "wide"], "seconds": 2.5}
+  ],
+  "sides": "alternate",
+  "repetitions": 1,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": [],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "hand_on_hip": {"ko": "양손은 허리에 두세요.", "en": "Keep your hands on your hips."},
+    "hold": {"ko": "굽힌 무릎이 발끝 방향을 향하게 하세요.", "en": "Keep the bent knee pointing over your toes."},
+    "shin": {"ko": "반대쪽 다리는 길게 펴 주세요.", "en": "Keep the other leg long."},
+    "start": {
+      "ko": "다리를 넓게 벌리고 양손을 허리에 올리세요.",
+      "en": "Stand with your feet wide and your hands on your hips."
+    },
+    "switch": {"ko": "가운데로 돌아와 반대쪽입니다.", "en": "Come back to the middle; now the other side."},
+    "thigh": {
+      "ko": "한쪽 무릎을 굽히며 엉덩이를 그쪽으로 낮추세요.",
+      "en": "Bend one knee and lower your hips toward that side."
+    },
+    "trunk": {"ko": "가슴을 펴고 상체는 살짝만 숙이세요.", "en": "Lift your chest and lean forward only a little."}
+  },
+  "_source": "Additional safe classic (standing side lunge, adductor stretch) for walk-up use and the duel: frontal-plane movement, alternate sides, both feet stay on the floor. Ankles 2.5 shoulder widths apart, the pelvis moves toward the bending side with both feet planted (pose derived in research/library_check/pose_design.py)."
+}

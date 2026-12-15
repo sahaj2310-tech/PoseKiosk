@@ -1,0 +1,78 @@
+{
+  "_comment": "Strings of the games package (APP_CONTRACT 7): Pose Wall, body quiz, duel extras.",
+  "games": {
+    "wall": {
+      "title": "Pose Wall",
+      "tagline": "Fit your body through the hole in the wall!",
+      "rule_fit": "Hold the shape when the wall arrives",
+      "rule_lives": "Three crashes and the game is over",
+      "ready": "Ready",
+      "hold": "Hold it!",
+      "pass": "Through!",
+      "perfect": "Perfect!",
+      "crash": "Bump!",
+      "crash_sub": "No worries, next wall!",
+      "crash_last": "That was the last heart",
+      "well_done": "Well played!",
+      "well_done_sub": "You kept moving to the very end",
+      "points": "+{n}",
+      "multiplier": "×{n}",
+      "streak": "{n} in a row",
+      "wall_n": "Wall {n}",
+      "next": "Coming up",
+      "this_pose": "Make this shape",
+      "game_over": "Game over!",
+      "best_streak": "Best streak {n}",
+      "walls_passed": "{n} walls passed",
+      "new_best": "Today's best!",
+      "rank": "#{n} today",
+      "board": "Today's ranking",
+      "together": "Fit through together",
+      "player_fit": "P{n} through",
+      "player_miss": "P{n} so close"
+    },
+    "quiz": {
+      "title": "Body quiz",
+      "intro": "Body quiz time!",
+      "how": "Do the pose you think is right",
+      "how_pose": "Check your pose in the mirror",
+      "how_point": "You can also point at a card",
+      "how_ox": "O = both arms up · X = star pose",
+      "kind_which": "Which move is it?",
+      "kind_ox": "O or X?",
+      "mine": "Your answer",
+      "near": "Looks like {letter}",
+      "hold_it": "{letter} - hold it a moment!",
+      "back_to_course": "On to the next move in a moment",
+      "matching": "Reading your pose…",
+      "correct": "That's right!",
+      "nice_try": "So close!",
+      "answer_is": "The answer is {label}",
+      "timeout": "Time's up",
+      "why": "Good to know",
+      "region": {
+        "neck": "Neck",
+        "shoulders": "Shoulders",
+        "trunk": "Trunk",
+        "hips": "Hips & thighs",
+        "legs": "Legs",
+        "balance": "Balance",
+        "full": "Whole body",
+        "tips": "Stretching tips"
+      }
+    },
+    "duel": {
+      "lead": "{name} is ahead!",
+      "even": "Neck and neck!",
+      "reach": "Match",
+      "match_point": "Match point!",
+      "round_n": "Round {n}",
+      "winner": "Wins",
+      "replay": "A tie! Once more!"
+    },
+    "target": {
+      "duel": "This pose!",
+      "wall": "This shape!"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "_note": "세션(방문객 흐름) 패키지 문구. en.json 과 키가 같아야 합니다. {name} 은 값, {name|을} 은 받침에 맞는 조사.",
+  "session": {
+    "quit": "그만하기",
+    "skip": "건너뛰기",
+    "next": "다음",
+    "back": "뒤로",
+    "paused": {
+      "title": "잠깐 멈췄어요",
+      "sub": "거울 앞으로 돌아오면 이어서 해요",
+      "ends": "{seconds}초 뒤에 마칠게요"
+    },
+    "say": {
+      "next": "다음 동작, {name}"
+    },
+    "join": {
+      "touch": "눌러서 시작",
+      "touch_hint": "손을 들기 어렵다면 화면을 눌러도 돼요",
+      "companion_tap": "함께 온 분이 화면을 눌러 주세요",
+      "still_start": "가만히 서 있으면 3초 뒤에 시작해요"
+    },
+    "menu": {
+      "pick_course": "어떤 코스를 할까요?",
+      "course_meta": "{count}개 동작 · 약 {minutes}분",
+      "course_sub_many": "짧게도 길게도, 골라서 해요",
+      "friend_wait": "친구를 기다리는 중",
+      "friend_hint": "친구가 옆에 서서 손을 들면 시작해요",
+      "friend_touch": "친구 참여",
+      "players_two": "두 사람 준비 완료!",
+      "course_count": "{count}개 동작",
+      "course_meta_d": "{count}개 동작 · 약 {duration}",
+      "dur_s": "{n}초",
+      "dur_min": "{n}분"
+    },
+    "notice": {
+      "checking": "몸에 맞추는 중",
+      "two": "두 사람 모두 편하게 서 주세요",
+      "measuring": "몸 재는 중"
+    },
+    "course": {
+      "quiz_next": "다음 · 몸 퀴즈!",
+      "skipped": "건너뜀",
+      "side_left": "왼쪽",
+      "side_right": "오른쪽",
+      "side_now": "지금은 {side}",
+      "hold_left": "{seconds}초 더",
+      "reps": "{reps} / {total}회",
+      "cue_title": "코치의 한마디",
+      "safety": "아프면 바로 멈추세요",
+      "move_on": "어려우면 다음 동작으로 넘어가도 괜찮아요",
+      "moving_on": "다음 동작으로 넘어갈게요",
+      "turn_halfway": "중간에 몸을 돌려요"
+    },
+    "results": {
+      "quiz": "몸 퀴즈 {correct} / {total}",
+      "moves": "{count}개 동작 완료",
+      "best_move": "가장 잘한 동작",
+      "rounds": "라운드 기록",
+      "round": "{n}R",
+      "draw": "무승부",
+      "rank": "오늘 {rank}위!",
+      "you": "나",
+      "minutes": "{n}분 운동",
+      "tie": "무승부 · 둘 다 +1",
+      "balance_none": "좌우 비교 · -"
+    },
+    "duel": {
+      "need_two": "두 사람이 모두 거울 앞에 있어야 해요",
+      "replay": "동점! 한 번 더!",
+      "ready": "준비",
+      "average": "평균",
+      "seconds_unit": "초"
+    },
+    "ex_short": {
+      "clasp_push_forward": "등 윗부분을 둥글게 늘이고 가슴을 열어요",
+      "cross_body_shoulder": "어깨 뒤쪽을 늘이고 목도 함께 풀어요",
+      "crossed_leg_fold": "허벅지 뒤쪽과 엉덩이 바깥쪽을 늘여요",
+      "forward_lunge_hold": "뒷다리의 엉덩이 앞쪽과 허벅지 앞쪽을 늘여요",
+      "goalpost_chest_opener": "가슴과 어깨 앞쪽을 활짝 열어요",
+      "hands_behind_back_opener": "가슴을 펴고 목 뒤를 늘여요",
+      "knee_lift_march": "엉덩이를 깨우고 한 발 균형을 연습해요",
+      "neck_extension_flexion": "목 앞쪽과 뒤쪽을 번갈아 늘여요",
+      "neck_side_tilt": "목 옆과 어깨 위쪽을 부드럽게 늘여요",
+      "overhead_reach": "어깨와 옆구리를 위로 길게 늘여요",
+      "overhead_triceps": "위팔 뒤쪽과 겨드랑이 아래를 늘여요",
+      "side_lunge": "허벅지 안쪽을 길게 늘여요",
+      "standing_knee_hug": "엉덩이를 늘이고 한 발 균형을 연습해요",
+      "standing_quad_stretch": "허벅지 앞쪽을 늘이고 균형을 연습해요",
+      "standing_side_bend": "옆구리를 길게 늘여요",
+      "star_stretch": "팔다리를 별처럼 쭉 펴서 온몸을 늘여요",
+      "wide_fold_clasp": "허벅지 뒤쪽과 가슴, 어깨 앞쪽을 함께 늘여요",
+      "wide_squat_shoulder_twist": "허벅지 안쪽과 등 윗부분을 함께 늘여요"
+    }
+  }
+}

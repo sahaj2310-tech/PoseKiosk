@@ -1,0 +1,95 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "forward_lunge_hold",
+  "name": {"ko": "런지 자세", "en": "Forward lunge hold"},
+  "category": "leg",
+  "difficulty": 3,
+  "about": {
+    "ko": "뒷다리 엉덩관절 앞쪽(장요근)과 허벅지 앞쪽을 늘려 줍니다. 앞 무릎은 발목 위에 두고 안쪽으로 무너지지 않게 하세요. 균형이 어려우면 손잡이를 잡고 앞 무릎을 덜 굽혀도 돼요.",
+    "en": "Stretches the front of the back leg's hip (iliopsoas) and thigh. Keep the front knee over the ankle and do not let it collapse inward. If balance is hard, hold the rail and bend the front knee less."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "left": {
+      "pose": {
+        "pelvis": {"flexion": 20},
+        "spine": {"flexion": -12},
+        "chest": {"flexion": -3},
+        "neck": {"flexion": -6},
+        "l_shoulder": {"flexion": 13, "abduction": -5, "rotation": -9},
+        "l_elbow": {"flexion": 49},
+        "r_shoulder": {"flexion": 16, "abduction": -24, "rotation": -20},
+        "r_elbow": {"flexion": 42},
+        "l_hip": {"flexion": 100},
+        "l_knee": {"flexion": 80},
+        "r_hip": {"flexion": -30},
+        "r_knee": {"flexion": 22},
+        "r_ankle": {"dorsiflexion": 25}
+      },
+      "label": {"ko": "왼발 앞으로 런지", "en": "Left leg forward"},
+      "scoring": {
+        "relations": [
+          {
+            "a": "l_wrist",
+            "b": "l_knee",
+            "radius": 0.05,
+            "tolerance": 0.06,
+            "label": "hands_on_knee"
+          },
+          {
+            "a": "r_wrist",
+            "b": "l_knee",
+            "radius": 0.05,
+            "tolerance": 0.06,
+            "label": "hands_on_knee"
+          },
+          {"a": "l_wrist", "b": "r_wrist", "label": "hands_together"}
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "left"], "seconds": 3},
+    {"hold": "left", "seconds": 15},
+    {"move": ["left", "neutral"], "seconds": 3}
+  ],
+  "sides": "alternate",
+  "repetitions": 1,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": ["trunk"],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "hands_on_knee": {
+      "ko": "두 손은 앞 무릎 위에 가볍게 올리세요.",
+      "en": "Rest both hands lightly on the front knee."
+    },
+    "hold": {"ko": "앞 무릎이 안쪽으로 무너지지 않게 하세요.", "en": "Don't let the front knee collapse inward."},
+    "safety": {
+      "ko": "균형 잡기 어려우면 손잡이를 잡고 앞 무릎을 덜 굽히세요.",
+      "en": "If balance is hard, hold the rail and bend the front knee less."
+    },
+    "shin": {"ko": "뒷다리는 뒤로 쭉 뻗으세요.", "en": "Stretch the back leg straight behind you."},
+    "start": {
+      "ko": "옆으로 돌아 서서, 한 발을 앞으로 크게 내디디세요.",
+      "en": "Stand side-on and take a big step forward."
+    },
+    "switch": {"ko": "천천히 일어나서 반대쪽 다리를 앞으로!", "en": "Come up slowly; now the other leg forward."},
+    "thigh": {
+      "ko": "앞 무릎을 90도로 굽히고, 무릎이 발목 위에 오게 하세요.",
+      "en": "Bend the front knee to 90 degrees, knee over the ankle."
+    },
+    "trunk": {"ko": "상체를 세우고 정면을 보세요.", "en": "Lift your chest and look forward."}
+  },
+  "_source": "Deck E13 (slide 23, stills e13_low_lunge_a/b). R9 section 5 E13 corrects the deck: a runner's lunge with the rear knee off the floor (rear knee 158 deg), front knee about 95-100 with a vertical shin, stride about 1.35 leg lengths, torso about 9 deg forward, hands stacked on the front knee; side view; supported variant noted. Pose derived with both feet planted in research/library_check/pose_design.py."
+}

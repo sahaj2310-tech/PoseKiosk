@@ -1,0 +1,668 @@
+{
+  "schema_version": 1,
+  "_about": "POSEKIOSK kiosk handover provisioning (R6 section 12, docs/ARCHITECTURE.md 13.5). Read by scripts/kiosk_common.psm1. Applied ONLY at handover by an administrator. Evidence tags in 'evidence' copy research/notes/R6_windows_kiosk.md: [P] primary source, [M] measured on this PC, [S] secondary, [I] inference, [U] unverified. 'verified': false marks best-effort actions; kiosk_status.ps1 reports them as such. Placeholders: {install_root} {data_root} {kiosk_user} {computer} {scripts_dir} {admin_desktop} {powershell} {system32}.",
+  "kiosk_user": "kiosk",
+  "install_root": "C:\\POSEKIOSK",
+  "data_root": "C:\\ProgramData\\POSEKIOSK",
+  "journal_path": "C:\\ProgramData\\POSEKIOSK-Provisioning\\journal.json",
+  "confirmation": {
+    "apply": "APPLY POSEKIOSK KIOSK ON {computer}",
+    "undo": "UNDO POSEKIOSK KIOSK ON {computer}"
+  },
+  "preflight": {
+    "min_build": 26100,
+    "expected_build": 26300,
+    "editions_pattern": "Pro|Enterprise|Education",
+    "min_free_gb": 10,
+    "psf_signer_pattern": "Python Software Foundation"
+  },
+  "never_touch": {
+    "_about": "Owner rule (PROJECT_CONTEXT 2, R6 3.9 and 12 'Do not do'): Smart App Control, Defender real-time protection and BitLocker are never changed by these scripts. kiosk_common.psm1 rejects any action whose target matches its protected patterns.",
+    "items": ["Smart App Control", "Microsoft Defender real-time / cloud / tamper protection", "BitLocker", "Windows Update services", "diagnostic data level", "Developer Mode", "machine-wide Winlogon Shell"]
+  },
+  "deploy": {
+    "_about": "Used by scripts/deploy_env.ps1. Runtime allow-list per PROJECT_CONTEXT section 7.1/7.3 and docs/ARCHITECTURE.md 13.3/13.4.",
+    "python_version_prefix": "3.13.",
+    "allowed_packages": ["numpy", "openvino", "pyside6-essentials", "pyside6-addons", "shiboken6", "comtypes"],
+    "allowed_packages_note": "shiboken6 is the binding runtime that PySide6-Essentials requires (same LGPL/Qt signer). PySide6-Addons is installed only for QtMultimedia and QtTextToSpeech; everything else it contains that is GPL-only or unused is deleted (qt_remove). openvino-telemetry is deliberately NOT installed (--no-deps): the openvino 2026.4.1 runtime has no Python import of it (checked 2026-11-14).",
+    "app_copy": [
+      { "from": "posekiosk", "exclude_dirs": ["__pycache__", "devtools"], "exclude_files": ["*.pyc", "*.pyo"] },
+      { "from": "config" },
+      { "from": "library", "optional": true },
+      { "from": "models\\ov" },
+      { "from": "scripts" },
+      { "from": "docs", "optional": true },
+      { "from": "requirements-runtime.txt" }
+    ],
+    "qt_remove": [
+      { "reason": "GPL-only Qt module (R7 2.2, L1 5.1/5.4)", "patterns": [
+        "Qt6Quick3D*.dll", "Qt6Graphs*.dll", "Qt6Charts*.dll", "Qt6DataVisualization*.dll", "Qt6CanvasPainter*.dll",
+        "Qt6VirtualKeyboard*.dll", "Qt6QuickTimeline*.dll", "Qt6Lottie*.dll", "Qt6HttpServer*.dll", "Qt6NetworkAuth*.dll",
+        "Qt6QmlCompiler*.dll",
+        "QtQuick3D.pyd", "QtQuick3D.pyi", "QtGraphs.pyd", "QtGraphs.pyi", "QtGraphsWidgets.pyd", "QtGraphsWidgets.pyi",
+        "QtCharts.pyd", "QtCharts.pyi", "QtDataVisualization.pyd", "QtDataVisualization.pyi", "QtCanvasPainter.pyd",
+        "QtCanvasPainter.pyi", "QtHttpServer.pyd", "QtHttpServer.pyi", "QtNetworkAuth.pyd", "QtNetworkAuth.pyi",
+        "qml\\QtQuick3D", "qml\\QtGraphs", "qml\\QtCharts", "qml\\QtDataVisualization", "qml\\QtQuick\\VirtualKeyboard",
+        "qml\\QtQuick\\Timeline",
+        "plugins\\platforminputcontexts\\qtvirtualkeyboardplugin.dll", "plugins\\vectorimageformats\\qlottievectorimage.dll",
+        "plugins\\qmltooling\\qmldbg_quick3dprofiler.dll", "plugins\\assetimporters",
+        "balsam.exe", "balsamui.exe", "qsb.exe"
+      ] },
+      { "reason": "Qt 3D (deprecated, not used; L1 5.4)", "patterns": [
+        "Qt63D*.dll", "Qt3D*.pyd", "Qt3D*.pyi", "qml\\Qt3D", "qml\\QtQuick\\Scene2D", "qml\\QtQuick\\Scene3D",
+        "plugins\\geometryloaders", "plugins\\renderers", "plugins\\renderplugins", "plugins\\sceneparsers"
+      ] },
+      { "reason": "WebEngine / Pdf / Designer and developer tools, not used at run time (L1 5.4, 11.1)", "patterns": [
+        "Qt6WebEngine*.dll", "QtWebEngine*.pyd", "QtWebEngine*.pyi", "QtWebEngineProcess.exe", "qml\\QtWebEngine",
+        "Qt6Pdf*.dll", "QtPdf*.pyd", "QtPdf*.pyi", "qml\\QtQuick\\Pdf",
+        "Qt6Designer*.dll", "QtDesigner.pyd", "QtDesigner.pyi", "designer.exe", "plugins\\designer",
+        "assistant.exe", "linguist.exe", "qmlcachegen.exe", "qmllint.exe", "qmlls.exe", "qmlformat.exe",
+        "qmltyperegistrar.exe", "qmlimportscanner.exe", "svgtoqml.exe", "uic.exe", "rcc.exe", "lupdate.exe", "lrelease.exe"
+      ] }
+    ],
+    "venv_scripts_keep": ["python.exe", "pythonw.exe", "activate", "activate.bat", "activate.fish", "Activate.ps1", "deactivate.bat"],
+    "venv_scripts_note": "Every other file in .venv\\Scripts is a console-script launcher generated by pip (pyside6-*.exe, f2py.exe, numpy-config.exe, ovc.exe, benchmark_app.exe, clear_comtypes_cache.exe): unsigned (f2py.exe NotSigned, checked 2026-11-14) and never used by the kiosk, so deploy_env.ps1 deletes them and lists them in the manifest.",
+    "licence_texts_required": ["LGPL-3.0", "GPL-3.0", "LGPL-2.1"],
+    "licence_texts_note": "The PySide6 wheels carry only a 470-byte commercial-licence stub (L1 5.3 item 3). Put LGPL-3.0.txt, GPL-3.0.txt and LGPL-2.1.txt (FFmpeg inside Qt Multimedia) in a folder and pass it as -LicenceTextsDir; the deploy report lists them as MISSING otherwise."
+  },
+  "actions": [
+    {
+      "id": "power_timeouts",
+      "tier": 1,
+      "risk": "low",
+      "verified": true,
+      "evidence": "R6 8.1: syntax [P]; GUIDs, aliases and today's values [M] (display 1800 s, sleep 1800 s, hibernate 0, disk 30 min).",
+      "description": {
+        "ko": "전원(AC) 상태에서 화면 끄기, 절전, 최대 절전, 디스크 끄기 시간을 모두 '안 함'(0)으로 설정합니다.",
+        "en": "On AC power: never turn off the display, never sleep, never hibernate, never spin down the disk (all timeouts 0)."
+      },
+      "apply": "powercfg /setacvalueindex SCHEME_CURRENT <subgroup> <setting> 0 for each item, then powercfg /setactive SCHEME_CURRENT (a powercfg /export backup of the active scheme is written next to the journal first).",
+      "read": "powercfg /qh SCHEME_CURRENT <subgroup> <setting>: the 'Current AC Power Setting Index' (last two hex lines are AC then DC; /qh because some settings are hidden from /query).",
+      "undo": "powercfg /setacvalueindex back to the journaled previous AC index, then powercfg /setactive SCHEME_CURRENT.",
+      "kind": "powercfg",
+      "items": [
+        { "subgroup": "SUB_VIDEO", "setting": "VIDEOIDLE", "value": 0, "label": "display off after (s)" },
+        { "subgroup": "SUB_SLEEP", "setting": "STANDBYIDLE", "value": 0, "label": "sleep after (s)" },
+        { "subgroup": "SUB_SLEEP", "setting": "HIBERNATEIDLE", "value": 0, "label": "hibernate after (s)" },
+        { "subgroup": "SUB_DISK", "setting": "DISKIDLE", "value": 0, "label": "disk off after (s)" }
+      ]
+    },
+    {
+      "id": "power_buttons_lid_wake",
+      "tier": 1,
+      "risk": "low",
+      "verified": true,
+      "evidence": "R6 8.1/7.4: PBUTTONACTION=1, SBUTTONACTION=1, CONSOLELOCK=1 today [M]. LIDACTION: powercfg /qh reports it (AC index 1 = sleep) even on this lid-less mini PC [M]; set to 0 for safety and skipped where a PC does not report it.",
+      "description": {
+        "ko": "전원 버튼은 '정상 종료'(직원이 짧게 누르면 안전하게 꺼짐), 절전 버튼·덮개 동작은 '아무 것도 안 함', 깨어날 때 암호 요구는 끔으로 설정합니다. (덮개가 없는 PC에서는 덮개 항목을 건너뜁니다.)",
+        "en": "Power button = clean shut-down (a short press by staff turns the kiosk off safely; the database is never cut mid-write); sleep button and lid = do nothing; no password on wake. The lid item is skipped on PCs without a lid."
+      },
+      "apply": "powercfg /setacvalueindex SCHEME_CURRENT SUB_BUTTONS PBUTTONACTION 3, SBUTTONACTION|LIDACTION 0; SUB_NONE CONSOLELOCK 0; powercfg /setactive SCHEME_CURRENT.",
+      "read": "powercfg /qh SCHEME_CURRENT SUB_BUTTONS <setting> and SUB_NONE CONSOLELOCK (hidden settings: /query prints nothing for them on this PC).",
+      "undo": "powercfg /setacvalueindex back to the journaled indices (today: 1, 1, 1), then /setactive.",
+      "kind": "powercfg",
+      "items": [
+        { "subgroup": "SUB_BUTTONS", "setting": "PBUTTONACTION", "value": 3, "label": "power button (3 = shut down cleanly; the PC sits inside the enclosure, so only staff can reach it)" },
+        { "subgroup": "SUB_BUTTONS", "setting": "SBUTTONACTION", "value": 0, "label": "sleep button (0 = do nothing)" },
+        { "subgroup": "SUB_BUTTONS", "setting": "LIDACTION", "value": 0, "label": "lid close (0 = do nothing)", "optional": true },
+        { "subgroup": "SUB_NONE", "setting": "CONSOLELOCK", "value": 0, "label": "require password on wake (0 = no)" }
+      ]
+    },
+    {
+      "id": "power_usb_suspend",
+      "tier": 1,
+      "risk": "low",
+      "verified": true,
+      "evidence": "R6 8.1: GUIDs and current values [M] (selective suspend 1, USB3 link PM 2); Microsoft recommends keeping selective suspend in general [P], the trade is accepted for an AC-only camera kiosk [I].",
+      "description": {
+        "ko": "USB 선택적 절전과 USB 3 링크 전원 관리를 끕니다. 카메라가 절전으로 끊기는 일을 막습니다.",
+        "en": "Disable USB selective suspend and USB 3 link power management so the camera is never power-managed away."
+      },
+      "apply": "powercfg /setacvalueindex SCHEME_CURRENT 2a737441-1930-4402-8d77-b2bebba308a3 48e6b7a6-50f5-4782-a5d4-53bb8f07e226 0 and ... d4e98f31-5ffe-4ce1-be31-1b38b384c009 0; /setactive.",
+      "read": "powercfg /qh SCHEME_CURRENT 2a737441-1930-4402-8d77-b2bebba308a3 <setting GUID>.",
+      "undo": "Restore the journaled indices (today 1 and 2), then /setactive.",
+      "kind": "powercfg",
+      "items": [
+        { "subgroup": "2a737441-1930-4402-8d77-b2bebba308a3", "setting": "48e6b7a6-50f5-4782-a5d4-53bb8f07e226", "value": 0, "label": "USB selective suspend (0 = disabled)" },
+        { "subgroup": "2a737441-1930-4402-8d77-b2bebba308a3", "setting": "d4e98f31-5ffe-4ce1-be31-1b38b384c009", "value": 0, "label": "USB 3 link power management (0 = off)" }
+      ]
+    },
+    {
+      "id": "kiosk_screensaver_off",
+      "tier": 1,
+      "risk": "low",
+      "verified": true,
+      "evidence": "R6 7.4: policy value [M]; needed because SetThreadExecutionState does not stop the screen saver [P].",
+      "description": {
+        "ko": "kiosk 사용자에게 화면 보호기를 끕니다 (정책).",
+        "en": "Screen saver off for the kiosk user (policy)."
+      },
+      "apply": "Write REG_SZ ScreenSaveActive=\"0\" in the kiosk user's hive (loaded with reg load while that user is signed out).",
+      "read": "Kiosk hive Software\\Policies\\Microsoft\\Windows\\Control Panel\\Desktop\\ScreenSaveActive.",
+      "undo": "Restore the journaled value, or delete it if it did not exist (and remove keys this script created if they are empty).",
+      "kind": "registry",
+      "items": [
+        { "hive": "KIOSK", "path": "Software\\Policies\\Microsoft\\Windows\\Control Panel\\Desktop", "name": "ScreenSaveActive", "type": "SZ", "value": "0" }
+      ]
+    },
+    {
+      "id": "windows_update_schedule",
+      "tier": 1,
+      "risk": "low",
+      "verified": true,
+      "evidence": "R6 7.1: AU policy values and active-hours values [P]. Active hours span at most 18 h [P]. NoAutoRebootWithLoggedOnUsers is NOT set because it makes active hours ineffective [P]; the nightly restart task applies pending updates. ExcludeWUDriversInQualityUpdate (already set) is left untouched [M].",
+      "description": {
+        "ko": "Windows 업데이트를 매일 03:00에 설치하도록 예약하고, 활동 시간(06:00-23:00)에는 자동 재시작하지 않게 합니다. 업데이트 서비스는 끄지 않습니다.",
+        "en": "Install Windows updates daily at 03:00 and never auto-restart during active hours 06:00-23:00. Update services stay on."
+      },
+      "apply": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU: NoAutoUpdate=0, AUOptions=4, ScheduledInstallDay=0, ScheduledInstallTime=3; ...\\WindowsUpdate: SetActiveHours=1, ActiveHoursStart=6, ActiveHoursEnd=23.",
+      "read": "The same registry values.",
+      "undo": "Restore each journaled value or delete it if it did not exist.",
+      "kind": "registry",
+      "items": [
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU", "name": "NoAutoUpdate", "type": "DWORD", "value": 0 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU", "name": "AUOptions", "type": "DWORD", "value": 4 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU", "name": "ScheduledInstallDay", "type": "DWORD", "value": 0 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU", "name": "ScheduledInstallTime", "type": "DWORD", "value": 3 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate", "name": "SetActiveHours", "type": "DWORD", "value": 1 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate", "name": "ActiveHoursStart", "type": "DWORD", "value": 6 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate", "name": "ActiveHoursEnd", "type": "DWORD", "value": 23 }
+      ]
+    },
+    {
+      "id": "windows_update_notifications_off",
+      "tier": 1,
+      "risk": "low",
+      "verified": true,
+      "evidence": "R6 7.1: SetUpdateNotificationLevel=1 + UpdateNotificationLevel=2 'Turn off all notifications, including restart warnings' [P][M]; Microsoft's own kiosk recommendation.",
+      "description": {
+        "ko": "업데이트 알림과 재시작 경고 팝업이 방문객 화면에 뜨지 않게 합니다.",
+        "en": "No update notifications or restart warnings on the visitor screen."
+      },
+      "apply": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate: SetUpdateNotificationLevel=1, UpdateNotificationLevel=2.",
+      "read": "The same registry values.",
+      "undo": "Restore each journaled value or delete it if it did not exist.",
+      "kind": "registry",
+      "items": [
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate", "name": "SetUpdateNotificationLevel", "type": "DWORD", "value": 1 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate", "name": "UpdateNotificationLevel", "type": "DWORD", "value": 2 }
+      ]
+    },
+    {
+      "id": "maintenance_window",
+      "tier": 1,
+      "risk": "low",
+      "verified": false,
+      "evidence": "Value names read from this PC's C:\\Windows\\PolicyDefinitions\\msched.admx/.adml (ActivationBoundaryPolicy 'Activation Boundary', default text 2000-01-01T02:00:00; RandomDelayPolicy 'Randomized' + 'Random Delay', default PT4H) [M]. That Automatic Maintenance then stays inside 04:45-05:00 on 26H2 is [I] - best effort.",
+      "description": {
+        "ko": "자동 유지 관리 시작 시각을 야간 재시작 뒤인 04:45로 정하고 지연을 최대 15분으로 제한합니다 (최선 노력, 미검증).",
+        "en": "Automatic Maintenance starts at 04:45, after the nightly restart, with at most 15 min random delay (best effort, unverified)."
+      },
+      "apply": "HKLM\\Software\\Policies\\Microsoft\\Windows\\Task Scheduler\\Maintenance: 'Activation Boundary'=\"2000-01-01T04:45:00\", Randomized=1, 'Random Delay'=\"PT15M\".",
+      "read": "The same registry values.",
+      "undo": "Restore each journaled value or delete it if it did not exist.",
+      "kind": "registry",
+      "items": [
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Task Scheduler\\Maintenance", "name": "Activation Boundary", "type": "SZ", "value": "2000-01-01T04:45:00" },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Task Scheduler\\Maintenance", "name": "Randomized", "type": "DWORD", "value": 1 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Task Scheduler\\Maintenance", "name": "Random Delay", "type": "SZ", "value": "PT15M" }
+      ]
+    },
+    {
+      "id": "defender_scan_schedule",
+      "tier": 1,
+      "risk": "low",
+      "verified": false,
+      "evidence": "R6 10: parameter names and defaults [P] (DisableCpuThrottleOnIdleScans default true = unthrottled idle scans). A gesture kiosk looks idle all day [M]; that this keeps scans out of visitor hours is [I] - best effort. Real-time, cloud and tamper protection are NOT touched.",
+      "description": {
+        "ko": "Defender 검사를 끄지 않고, 매일 04:30 빠른 검사로 예약하며 CPU 사용을 20%로 낮추고 유휴 검사 제한을 켭니다. 실시간 보호는 건드리지 않습니다.",
+        "en": "Schedule (not disable) Defender: daily quick scan at 04:30, 20 % average CPU, low priority, throttled idle scans, no catch-up scans. Real-time protection is untouched."
+      },
+      "apply": "Set-MpPreference -DisableCpuThrottleOnIdleScans $false -ScanAvgCPULoadFactor 20 -EnableLowCpuPriority $true -ScanParameters 1 -ScanScheduleDay 0 -ScanScheduleQuickScanTime 04:30:00 -DisableCatchupQuickScan $true -DisableCatchupFullScan $true",
+      "read": "Get-MpPreference, the same property names.",
+      "undo": "Set-MpPreference with the journaled previous values.",
+      "kind": "mppreference",
+      "items": [
+        { "name": "DisableCpuThrottleOnIdleScans", "value": false },
+        { "name": "ScanAvgCPULoadFactor", "value": 20 },
+        { "name": "EnableLowCpuPriority", "value": true },
+        { "name": "ScanParameters", "value": 1 },
+        { "name": "ScanScheduleDay", "value": 0 },
+        { "name": "ScanScheduleQuickScanTime", "value": "04:30:00" },
+        { "name": "DisableCatchupQuickScan", "value": true },
+        { "name": "DisableCatchupFullScan", "value": true }
+      ]
+    },
+    {
+      "id": "machine_interruptions_off",
+      "tier": 1,
+      "risk": "low",
+      "verified": true,
+      "evidence": "R6 7.2: all paths read from this PC's ADMX files [M]; lock-screen notifications also [P]. Machine-wide, but none of them limits the administrator's work.",
+      "description": {
+        "ko": "클라우드 알림, 잠금 화면 알림, 첫 로그인 애니메이션, 개인정보 설정 화면, 위젯, Recall/AI 분석, 게임 바 녹화를 끕니다.",
+        "en": "No cloud notifications, lock-screen notifications, first-sign-in animation, privacy-settings screen, widgets, Recall/AI analysis or Game Bar capture."
+      },
+      "apply": "HKLM policy values listed in items (R6 7.2).",
+      "read": "The same registry values.",
+      "undo": "Restore each journaled value or delete it if it did not exist.",
+      "kind": "registry",
+      "items": [
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CurrentVersion\\PushNotifications", "name": "NoCloudApplicationNotification", "type": "DWORD", "value": 1 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System", "name": "DisableLockScreenAppNotifications", "type": "DWORD", "value": 1 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System", "name": "EnableFirstLogonAnimation", "type": "DWORD", "value": 0 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\OOBE", "name": "DisablePrivacyExperience", "type": "DWORD", "value": 1 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Dsh", "name": "AllowNewsAndInterests", "type": "DWORD", "value": 0 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI", "name": "DisableAIDataAnalysis", "type": "DWORD", "value": 1 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI", "name": "AllowRecallEnablement", "type": "DWORD", "value": 0 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR", "name": "AllowGameDVR", "type": "DWORD", "value": 0 }
+      ]
+    },
+    {
+      "id": "kiosk_notifications_off",
+      "tier": 1,
+      "risk": "low",
+      "verified": true,
+      "evidence": "R6 7.2: policy paths from this PC's ADMX files [M].",
+      "description": {
+        "ko": "kiosk 사용자에게 토스트 알림, 알림 센터, Copilot을 끕니다.",
+        "en": "Toasts, notification center and Copilot off for the kiosk user."
+      },
+      "apply": "Kiosk hive policies: PushNotifications\\NoToastApplicationNotification=1, Explorer\\DisableNotificationCenter=1, WindowsCopilot\\TurnOffWindowsCopilot=1.",
+      "read": "The same values in the kiosk hive.",
+      "undo": "Restore each journaled value or delete it if it did not exist.",
+      "kind": "registry",
+      "items": [
+        { "hive": "KIOSK", "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\PushNotifications", "name": "NoToastApplicationNotification", "type": "DWORD", "value": 1 },
+        { "hive": "KIOSK", "path": "Software\\Policies\\Microsoft\\Windows\\Explorer", "name": "DisableNotificationCenter", "type": "DWORD", "value": 1 },
+        { "hive": "KIOSK", "path": "Software\\Policies\\Microsoft\\Windows\\WindowsCopilot", "name": "TurnOffWindowsCopilot", "type": "DWORD", "value": 1 }
+      ]
+    },
+    {
+      "id": "kiosk_tips_off",
+      "tier": 1,
+      "risk": "low",
+      "verified": false,
+      "evidence": "R6 7.2: the CloudContent policies are not honoured on Pro [P]; these ContentDeliveryManager / UserProfileEngagement user values are community-documented [U] - best effort, verify on 26H2.",
+      "description": {
+        "ko": "kiosk 사용자에게 팁, 추천, 제안, 'Windows 설정 마무리' 화면을 끕니다 (최선 노력, 미검증).",
+        "en": "Tips, suggestions, soft-landing and 'finish setting up' nags off for the kiosk user (best effort, unverified)."
+      },
+      "apply": "Kiosk hive Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager values = 0 and UserProfileEngagement\\ScoobeSystemSettingEnabled = 0.",
+      "read": "The same values in the kiosk hive.",
+      "undo": "Restore each journaled value or delete it if it did not exist.",
+      "kind": "registry",
+      "items": [
+        { "hive": "KIOSK", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SubscribedContent-310093Enabled", "type": "DWORD", "value": 0 },
+        { "hive": "KIOSK", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SubscribedContent-338389Enabled", "type": "DWORD", "value": 0 },
+        { "hive": "KIOSK", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SoftLandingEnabled", "type": "DWORD", "value": 0 },
+        { "hive": "KIOSK", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SystemPaneSuggestionsEnabled", "type": "DWORD", "value": 0 },
+        { "hive": "KIOSK", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SilentInstalledAppsEnabled", "type": "DWORD", "value": 0 },
+        { "hive": "KIOSK", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\UserProfileEngagement", "name": "ScoobeSystemSettingEnabled", "type": "DWORD", "value": 0 }
+      ]
+    },
+    {
+      "id": "kiosk_accessibility_hotkeys",
+      "tier": 1,
+      "risk": "low",
+      "verified": false,
+      "evidence": "R6 7.3: the API flags were measured (StickyKeys 0x1FE, ToggleKeys 0x3E, FilterKeys 0x7E) and the bits are [P]; that the registry mirror (decimal strings 498 / 50 / 114) is honoured at logon is [I] - best effort. The app also clears the hotkeys through SystemParametersInfo at run time (Tier 0).",
+      "description": {
+        "ko": "kiosk 사용자에게 고정 키·토글 키·필터 키 단축키(Shift 5번 등)와 확인 팝업을 끕니다 (최선 노력).",
+        "en": "Sticky/Toggle/Filter key shortcut hotkeys and their confirmation pop-ups off for the kiosk user (best effort)."
+      },
+      "apply": "Kiosk hive Control Panel\\Accessibility\\StickyKeys Flags=\"498\", ToggleKeys Flags=\"50\", Keyboard Response Flags=\"114\" (REG_SZ).",
+      "read": "The same values in the kiosk hive.",
+      "undo": "Restore each journaled value or delete it if it did not exist.",
+      "kind": "registry",
+      "items": [
+        { "hive": "KIOSK", "path": "Control Panel\\Accessibility\\StickyKeys", "name": "Flags", "type": "SZ", "value": "498" },
+        { "hive": "KIOSK", "path": "Control Panel\\Accessibility\\ToggleKeys", "name": "Flags", "type": "SZ", "value": "50" },
+        { "hive": "KIOSK", "path": "Control Panel\\Accessibility\\Keyboard Response", "name": "Flags", "type": "SZ", "value": "114" }
+      ]
+    },
+    {
+      "id": "wer_localdumps",
+      "tier": 1,
+      "risk": "low",
+      "verified": true,
+      "evidence": "R6 6: LocalDumps key, DumpFolder (REG_EXPAND_SZ), DumpCount, DumpType 1 = mini; works even if WER is disabled [P]. Whether WER creates a missing DumpFolder itself is [U]; kiosk_folder_permissions creates the data root.",
+      "description": {
+        "ko": "python.exe / pythonw.exe가 비정상 종료하면 미니 덤프를 C:\\ProgramData\\POSEKIOSK\\dumps 에 최대 10개 남깁니다.",
+        "en": "Native crashes of python.exe / pythonw.exe leave up to 10 mini dumps in C:\\ProgramData\\POSEKIOSK\\dumps."
+      },
+      "apply": "HKLM\\SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps\\python.exe and \\pythonw.exe: DumpFolder, DumpCount=10, DumpType=1.",
+      "read": "The same registry values.",
+      "undo": "Restore each journaled value or delete it if it did not exist (empty keys created here are removed).",
+      "kind": "registry",
+      "items": [
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps\\python.exe", "name": "DumpFolder", "type": "EXPAND_SZ", "value": "%ProgramData%\\POSEKIOSK\\dumps" },
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps\\python.exe", "name": "DumpCount", "type": "DWORD", "value": 10 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps\\python.exe", "name": "DumpType", "type": "DWORD", "value": 1 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps\\pythonw.exe", "name": "DumpFolder", "type": "EXPAND_SZ", "value": "%ProgramData%\\POSEKIOSK\\dumps" },
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps\\pythonw.exe", "name": "DumpCount", "type": "DWORD", "value": 10 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps\\pythonw.exe", "name": "DumpType", "type": "DWORD", "value": 1 }
+      ]
+    },
+    {
+      "id": "escape_hatch_undo_shortcut",
+      "tier": 1,
+      "risk": "low",
+      "verified": true,
+      "evidence": "R6 12 escape hatch 5: kiosk_undo.ps1 must be reachable from the administrator account. Plain local .cmd files run under Smart App Control [P] and a locally written file carries no Mark-of-the-Web [I].",
+      "description": {
+        "ko": "관리자 바탕 화면에 '되돌리기' 실행 파일(POSEKIOSK kiosk undo.cmd)을 만듭니다. 관리자 권한으로 실행하면 kiosk_undo.ps1 이 확인 후 모든 변경을 되돌립니다.",
+        "en": "Put 'POSEKIOSK kiosk undo.cmd' on the administrator's desktop; run as administrator, it starts kiosk_undo.ps1 (which still asks before changing anything)."
+      },
+      "apply": "Write {admin_desktop}\\POSEKIOSK kiosk undo.cmd (ASCII).",
+      "read": "File exists with the expected content.",
+      "undo": "Delete the file if this script created it, or restore its previous content.",
+      "kind": "file",
+      "items": [
+        { "path": "{admin_desktop}\\POSEKIOSK kiosk undo.cmd", "content": [
+          "@echo off",
+          "rem POSEKIOSK kiosk - emergency undo of the Windows kiosk provisioning (written by kiosk_apply.ps1).",
+          "rem Right-click this file and choose 'Run as administrator'. Nothing changes before you type the confirmation.",
+          "net session >nul 2>&1",
+          "if errorlevel 1 (",
+          "  echo Right-click this file and choose 'Run as administrator'.",
+          "  pause",
+          "  exit /b 1",
+          ")",
+          "\"{powershell}\" -NoProfile -ExecutionPolicy Bypass -File \"{scripts_dir}\\kiosk_undo.ps1\" -Apply",
+          "pause"
+        ] }
+      ]
+    },
+    {
+      "id": "kiosk_account",
+      "tier": 2,
+      "risk": "medium",
+      "verified": true,
+      "evidence": "R6 5: kiosk = local STANDARD user [P]; New-LocalUser / Add-LocalGroupMember are inbox cmdlets. An existing account is never modified, only reported.",
+      "description": {
+        "ko": "로컬 표준 사용자 'kiosk' 를 만듭니다 (관리자 아님, 암호 만료 없음). 암호는 운영자가 입력하며 관리자 암호와 달라야 합니다.",
+        "en": "Create the local standard user 'kiosk' (not an administrator, password never expires). The operator types its password; it must differ from the administrator's."
+      },
+      "apply": "New-LocalUser -Name kiosk -Password <typed> -PasswordNeverExpires -UserMayNotChangePassword -AccountNeverExpires; Add-LocalGroupMember -SID S-1-5-32-545 (Users).",
+      "read": "Get-LocalUser kiosk (exists, enabled) and Get-LocalGroupMember Administrators / Users.",
+      "undo": "Remove-LocalUser kiosk if this script created it (the profile folder C:\\Users\\kiosk is left; delete it in System Properties > User Profiles).",
+      "kind": "local_user",
+      "items": [
+        { "name": "{kiosk_user}", "full_name": "POSEKIOSK Kiosk", "description": "PoseKiosk (standard user, auto-logon)" }
+      ]
+    },
+    {
+      "id": "kiosk_folder_permissions",
+      "tier": 2,
+      "risk": "medium",
+      "verified": false,
+      "evidence": "R6 12 Tier 1 item 1 and 3.9a: kiosk needs read/execute on the install root and modify on the data root [I]. ACL rules are standard icacls usage [I]; the exact effective rights are reported by kiosk_status.ps1.",
+      "description": {
+        "ko": "C:\\POSEKIOSK 은 kiosk 가 읽기/실행만 하도록(수정 불가), C:\\ProgramData\\POSEKIOSK 은 kiosk 가 수정할 수 있도록 권한을 설정합니다.",
+        "en": "C:\\POSEKIOSK becomes read/execute-only for users (the kiosk cannot modify the software); C:\\ProgramData\\POSEKIOSK is created and made modifiable by the kiosk."
+      },
+      "apply": "icacls \"{install_root}\" /inheritance:r /grant:r Administrators:(OI)(CI)F SYSTEM:(OI)(CI)F Users:(OI)(CI)RX; icacls \"{data_root}\" /grant {computer}\\kiosk:(OI)(CI)M (folder created if missing).",
+      "read": "Get-Acl: expected allow rules present, no write rights for Users / Authenticated Users / kiosk on the install root.",
+      "undo": "Set-Acl with the journaled SDDL (access part); a folder this script created is removed only if it is still empty.",
+      "kind": "directory_acl",
+      "items": [
+        { "path": "{install_root}", "create": false,
+          "icacls": ["/inheritance:r", "/grant:r", "*S-1-5-32-544:(OI)(CI)F", "*S-1-5-18:(OI)(CI)F", "*S-1-5-32-545:(OI)(CI)RX"],
+          "expect_allow": [["S-1-5-32-545", "ReadAndExecute"]],
+          "expect_no_write": ["S-1-5-32-545", "S-1-5-11", "{kiosk_user}"] },
+        { "path": "{data_root}", "create": true,
+          "icacls": ["/grant", "{computer}\\{kiosk_user}:(OI)(CI)M"],
+          "expect_allow": [["{kiosk_user}", "Modify"]],
+          "expect_no_write": [] }
+      ]
+    },
+    {
+      "id": "hibernate_off",
+      "tier": 2,
+      "risk": "medium",
+      "verified": true,
+      "evidence": "R6 8.1: powercfg /hibernate off also removes Fast Startup [P]; hibernation enabled today (HibernateEnabledDefault=1, powercfg /a lists Hibernate and Fast Startup) [M].",
+      "description": {
+        "ko": "최대 절전 모드와 빠른 시작을 끕니다 (hiberfil.sys 삭제). 전원이 끊긴 뒤 항상 깨끗하게 부팅합니다.",
+        "en": "Turn hibernation and Fast Startup off (removes hiberfil.sys) so every power-on is a clean boot."
+      },
+      "apply": "powercfg /hibernate off",
+      "read": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\HibernateEnabled, or HibernateEnabledDefault while powercfg has never written the former (this PC: HibernateEnabledDefault=1 [M]).",
+      "undo": "powercfg /hibernate on if it was on before.",
+      "kind": "hibernate",
+      "items": [ { "enabled": false } ]
+    },
+    {
+      "id": "autologon_sysinternals",
+      "tier": 2,
+      "risk": "medium",
+      "verified": true,
+      "evidence": "R6 5: Sysinternals Autologon stores the password as an LSA secret, Microsoft-signed [P]; Shift at sign-in skips auto-logon [P]; AutoAdminLogon is REG_SZ here [M]. The script does NOT download or run Autologon - manual step, verified afterwards. '/accepteula' and the exact command-line form are [U].",
+      "description": {
+        "ko": "kiosk 계정 자동 로그인을 Sysinternals Autologon 으로 운영자가 직접 설정합니다 (스크립트는 다운로드/실행하지 않고 절차만 안내하고 결과를 확인합니다).",
+        "en": "Auto-logon of the kiosk account with Sysinternals Autologon, done by the operator by hand (the script neither downloads nor runs it; it prints the steps and verifies the result)."
+      },
+      "apply": "MANUAL: run Autologon64.exe (Microsoft-signed, copied from a USB stick) as administrator: user kiosk, domain {computer}, the kiosk password, Enable. The script first journals the Winlogon values so the undo can restore them.",
+      "read": "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon: AutoAdminLogon=\"1\", DefaultUserName=kiosk, no plaintext DefaultPassword, IgnoreShiftOverride not 1.",
+      "undo": "Restore the journaled Winlogon values (AutoAdminLogon back to \"0\"), then run Autologon64.exe and press Disable to delete the LSA secret (manual).",
+      "kind": "manual",
+      "snapshot": [
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon", "name": "AutoAdminLogon" },
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon", "name": "DefaultUserName" },
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon", "name": "DefaultDomainName" }
+      ],
+      "items": [
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon", "name": "AutoAdminLogon", "expect": "equals", "value": "1" },
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon", "name": "DefaultUserName", "expect": "equals", "value": "{kiosk_user}" },
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon", "name": "DefaultPassword", "expect": "absent" },
+        { "hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon", "name": "IgnoreShiftOverride", "expect": "not_equals", "value": "1" }
+      ],
+      "steps": {
+        "ko": [
+          "1. 인터넷이 되는 다른 PC에서 https://learn.microsoft.com/sysinternals/downloads/autologon 의 Autologon.zip 을 받아 USB로 옮깁니다 (브라우저로 이 PC에 직접 받지 않기: Mark-of-the-Web).",
+          "2. Autologon64.exe 파일 속성 > 디지털 서명이 'Microsoft Corporation' 인지 확인합니다.",
+          "3. Autologon64.exe 를 관리자 권한으로 실행: Username = {kiosk_user}, Domain = {computer}, Password = kiosk 암호, 'Enable' 클릭.",
+          "4. 이 PC에서 kiosk_status.ps1 을 다시 실행해 autologon_sysinternals 가 applied 인지 확인합니다.",
+          "5. 재부팅해서 kiosk 로 자동 로그인되는지, Shift 를 누른 채로는 관리자로 로그인할 수 있는지 확인합니다."
+        ],
+        "en": [
+          "1. On another PC with internet, download Autologon.zip from https://learn.microsoft.com/sysinternals/downloads/autologon and copy it here on a USB stick (not through a browser on this PC: Mark-of-the-Web).",
+          "2. Check Autologon64.exe > Properties > Digital Signatures shows 'Microsoft Corporation'.",
+          "3. Run Autologon64.exe as administrator: Username = {kiosk_user}, Domain = {computer}, Password = the kiosk password, click 'Enable'.",
+          "4. Re-run kiosk_status.ps1 here and check that autologon_sysinternals reports applied.",
+          "5. Reboot: the PC must sign in as kiosk by itself, and holding Shift during sign-in must still offer the administrator."
+        ]
+      },
+      "undo_steps": {
+        "ko": [ "Autologon64.exe 를 관리자 권한으로 실행하고 'Disable' 을 눌러 LSA 에 저장된 암호를 지웁니다." ],
+        "en": [ "Run Autologon64.exe as administrator and click 'Disable' to delete the password stored as an LSA secret." ]
+      }
+    },
+    {
+      "id": "assert_autologon_task",
+      "tier": 2,
+      "risk": "medium",
+      "verified": false,
+      "evidence": "R6 5: an interactive logon by another user overwrites DefaultUserName and breaks auto-logon [P]; Microsoft suggests a script that re-asserts it [P]. Register-ScheduledTask cmdlets [P]; behaviour of the boot trigger before Winlogon reads the value is [I].",
+      "description": {
+        "ko": "관리자가 로그인한 뒤에도 다음 부팅에서 다시 kiosk 로 자동 로그인되도록, 부팅 시 SYSTEM 작업이 DefaultUserName 을 kiosk 로 되돌립니다.",
+        "en": "A SYSTEM task at every boot resets Winlogon DefaultUserName to kiosk, so an administrator's maintenance logon does not break auto-logon."
+      },
+      "apply": "Register-ScheduledTask \\POSEKIOSK\\AssertAutologonUser: at startup, SYSTEM, reg.exe add \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\" /v DefaultUserName /t REG_SZ /d kiosk /f",
+      "read": "Get-ScheduledTask -TaskPath \\POSEKIOSK\\ -TaskName AssertAutologonUser: action, principal, trigger.",
+      "undo": "Unregister-ScheduledTask if it did not exist before, otherwise re-register the journaled task XML.",
+      "kind": "scheduled_task",
+      "items": [ { "template": "assert_autologon", "task_path": "\\POSEKIOSK\\", "task_name": "AssertAutologonUser" } ]
+    },
+    {
+      "id": "kiosk_supervisor_task",
+      "tier": 2,
+      "risk": "medium",
+      "verified": false,
+      "evidence": "R6 4 option A (Explorer shell + at-logon task): cmdlets and settings [P] (Priority 4 = normal class; default 7 = below normal; default 3-day limit; IgnoreNew). ExecutionTimeLimit 0 -> PT0S = unlimited and repetition without duration = indefinite are [U] on this build; kiosk_status.ps1 reads them back.",
+      "description": {
+        "ko": "kiosk 로그인 시 scripts\\run_kiosk.ps1 로 'python -m posekiosk.supervisor' 를 시작하고, 1분마다 살아 있는지 확인해 꺼져 있으면 다시 시작하는 작업을 등록합니다.",
+        "en": "At kiosk logon (and every minute as a safety net, ignored while running) start 'python -m posekiosk.supervisor' through scripts\\run_kiosk.ps1; normal priority, no time limit."
+      },
+      "apply": "Register-ScheduledTask \\POSEKIOSK\\KioskSupervisor: {powershell} -NoProfile -NonInteractive -ExecutionPolicy Bypass -WindowStyle Hidden -File \"{install_root}\\scripts\\run_kiosk.ps1\" -OnStop SignOut; triggers AtLogOn(kiosk) + every 1 min; principal kiosk Interactive Limited; Priority 4, ExecutionTimeLimit 0, MultipleInstances IgnoreNew.",
+      "read": "Get-ScheduledTask \\POSEKIOSK\\KioskSupervisor: action, principal, priority, time limit, instances, triggers.",
+      "undo": "Unregister-ScheduledTask if it did not exist before, otherwise re-register the journaled task XML.",
+      "kind": "scheduled_task",
+      "items": [ { "template": "kiosk_supervisor", "task_path": "\\POSEKIOSK\\", "task_name": "KioskSupervisor", "repeat_minutes": 1 } ]
+    },
+    {
+      "id": "nightly_restart_task",
+      "tier": 2,
+      "risk": "medium",
+      "verified": true,
+      "evidence": "R6 11: SYSTEM daily restart task [P]; shutdown /r /f /t 60 switches are standard [U - not re-fetched]. Order of the night: 03:00 updates, 04:00 restart, 04:30 Defender quick scan, 04:45 maintenance.",
+      "description": {
+        "ko": "매일 04:00에 PC를 재시작하는 SYSTEM 작업을 등록합니다 (업데이트 적용, 메모리 정리). 그 시각에 PC가 꺼져 있었다면 나중에 따라 실행하지 않습니다.",
+        "en": "Restart the PC every day at 04:00 (SYSTEM task; applies updates, clears state). A missed run is NOT caught up later."
+      },
+      "apply": "Register-ScheduledTask \\POSEKIOSK\\NightlyRestart: daily 04:00, SYSTEM, {system32}\\shutdown.exe /r /f /t 60 /d p:0:0",
+      "read": "Get-ScheduledTask \\POSEKIOSK\\NightlyRestart.",
+      "undo": "Unregister-ScheduledTask if it did not exist before, otherwise re-register the journaled task XML.",
+      "kind": "scheduled_task",
+      "items": [ { "template": "nightly_restart", "task_path": "\\POSEKIOSK\\", "task_name": "NightlyRestart", "at": "04:00" } ]
+    },
+    {
+      "id": "smart_app_control_off",
+      "tier": 2,
+      "risk": "high",
+      "verified": false,
+      "evidence": "Owner decision 2026-11-14 (PROJECT_CONTEXT 7.8, ARCHITECTURE 13.5): no code signing, Smart App Control off at handover as a guided step - the operator switches it off in Windows Security, the script only reads the state. State value 0 off / 1 enforce / 2 evaluation [P][M] (R6 3.1). Turning it on again without a reinstall is documented for 26H2 [P] but a conflicting Learn page calls it one-way and required-only diagnostic data may prevent it [I] (R6 3.8): treat the undo as uncertain. The scripts never write this value (the engine rejects any write under Control\\CI).",
+      "description": {
+        "ko": "[소유자 결정] 운영자가 Windows 보안 앱에서 스마트 앱 컨트롤을 직접 끕니다. 스크립트는 절차를 안내하고 꺼졌는지만 확인합니다 (스크립트가 끄지 않음). 다시 켜는 것이 불가능할 수도 있습니다.",
+        "en": "[Owner decision] The operator switches Smart App Control off in the Windows Security app; the script prints the steps and only verifies the result (it never switches it itself). Turning it back on may not be possible."
+      },
+      "apply": "MANUAL: Windows Security > App & browser control > Smart App Control settings > Off (operator). Then reboot and do the offline start test. The script reads the state, it never writes it.",
+      "read": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\CI\\Policy\\VerifiedAndReputablePolicyState (read only): 0 = off.",
+      "undo": "MANUAL: Windows Security > App & browser control > Smart App Control settings > On, if Windows offers it (R6 3.8: may need a Windows reset). Nothing is written by the script.",
+      "kind": "manual",
+      "items": [
+        { "hive": "HKLM", "path": "SYSTEM\\CurrentControlSet\\Control\\CI\\Policy", "name": "VerifiedAndReputablePolicyState", "expect": "equals", "value": "0" }
+      ],
+      "steps": {
+        "ko": [
+          "1. Windows 보안 > 앱 및 브라우저 컨트롤 > 스마트 앱 컨트롤 설정 > '끄기' 를 운영자가 직접 선택합니다 (레지스트리나 스크립트로 끄지 마십시오).",
+          "2. kiosk_status.ps1 을 다시 실행해 smart_app_control_off 가 applied 인지 확인합니다.",
+          "3. 모든 네트워크를 끊은 상태로 재부팅하고, 키오스크가 스스로 시작해 모든 모드가 동작하는지 확인합니다 (오프라인 시작 시험).",
+          "4. 관리자 계정에서 kiosk_status.ps1 을 실행해 재부팅 이후 Code Integrity 3077 차단 이벤트가 없는지 확인합니다."
+        ],
+        "en": [
+          "1. The operator selects Windows Security > App & browser control > Smart App Control settings > 'Off' (never through the registry or a script).",
+          "2. Re-run kiosk_status.ps1: smart_app_control_off must report applied.",
+          "3. Disconnect every network, reboot, and check that the kiosk starts by itself and every mode works (offline start test).",
+          "4. From the administrator account run kiosk_status.ps1: no Code Integrity 3077 block events since the reboot."
+        ]
+      },
+      "undo_steps": {
+        "ko": [ "Windows 보안 > 앱 및 브라우저 컨트롤 > 스마트 앱 컨트롤 설정 에서 '켜기' 를 선택합니다. 선택할 수 없으면 Windows 초기화가 필요할 수 있습니다 (R6 3.8)." ],
+        "en": [ "Windows Security > App & browser control > Smart App Control settings > 'On'. If Windows does not offer it, a Windows reset may be needed (R6 3.8)." ]
+      }
+    },
+    {
+      "id": "korean_speech",
+      "tier": 2,
+      "risk": "low",
+      "optional": true,
+      "verified": false,
+      "evidence": "ARCHITECTURE 13.4: QtTextToSpeech only with an installed Korean voice; none installed today [M] (L1 8). Capability name Language.TextToSpeech~~~ko-KR~0.0.1.0 follows the Windows Features-on-Demand naming [I]; needs internet or a FoD source. Optional: run with -IncludeOptional or -Only korean_speech.",
+      "description": {
+        "ko": "(선택) Windows 한국어 음성 합성(TTS) 기능을 설치합니다. 인터넷 연결이 필요합니다.",
+        "en": "(Optional) Install the Windows Korean text-to-speech capability. Needs internet."
+      },
+      "apply": "Add-WindowsCapability -Online -Name Language.TextToSpeech~~~ko-KR~0.0.1.0",
+      "read": "Get-WindowsCapability -Online -Name Language.TextToSpeech~~~ko-KR~0.0.1.0 (State; needs elevation).",
+      "undo": "Remove-WindowsCapability -Online -Name ... if it was NotPresent before.",
+      "kind": "capability",
+      "items": [ { "name": "Language.TextToSpeech~~~ko-KR~0.0.1.0" } ]
+    },
+    {
+      "id": "kiosk_custom_shell",
+      "tier": 3,
+      "risk": "high",
+      "rehearse_first": true,
+      "verified": false,
+      "evidence": "R6 4 option B: per-user 'Custom User Interface' policy, HKCU ...\\Policies\\System\\Shell, ADMX-backed on Pro [M]. Side effects (no taskbar/toasts, AutoRestartShell semantics) are [U]. A broken command = black screen for the kiosk user only; recover with Shift at sign-in -> administrator -> kiosk_undo.ps1.",
+      "description": {
+        "ko": "[리허설 필수] kiosk 사용자만 탐색기 대신 run_kiosk.ps1 을 셸로 사용합니다. 실패하면 kiosk 화면이 검게 보이므로, 먼저 복구 절차(Shift 로그인 → 관리자 → 되돌리기)를 연습한 뒤에만 적용합니다.",
+        "en": "[Rehearse first] The kiosk user gets run_kiosk.ps1 as its shell instead of Explorer. If it fails the kiosk screen is black: rehearse the recovery (Shift at sign-in -> administrator -> undo) before applying."
+      },
+      "apply": "Kiosk hive Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\Shell (REG_SZ) = {powershell} -NoProfile -NonInteractive -ExecutionPolicy Bypass -WindowStyle Hidden -File \"{install_root}\\scripts\\run_kiosk.ps1\" -OnStop SignOut",
+      "read": "The same value in the kiosk hive.",
+      "undo": "Delete the value (or restore the journaled one). Never touches HKLM Winlogon Shell.",
+      "kind": "registry",
+      "items": [
+        { "hive": "KIOSK", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System", "name": "Shell", "type": "SZ",
+          "value": "\"{powershell}\" -NoProfile -NonInteractive -ExecutionPolicy Bypass -WindowStyle Hidden -File \"{install_root}\\scripts\\run_kiosk.ps1\" -OnStop SignOut" }
+      ]
+    },
+    {
+      "id": "kiosk_strict_interruptions",
+      "tier": 3,
+      "risk": "high",
+      "rehearse_first": true,
+      "verified": true,
+      "evidence": "R6 7.3: kiosk-hive policies from this PC's ADMX files [M]. Sign out stays available on purpose (escape hatch; NoLogoff is never set). Ctrl+Alt+Del, Alt+Tab and Alt+F4 cannot be blocked on Pro [P].",
+      "description": {
+        "ko": "[리허설 필수] kiosk 사용자에게 Windows 키 단축키, 작업 관리자, 화면 잠금, 암호 변경을 막습니다. 로그아웃은 탈출구이므로 막지 않습니다.",
+        "en": "[Rehearse first] For the kiosk user: no Windows-key shortcuts, no Task Manager, no Lock, no Change password. Sign out stays enabled (escape hatch)."
+      },
+      "apply": "Kiosk hive Policies\\Explorer\\NoWinKeys=1; Policies\\System\\DisableTaskMgr=1, DisableLockWorkstation=1, DisableChangePassword=1.",
+      "read": "The same values in the kiosk hive.",
+      "undo": "Restore each journaled value or delete it if it did not exist.",
+      "kind": "registry",
+      "items": [
+        { "hive": "KIOSK", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer", "name": "NoWinKeys", "type": "DWORD", "value": 1 },
+        { "hive": "KIOSK", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System", "name": "DisableTaskMgr", "type": "DWORD", "value": 1 },
+        { "hive": "KIOSK", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System", "name": "DisableLockWorkstation", "type": "DWORD", "value": 1 },
+        { "hive": "KIOSK", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System", "name": "DisableChangePassword", "type": "DWORD", "value": 1 }
+      ]
+    },
+    {
+      "id": "machine_strict_interruptions",
+      "tier": 3,
+      "risk": "high",
+      "rehearse_first": true,
+      "verified": false,
+      "evidence": "R6 7.3/7.4: AllowEdgeSwipe=0 is Pro-supported [P][M] (takes effect after Explorer restart/reboot); NoLockScreen=1 is listed for Pro in the CSP table [P] but older releases ignored it on Pro [U] - best effort. Machine-wide: also affects the administrator's touch gestures and lock screen.",
+      "description": {
+        "ko": "[리허설 필수] 화면 가장자리 스와이프(시스템 UI 호출)와 잠금 화면을 PC 전체에서 끕니다. 관리자 계정에도 적용됩니다.",
+        "en": "[Rehearse first] No edge swipes into system UI and no lock-screen page, machine-wide (also for the administrator)."
+      },
+      "apply": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\EdgeUI\\AllowEdgeSwipe=0; HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Personalization\\NoLockScreen=1.",
+      "read": "The same registry values.",
+      "undo": "Restore each journaled value or delete it if it did not exist.",
+      "kind": "registry",
+      "items": [
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\EdgeUI", "name": "AllowEdgeSwipe", "type": "DWORD", "value": 0 },
+        { "hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Personalization", "name": "NoLockScreen", "type": "DWORD", "value": 1 }
+      ]
+    },
+    {
+      "id": "processor_tuning",
+      "tier": 3,
+      "risk": "low",
+      "optional": true,
+      "rehearse_first": true,
+      "verified": false,
+      "evidence": "R6 8.3: PERFEPP/PERFEPP1=33 and CPMINCORES1=0 today [M]; meanings [P]; any benefit (first-frame latency jitter) is [I]. Keep only if a benchmark shows a gain.",
+      "description": {
+        "ko": "(선택, 벤치마크로 이득이 확인될 때만) 프로세서 에너지 성능 선호를 0으로, P-코어 파킹을 끕니다.",
+        "en": "(Optional, only if a benchmark shows a gain) Processor energy-performance preference 0 and no P-core parking."
+      },
+      "apply": "powercfg /setacvalueindex SCHEME_CURRENT SUB_PROCESSOR PERFEPP 0; PERFEPP1 0; CPMINCORES1 100; /setactive.",
+      "read": "powercfg /qh SCHEME_CURRENT SUB_PROCESSOR <setting>.",
+      "undo": "Restore the journaled indices (today 33, 33, 0), then /setactive.",
+      "kind": "powercfg",
+      "items": [
+        { "subgroup": "SUB_PROCESSOR", "setting": "PERFEPP", "value": 0, "label": "EPP class 0 (E-cores)" },
+        { "subgroup": "SUB_PROCESSOR", "setting": "PERFEPP1", "value": 0, "label": "EPP class 1 (P-cores)" },
+        { "subgroup": "SUB_PROCESSOR", "setting": "CPMINCORES1", "value": 100, "label": "P-core min unparked %" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "_note": "Visitor-facing text (English). Must have exactly the same keys as ko.json. {name} inserts a value; the Korean-only {name|particle} filter is never needed here.",
+  "app": {
+    "wordmark": "POSEKIOSK",
+    "tagline": "AI stretching mirror",
+    "brand": "POSEKIOSK",
+    "privacy_mark": "No video stored",
+    "language_name": "English",
+    "other_language_name": "한국어",
+    "quit": "Stop",
+    "back": "Back",
+    "loading": "Getting ready"
+  },
+  "attract": {
+    "line": "Come closer to begin",
+    "sub": "Stand in front of the mirror and an AI coach will stretch with you",
+    "coach_caption": "Follow along",
+    "someone_there": "Hi there! Come a little closer",
+    "hint": "The camera only reads your posture"
+  },
+  "approach": {
+    "title": "Stand on the footprints",
+    "sub": "Step inside the floor marks to begin",
+    "step_back": "One step back",
+    "step_forward": "One step forward",
+    "move_left": "A little to the left",
+    "move_right": "A little to the right",
+    "good": "Great, right there!",
+    "you": "You",
+    "zone": "Play area"
+  },
+  "join": {
+    "title": "Raise a hand above your head to start!",
+    "sub": "Lift one hand over your head and hold for a moment",
+    "hold": "Hold it… nice!",
+    "welcome": "Welcome, {name}!",
+    "second": "A friend can join by raising a hand too",
+    "gesture_label": "Raise a hand"
+  },
+  "menu": {
+    "title": "What shall we do?",
+    "hint": "Point and hold to choose",
+    "course": {
+      "title": "Stretch course",
+      "sub": "Follow along and learn · about 4 minutes"
+    },
+    "duel": {
+      "title": "2-player duel",
+      "sub": "Pose battle for two!",
+      "need_friend": "Call a friend",
+      "waiting": "Starts when a friend raises a hand · {seconds}s"
+    },
+    "wall": {
+      "title": "Pose Wall",
+      "sub": "Match the hole in the wall!"
+    },
+    "language": "한국어",
+    "players": "{count} player(s)"
+  },
+  "notice": {
+    "title": "Before we start",
+    "privacy": "No video is stored · only posture scores are recorded",
+    "privacy_video": "No video stored",
+    "privacy_score": "Scores only",
+    "privacy_anon": "Anonymous",
+    "stand": "Stand relaxed, arms down",
+    "measuring": "Fitting the coach to your body",
+    "done": "All set!",
+    "too_close": "A bit close · please take a step back",
+    "too_far": "A bit far · please take a step forward",
+    "not_visible": "Stand so your whole body is in view",
+    "caution": "Stop if anything hurts and go only as far as is comfortable"
+  },
+  "course": {
+    "title": "Stretch course",
+    "step": "{index} / {count}",
+    "intro_label": "This move",
+    "stretches": "Stretches your {part}",
+    "region_line": {
+      "neck": "Stretches your neck",
+      "shoulders": "Stretches your shoulders",
+      "trunk": "Stretches your trunk",
+      "hips": "Stretches your hips",
+      "legs": "Stretches your legs",
+      "balance": "Trains your balance",
+      "full": "Stretches your whole body"
+    },
+    "ready": "Ready…",
+    "go": "Go!",
+    "side_left": "Now the left side",
+    "side_right": "Now the right side",
+    "hold": "Hold for {seconds}s",
+    "hold_label": "Hold",
+    "reps": "{reps} / {total}",
+    "score_label": "Match",
+    "next": "Next move",
+    "great": "Great job!",
+    "good": "Nice!",
+    "keep_going": "Just a little more!",
+    "nice_try": "Good start!",
+    "result_label": "This move",
+    "tip": "Breathe out and ease into the stretch",
+    "facing_left": "Turn a little to your left",
+    "facing_right": "Turn a little to your right",
+    "facing_side": "Standing sideways helps me see",
+    "caution": "Go easy on your neck and lower back",
+    "paused": "We'll continue when you come back",
+    "coach": "Coach",
+    "follow": "Follow the coach",
+    "next_up": "Next · {name}",
+    "last": "Last move of the course",
+    "last_done": "Course complete!",
+    "best": "Best moment",
+    "tip_label": "One tip",
+    "sequence": "Today's course"
+  },
+  "cue": {
+    "generic": "Ease into the pose",
+    "verb": {
+      "raise": "Raise your {part} a little more",
+      "lower": "Lower your {part} a little",
+      "left": "Move your {part} to your left",
+      "right": "Move your {part} to your right",
+      "forward": "Bring your {part} forward",
+      "back": "Move your {part} back",
+      "closer": "Bring your {part} closer",
+      "adjust": "Adjust your {part}"
+    },
+    "relation": {
+      "closer": "Bring your {a} closer to your {b}",
+      "move_raise": "Raise your {a} a little more",
+      "move_lower": "Lower your {a} a little",
+      "move_left": "Move your {a} to your left",
+      "move_right": "Move your {a} to your right",
+      "move_forward": "Bring your {a} forward",
+      "move_back": "Move your {a} back",
+      "generic": "Check where your hands are"
+    },
+    "facing": {
+      "turn_left": "Turn a little to your left",
+      "turn_right": "Turn a little to your right",
+      "generic": "Turn the way the coach shows"
+    },
+    "visibility": {
+      "cannot_see": "I can't see you well · take a step back",
+      "lost": "Where did you go? Come back to the mirror",
+      "step_back": "Step back about {distance} m · I can't see your {element}",
+      "step_forward": "Step forward about {distance} m · I can't see your {element}",
+      "step_left": "Step about {distance} m to your left · I can't see your {element}",
+      "step_right": "Step about {distance} m to your right · I can't see your {element}",
+      "out_of_view": "Your {element} is outside the picture"
+    }
+  },
+  "part": {
+    "generic": "body",
+    "segment": {
+      "l_upper_arm": "left arm",
+      "l_forearm": "left forearm",
+      "r_upper_arm": "right arm",
+      "r_forearm": "right forearm",
+      "l_thigh": "left thigh",
+      "l_shin": "left lower leg",
+      "r_thigh": "right thigh",
+      "r_shin": "right lower leg",
+      "trunk": "upper body",
+      "shoulder_line": "shoulders",
+      "pelvis_line": "hips",
+      "neck": "head",
+      "ear_line": "head",
+      "face": "face",
+      "l_foot": "left foot",
+      "r_foot": "right foot",
+      "l_instep": "left foot",
+      "r_instep": "right foot",
+      "l_hand": "left hand",
+      "r_hand": "right hand"
+    },
+    "landmark": {
+      "l_wrist": "left hand",
+      "r_wrist": "right hand",
+      "l_elbow": "left elbow",
+      "r_elbow": "right elbow",
+      "l_knee": "left knee",
+      "r_knee": "right knee",
+      "l_hip": "left hip",
+      "r_hip": "right hip",
+      "hip_mid": "hips",
+      "l_ankle": "left ankle",
+      "r_ankle": "right ankle",
+      "ear_mid": "head",
+      "l_shoulder": "left shoulder",
+      "r_shoulder": "right shoulder"
+    },
+    "region": {
+      "neck": "Neck",
+      "shoulders": "Shoulders",
+      "trunk": "Trunk",
+      "hips": "Hips",
+      "balance": "Balance",
+      "legs": "Legs",
+      "full": "Full body"
+    }
+  },
+  "visibility": {
+    "title": "I can't see you well",
+    "step_back": "Please take a step back",
+    "step_forward": "Please take a step forward",
+    "step_left": "Please take a step to your left",
+    "step_right": "Please take a step to your right",
+    "out_of_view": "Step back into the picture",
+    "come_closer": "Please come one step closer",
+    "turn": "Turn your body toward the screen",
+    "turn_front": "Please turn toward the screen",
+    "move_center": "Please move to the middle",
+    "arms": "Keep your arms inside the picture",
+    "hands_visible": "Keep both hands in view",
+    "generic": "Please stand in front of the camera"
+  },
+  "facing": {
+    "good": "That's it, keep this direction!",
+    "turn_left_slight": "Turn slightly to your left",
+    "turn_left": "Turn to your left",
+    "turn_right_slight": "Turn slightly to your right",
+    "turn_right": "Turn to your right"
+  },
+  "brand": {
+    "name": "POSEKIOSK",
+    "tagline": "Stretch mirror"
+  },
+  "score": {
+    "label": "Match"
+  },
+  "hold": {
+    "label": "Hold"
+  },
+  "unit": {
+    "seconds": "s",
+    "reps": "reps"
+  },
+  "countdown": {
+    "go": "Go!"
+  },
+  "player": {
+    "short": "P%1"
+  },
+  "duel": {
+    "title": "2-player duel",
+    "round": "Round {n} / {count}",
+    "get_ready": "Same pose, who matches best?",
+    "go": "Go!",
+    "player1": "P1",
+    "player2": "P2",
+    "round_win": "{name} wins!",
+    "tie": "It's a tie!",
+    "winner": "{name} is the champion!",
+    "both_great": "You were both brilliant!",
+    "need_two": "This needs two players",
+    "score": "{a} : {b}",
+    "same_pose": "Match this pose"
+  },
+  "wall": {
+    "title": "Pose Wall",
+    "get_ready": "Make the same shape as the hole in the wall",
+    "pass": "Through!",
+    "miss": "So close!",
+    "streak": "{n} in a row!",
+    "lives": "Lives",
+    "score": "Score",
+    "speed_up": "Speeding up!",
+    "game_over": "Game over!",
+    "next_pose": "The coming wall's pose"
+  },
+  "results": {
+    "title": "Today's results",
+    "total": "Overall",
+    "stars": "{n} stars",
+    "exercises": "Per move",
+    "regions": "Score by body area",
+    "balance_even": "Your left and right sides stretched evenly",
+    "balance_left": "Your left side is a bit stiffer · try it once more on the left",
+    "balance_right": "Your right side is a bit stiffer · try it once more on the right",
+    "encourage": {
+      "high": "So flexible! Your body should feel lighter now",
+      "mid": "Nice! A little every day goes a long way",
+      "low": "Great start! It gets easier every time"
+    },
+    "best_streak": "Best streak {n}",
+    "top5": "Today's top 5",
+    "winner": "Winner",
+    "points": "{n} pts",
+    "percent": "{n}%",
+    "duel_cheer": "What a duel! Give each other a high five!",
+    "wall_cheer": "Feeling lighter? Go further next time!"
+  },
+  "survey": {
+    "title": "How was it today?",
+    "hint": "Point at a star and hold still",
+    "thanks": "Thanks for telling us!",
+    "skip": "Skip",
+    "star1": "Not great",
+    "star2": "So-so",
+    "star3": "Okay",
+    "star4": "Good",
+    "star5": "Loved it!"
+  },
+  "goodbye": {
+    "title": "Well done!",
+    "sub": "Have a glass of water, and see you again"
+  },
+  "offline": {
+    "title": "Getting ready",
+    "sub": "We'll be back in a moment",
+    "detail": "Reconnecting to the AI engine"
+  },
+  "nick": {
+    "format": "{adj} {animal}",
+    "adj": {
+      "0": "Brave",
+      "1": "Sparkly",
+      "2": "Easygoing",
+      "3": "Bold",
+      "4": "Kind",
+      "5": "Swift",
+      "6": "Bendy",
+      "7": "Steady",
+      "8": "Cheerful",
+      "9": "Calm",
+      "10": "Lively",
+      "11": "Clever"
+    },
+    "animal": {
+      "0": "Cat",
+      "1": "Otter",
+      "2": "Penguin",
+      "3": "Fox",
+      "4": "Panda",
+      "5": "Dolphin",
+      "6": "Squirrel",
+      "7": "Koala",
+      "8": "Owl",
+      "9": "Deer",
+      "10": "Hamster",
+      "11": "Turtle"
+    }
+  },
+  "admin": {
+    "title": "Administrator",
+    "pin": "Enter the PIN",
+    "pin_wrong": "Wrong PIN · {n} tries left",
+    "pin_locked": "Try again in {seconds}s",
+    "pin_change": "Choose a new PIN",
+    "exit": "Exit",
+    "dashboard": "Dashboard",
+    "camera": "Camera & calibration",
+    "zone": "Play zone",
+    "library": "Exercise library",
+    "studio": "Pose Studio",
+    "courses": "Courses",
+    "settings": "Settings",
+    "data": "Data & reports",
+    "diagnostics": "Diagnostics",
+    "start_kiosk": "Start kiosk",
+    "stop_kiosk": "Stop kiosk",
+    "engine": "Engine",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "simulated": "Simulated",
+    "fps": "{n} fps",
+    "latency": "{n} ms latency",
+    "people": "{n} people in view"
+  },
+  "fit": {
+    "title": "Let's fit the kiosk to this screen",
+    "reason": {
+      "first": "This is the first start on this screen. Choose how the kiosk should appear.",
+      "changed": "A different screen is connected than last time. Choose how the kiosk should appear.",
+      "always": "The kiosk is set to check the screen at every start.",
+      "admin": "Screen check opened from the admin settings.",
+      "forced": "The screen check was requested for this run."
+    },
+    "found": "Screen found",
+    "preview_window": "Preview window",
+    "resolution": "Resolution",
+    "orientation": "Orientation",
+    "layout": "Layout",
+    "orient": {
+      "portrait": "Portrait",
+      "landscape": "Landscape"
+    },
+    "class": {
+      "tower": "Tower",
+      "portrait": "Portrait",
+      "landscape": "Landscape",
+      "fixed": "Tower (fixed)"
+    },
+    "windows_turned": "Windows shows this screen turned by {deg}°",
+    "choose": "How should it fit?",
+    "option": {
+      "auto": {
+        "title": "Fit to this screen",
+        "desc": "Turns it if needed and re-arranges it to fill this screen"
+      },
+      "tower": {
+        "title": "Keep the tower layout",
+        "desc": "Keeps the 1337 × 3840 layout; the rest of the screen stays black"
+      },
+      "rotate_90": {
+        "title": "Rotate 90°",
+        "desc": "For a portrait panel that Windows reports as landscape (clockwise)"
+      },
+      "rotate_270": {
+        "title": "Rotate 270°",
+        "desc": "When 90° shows upside down (panel mounted the other way)"
+      }
+    },
+    "recommended": "Recommended",
+    "pinned": "Rotation is fixed at {deg}° by the setting display.rotation_deg",
+    "remember": "Remember for this screen",
+    "remember_on": "The next start will not ask again",
+    "remember_off": "Only for now: the next start asks again",
+    "confirm": "Use this and start",
+    "countdown": "Starting with “{choice}” in {seconds} s",
+    "later": "You can change this any time in Admin › Settings › Display",
+    "keys": "↑↓ choose · Enter confirm · Esc start now · R remember · L language",
+    "result": {
+      "fill": "Fills the whole screen",
+      "bars": "Black bars where the layout does not reach",
+      "turned": "turned {deg}°"
+    },
+    "zone": {
+      "mirror": "Mirror",
+      "coach": "Coach"
+    }
+  }
+}

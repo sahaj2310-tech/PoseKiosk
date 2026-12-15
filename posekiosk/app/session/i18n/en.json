@@ -1,0 +1,95 @@
+{
+  "_note": "Visitor-flow package strings (English). Keys must match ko.json.",
+  "session": {
+    "quit": "Stop",
+    "skip": "Skip",
+    "next": "Next",
+    "back": "Back",
+    "paused": {
+      "title": "Paused",
+      "sub": "Step back in front of the mirror to carry on",
+      "ends": "Ending in {seconds} s"
+    },
+    "say": {
+      "next": "Next move: {name}"
+    },
+    "join": {
+      "touch": "Tap to start",
+      "touch_hint": "Can't raise a hand? Tap the screen instead",
+      "companion_tap": "A companion can tap here",
+      "still_start": "Stand still to start"
+    },
+    "menu": {
+      "pick_course": "Which course?",
+      "course_meta": "{count} moves · about {minutes} min",
+      "course_sub_many": "Short or long - you choose",
+      "friend_wait": "Waiting for a friend",
+      "friend_hint": "Your friend stands beside you and raises a hand",
+      "friend_touch": "Add a friend",
+      "players_two": "Two players ready!",
+      "course_count": "{count} moves",
+      "course_meta_d": "{count} moves · about {duration}",
+      "dur_s": "{n} s",
+      "dur_min": "{n} min"
+    },
+    "notice": {
+      "checking": "Fitting to your body",
+      "two": "Both of you, please stand relaxed",
+      "measuring": "Measuring"
+    },
+    "course": {
+      "quiz_next": "Next · body quiz!",
+      "skipped": "Skipped",
+      "side_left": "left",
+      "side_right": "right",
+      "side_now": "Now the {side} side",
+      "hold_left": "{seconds} s more",
+      "reps": "{reps} / {total} reps",
+      "cue_title": "Coach says",
+      "safety": "Stop at once if it hurts",
+      "move_on": "It's fine to move on",
+      "moving_on": "On to the next move",
+      "turn_halfway": "You will turn half-way"
+    },
+    "results": {
+      "quiz": "Body quiz {correct} / {total}",
+      "moves": "{count} moves done",
+      "best_move": "Best move",
+      "rounds": "Rounds",
+      "round": "R{n}",
+      "draw": "Draw",
+      "rank": "#{rank} today!",
+      "you": "You",
+      "minutes": "{n} min of exercise",
+      "tie": "Tie · +1 each",
+      "balance_none": "Left vs right · -"
+    },
+    "duel": {
+      "need_two": "Both players need to be in front of the mirror",
+      "replay": "A tie! Once more!",
+      "ready": "Ready",
+      "average": "Average",
+      "seconds_unit": "s"
+    },
+    "ex_short": {
+      "clasp_push_forward": "Rounds your upper back, then opens your chest",
+      "cross_body_shoulder": "Stretches the back of your shoulder and your neck",
+      "crossed_leg_fold": "Stretches the backs of your thighs and your outer hip",
+      "forward_lunge_hold": "Stretches the front of your back hip and thigh",
+      "goalpost_chest_opener": "Opens your chest and the front of your shoulders",
+      "hands_behind_back_opener": "Opens your chest and stretches the back of your neck",
+      "knee_lift_march": "Wakes up your hips and practises balance",
+      "neck_extension_flexion": "Stretches the front and back of your neck in turn",
+      "neck_side_tilt": "Gently stretches the side of your neck",
+      "overhead_reach": "Lengthens your shoulders and sides upward",
+      "overhead_triceps": "Stretches the back of your upper arm and your side",
+      "side_lunge": "Lengthens your inner thigh",
+      "standing_knee_hug": "Stretches your buttock and practises balance",
+      "standing_quad_stretch": "Stretches the front of your thigh and practises balance",
+      "standing_side_bend": "Lengthens your side",
+      "star_stretch": "Stretches your whole body like a star",
+      "wide_fold_clasp": "Stretches the backs of your thighs, chest and shoulders",
+      "wide_squat_shoulder_twist": "Stretches your inner thighs and upper back"
+    }
+  }
+}

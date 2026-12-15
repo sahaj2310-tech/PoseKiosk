@@ -1,0 +1,67 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "star_stretch",
+  "name": {"ko": "별 자세로 쭉 펴기", "en": "Star stretch"},
+  "category": "full",
+  "difficulty": 1,
+  "about": {
+    "ko": "팔과 다리를 별처럼 벌려 어깨와 옆구리, 허벅지 안쪽을 함께 늘려 줍니다. 다리는 편한 너비로만 벌리고, 어깨를 귀 쪽으로 으쓱하지 마세요.",
+    "en": "Spreads the arms and legs like a star to stretch the shoulders, the sides of the trunk and the inner thighs together. Step only as wide as is comfortable and do not shrug your shoulders."
+  },
+  "facing": "front",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "star": {
+      "pose": {
+        "l_shoulder": {"abduction": 135},
+        "r_shoulder": {"abduction": 135},
+        "l_hip": {"abduction": 16},
+        "l_ankle": {"inversion": 16},
+        "r_hip": {"abduction": 16},
+        "r_ankle": {"inversion": 16}
+      },
+      "label": {"ko": "별 자세", "en": "Star"}
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "star"], "seconds": 3},
+    {"hold": "star", "seconds": 8},
+    {"move": ["star", "neutral"], "seconds": 3}
+  ],
+  "sides": "none",
+  "repetitions": 2,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": [],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "forearm": {"ko": "팔꿈치를 쭉 펴세요.", "en": "Straighten your elbows."},
+    "hold": {
+      "ko": "손끝과 발끝으로 길게 뻗으며 숨을 내쉬세요.",
+      "en": "Grow long through your fingers and feet, and breathe out."
+    },
+    "shoulder_line": {
+      "ko": "어깨는 귀에서 멀리 내리세요.",
+      "en": "Keep your shoulders down, away from your ears."
+    },
+    "start": {
+      "ko": "다리를 넓게 벌리고 두 팔을 비스듬히 위로 쭉 뻗으세요.",
+      "en": "Step your feet wide and reach both arms up and out."
+    },
+    "thigh": {
+      "ko": "다리를 어깨보다 조금 넓게 벌리세요.",
+      "en": "Step your feet a little wider than your shoulders."
+    },
+    "upper_arm": {"ko": "두 팔을 V 자로 높이 뻗으세요.", "en": "Reach your arms high, in a V."}
+  },
+  "_source": "Additional safe classic for the duel and the pose wall: a symmetric, frontal-plane shape (arms abducted 135 deg in a V, ankles 1.6 shoulder widths apart), fully observable from the front, no balance demand."
+}

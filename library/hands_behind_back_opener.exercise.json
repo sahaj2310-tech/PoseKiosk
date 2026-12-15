@@ -1,0 +1,99 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "hands_behind_back_opener",
+  "name": {"ko": "뒤로 깍지 끼고 가슴 펴기", "en": "Hands-behind-back chest opener"},
+  "category": "shoulder",
+  "difficulty": 2,
+  "about": {
+    "ko": "가슴(대흉근)과 어깨 앞쪽을 열어 주고, 고개를 숙이며 목 뒤를 늘립니다. 허리를 꺾거나 상체를 숙이지 마세요. 어깨가 빠진 적이 있거나 어깨 수술을 받았다면 하지 마세요.",
+    "en": "Opens the chest (pectorals) and the front of the shoulders, then stretches the back of the neck as you bow your head. Do not arch your lower back or lean forward. Skip it if you have ever dislocated a shoulder or had shoulder surgery."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "open": {
+      "pose": {
+        "chest": {"flexion": -8},
+        "neck": {"flexion": -8},
+        "head": {"flexion": -10},
+        "l_clavicle": {"protraction": -20},
+        "l_shoulder": {"flexion": -42},
+        "r_clavicle": {"protraction": -20},
+        "r_shoulder": {"flexion": -42}
+      },
+      "label": {"ko": "깍지 끼고 가슴 펴기", "en": "Clasp and open the chest"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "r_wrist", "label": "hands_clasped"}
+        ]
+      }
+    },
+    "bow": {
+      "pose": {
+        "neck": {"flexion": 25},
+        "head": {"flexion": 10},
+        "l_shoulder": {"flexion": -53, "abduction": 10, "rotation": -52},
+        "l_elbow": {"flexion": 78},
+        "r_shoulder": {"flexion": -53, "abduction": 10, "rotation": -52},
+        "r_elbow": {"flexion": 78}
+      },
+      "label": {"ko": "고개 숙이기", "en": "Bow the head"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "r_wrist", "label": "hands_clasped"}
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "open"], "seconds": 3},
+    {"hold": "open", "seconds": 10},
+    {"move": ["open", "bow"], "seconds": 3},
+    {"hold": "bow", "seconds": 5},
+    {"move": ["bow", "neutral"], "seconds": 2}
+  ],
+  "sides": "none",
+  "repetitions": 2,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": [],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "forearm": {"ko": "팔꿈치를 쭉 펴세요.", "en": "Straighten your elbows."},
+    "hands_clasped": {
+      "ko": "두 손은 등 뒤에서 깍지를 낀 채로 두세요.",
+      "en": "Keep your hands clasped behind your back."
+    },
+    "neck": {
+      "ko": "이제 천천히 고개를 숙여 목 뒤를 늘려 주세요.",
+      "en": "Now slowly lower your head to stretch the back of your neck."
+    },
+    "safety": {"ko": "어깨가 아프면 팔을 덜 드세요.", "en": "If your shoulders hurt, lift your arms less."},
+    "shoulder_line": {
+      "ko": "어깨를 뒤로 모으고 가슴을 활짝 여세요.",
+      "en": "Draw your shoulders back and open your chest."
+    },
+    "start": {
+      "ko": "등 뒤에서 깍지를 끼고 팔을 쭉 펴세요.",
+      "en": "Clasp your hands behind your back and straighten your arms."
+    },
+    "trunk": {
+      "ko": "상체를 앞으로 숙이지 말고, 허리가 꺾이지 않게 배에 힘을 주세요.",
+      "en": "Don't lean forward, and tighten your core so your back doesn't arch."
+    },
+    "upper_arm": {
+      "ko": "깍지 낀 팔을 등에서 살짝 떼어 뒤로 들어 주세요.",
+      "en": "Lift your clasped arms a little away from your back."
+    }
+  },
+  "_source": "Deck E04 (slide 13, stills e04_hands_behind_back_a/b). Criteria and cues: R9 section 5 E04 (phase A: straight arms, shoulder extension T 30 (42 authored: 35 could not be told from standing with one camera at the recommended 60 deg facing; ceiling 50), chest tall, gaze up about 20; phase B: elbows bent, hands at the low back, head bowed about 35). R9 rates it side view: facing 'auto'. Poses derived in research/library_check/pose_design.py."
+}

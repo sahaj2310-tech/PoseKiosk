@@ -1,0 +1,38 @@
+[project]
+name = "posekiosk"
+version = "0.1.0"
+description = "PoseKiosk: dataset-free pose authoring, personalised reprojection scoring, and an interactive stretching mirror"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "numpy>=2.4",
+    "scipy>=1.18",
+    "openvino>=2026.4",
+    "opencv-python>=5.0",
+    "PySide6>=6.12",
+    "psutil>=7",
+    "pillow>=13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "nncf>=3.4", "onnx>=1.23", "onnxruntime>=1.32", "huggingface_hub"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+ignore = ["E501"]
+
+[tool.pyright]
+pythonVersion = "3.13"
+venvPath = "."
+venv = ".venv"
+include = ["posekiosk", "tests"]
+typeCheckingMode = "basic"
+reportMissingModuleSource = false

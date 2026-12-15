@@ -1,0 +1,86 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "crossed_leg_fold",
+  "name": {"ko": "다리 교차하고 상체 숙이기", "en": "Crossed-leg forward fold"},
+  "category": "leg",
+  "difficulty": 3,
+  "about": {
+    "ko": "허벅지 뒤쪽(햄스트링)과 뒤에 둔 다리의 엉덩이 바깥쪽을 늘려 줍니다. 머리가 아래로 가는 동작이므로 녹내장, 고혈압, 골다공증, 허리 통증, 어지럼증이 있거나 임신 중이면 하지 마세요. 손이 바닥에 닿지 않아도 괜찮아요.",
+    "en": "Stretches the back of the thighs (hamstrings) and the outer hip of the back leg. Your head goes down, so skip it if you have glaucoma, high blood pressure, osteoporosis, back pain or dizziness, or are pregnant. It is fine if your hands do not reach the floor."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "fold": {
+      "pose": {
+        "pelvis": {"flexion": 55},
+        "spine": {"flexion": 30},
+        "chest": {"flexion": 15},
+        "neck": {"flexion": 10},
+        "l_shoulder": {"flexion": 105, "abduction": 62, "rotation": 76},
+        "r_shoulder": {"flexion": 105, "abduction": 62, "rotation": 76},
+        "l_hip": {"flexion": 54, "abduction": -28, "rotation": -22},
+        "l_ankle": {"dorsiflexion": -2, "inversion": -16},
+        "r_hip": {"flexion": 55},
+        "r_knee": {"flexion": 8},
+        "r_ankle": {"dorsiflexion": 8}
+      },
+      "label": {"ko": "왼발을 앞으로 교차하고 숙이기", "en": "Left leg crossed in front, fold"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "r_wrist", "label": "hands_together"},
+          {
+            "a": "l_ankle",
+            "b": "r_ankle",
+            "radius": 0.03,
+            "tolerance": 0.05,
+            "label": "legs_crossed"
+          }
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "fold"], "seconds": 5},
+    {"hold": "fold", "seconds": 15},
+    {"move": ["fold", "neutral"], "seconds": 4}
+  ],
+  "sides": "alternate",
+  "repetitions": 1,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": [],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "hands_together": {"ko": "깍지 낀 두 손을 아래로 내리세요.", "en": "Let your clasped hands hang down."},
+    "legs_crossed": {"ko": "한쪽 다리를 다른 다리 앞으로 교차하세요.", "en": "Cross one leg in front of the other."},
+    "safety": {
+      "ko": "올라올 때는 천천히 일어나세요. 어지러우면 바로 멈추세요.",
+      "en": "Come up slowly. Stop right away if you feel dizzy."
+    },
+    "shin": {"ko": "무릎은 살짝 풀고, 반동은 주지 마세요.", "en": "Keep your knees soft; no bouncing."},
+    "start": {
+      "ko": "옆으로 돌아 서서, 한쪽 다리를 다른 다리 앞으로 교차하세요.",
+      "en": "Stand side-on and cross one leg in front of the other."
+    },
+    "switch": {
+      "ko": "천천히 올라와서 다리를 바꿔 교차하세요.",
+      "en": "Come up slowly and cross the other leg in front."
+    },
+    "thigh": {"ko": "무릎은 살짝 풀고, 반동은 주지 마세요.", "en": "Keep your knees soft; no bouncing."},
+    "trunk": {
+      "ko": "엉덩이를 뒤로 빼며 상체를 천천히 숙이세요. 손이 바닥에 닿지 않아도 괜찮아요. 편한 만큼만!",
+      "en": "Push your hips back and slowly fold forward. It's fine if your hands don't reach the floor. Only as far as comfortable."
+    }
+  },
+  "_source": "Deck E08 (slide 17, stills e08_crossed_leg_fold_a/b; 15 s hold, then legs swapped). R9 section 5 E08: public target fold depth about 90 deg (84 authored, hands at about knee height instead of the instructor's palms on the floor), knees soft, hands together, legs crossed; side view; head-down posture, so it is gated behind a notice in library/courses.json and never directly before a balance item. Pose derived with pinned flat feet in research/library_check/pose_design.py."
+}

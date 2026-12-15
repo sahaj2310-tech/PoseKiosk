@@ -1,0 +1,70 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "cross_body_shoulder",
+  "name": {"ko": "팔 가슴 앞으로 당기기", "en": "Cross-body shoulder stretch"},
+  "category": "shoulder",
+  "difficulty": 1,
+  "about": {
+    "ko": "어깨 뒤쪽(후면 삼각근)과 날개뼈 주변을 늘리고, 고개를 돌려 목도 함께 풀어 줍니다. 팔꿈치 관절이 아니라 위팔을 감싸서 당기세요.",
+    "en": "Stretches the back of the shoulder (posterior deltoid) and around the shoulder blade, and turns the neck at the same time. Hold the upper arm, not the elbow joint."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "left": {
+      "pose": {
+        "neck": {"twist": 25},
+        "head": {"twist": 20},
+        "l_shoulder": {"flexion": 128, "abduction": 98, "rotation": 89},
+        "r_shoulder": {"flexion": 38, "abduction": -45, "rotation": -72},
+        "r_elbow": {"flexion": 111}
+      },
+      "label": {"ko": "왼팔 당기기", "en": "Left arm across"},
+      "scoring": {
+        "relations": [
+          {"a": "r_wrist", "b": "l_elbow", "label": "forearm_hooks_arm"}
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "left"], "seconds": 3},
+    {"hold": "left", "seconds": 15},
+    {"move": ["left", "neutral"], "seconds": 2.5}
+  ],
+  "sides": "alternate",
+  "repetitions": 1,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": ["shoulder_line"],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "ear_line": {"ko": "고개는 팔의 반대쪽으로 돌리세요.", "en": "Turn your head away from the arm."},
+    "face": {"ko": "고개는 팔의 반대쪽으로 돌리세요.", "en": "Turn your head away from the arm."},
+    "forearm_hooks_arm": {
+      "ko": "반대 팔로 팔꿈치 위쪽을 감싸 몸 쪽으로 당기세요.",
+      "en": "Hook it above the elbow with the other arm and pull it in."
+    },
+    "safety": {"ko": "팔꿈치 관절을 직접 누르지 마세요.", "en": "Don't press on the elbow joint."},
+    "shoulder_line": {
+      "ko": "당기는 쪽 어깨는 내리고, 몸통은 정면을 향하세요.",
+      "en": "Keep that shoulder down and your chest to the front."
+    },
+    "start": {"ko": "한 팔을 가슴 앞으로 쭉 뻗으세요.", "en": "Reach one arm straight across your chest."},
+    "switch": {"ko": "이제 반대 팔입니다.", "en": "Now the other arm."},
+    "upper_arm": {
+      "ko": "팔을 어깨 높이로 가슴 앞을 가로질러 뻗으세요.",
+      "en": "Keep the arm at shoulder height, across your chest."
+    }
+  },
+  "_source": "Deck E06 (slide 15, stills e06_cross_body_shoulder_a/b; about 20 s per arm in the video). Criteria and cues: R9 section 5 E06 (arm at shoulder height drawn to the midline, other forearm above the elbow, chest square, head turned about 45 deg away). The straight arm is written in the second branch of the shoulder chart (flexion 128, abduction 98 = horizontal adduction 38 deg at shoulder height): the first branch reads abduction -82, which the validator refuses (see library/README.md). Contact pose derived in research/library_check/pose_design.py."
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "posekiosk.courses/1",
+  "_comment": "Format: library/README.md, section 'courses.json'. Readers: posekiosk.app.session.library.parse_courses and posekiosk.app.admin.courses.CoursesDoc (docs/APP_CONTRACT.md 7.1). Item keys other than 'exercise' (repetitions, hold_scale, gate) are optional course overrides that the current readers ignore. Course time = nominal exercise time (authored seconds x repetitions, after the overrides) + timing.transition_seconds per item + timing.turn_extra_seconds per item planned more than 30 deg from the screen. wall_poses are start_identify candidates (exercise#key) of the wall pool.",
+  "default": "walkup_90s",
+  "course": ["standing_side_bend", "neck_side_tilt", "cross_body_shoulder"],
+  "courses": [
+    {
+      "id": "walkup_90s",
+      "name": {"ko": "90초 스트레칭", "en": "90-second stretch"},
+      "about": {
+        "ko": "화면을 보고 선 채로 하는 짧은 코스: 옆구리, 목, 어깨를 차례로 풀어요.",
+        "en": "A short course you do facing the screen: side of the trunk, neck, then shoulders."
+      },
+      "audience": "walkup",
+      "budget_seconds": 90,
+      "items": [
+        {"exercise": "standing_side_bend", "repetitions": 1},
+        {"exercise": "neck_side_tilt", "hold_scale": 0.5},
+        {"exercise": "cross_body_shoulder", "hold_scale": 0.4}
+      ]
+    },
+    {
+      "id": "stretch_3min",
+      "name": {"ko": "3분 스트레칭", "en": "3-minute stretch"},
+      "about": {
+        "ko": "몸통, 목, 어깨를 차례로 풀고 다리를 벌려 앉아 비튼 뒤, 한 발 균형으로 마무리해요.",
+        "en": "Trunk, neck and shoulders first, then a wide-squat twist, finishing with a one-leg balance."
+      },
+      "audience": "walkup",
+      "budget_seconds": 180,
+      "items": [
+        {"exercise": "standing_side_bend", "repetitions": 1},
+        {"exercise": "neck_side_tilt", "hold_scale": 0.7},
+        {"exercise": "cross_body_shoulder", "hold_scale": 0.7},
+        {"exercise": "wide_squat_shoulder_twist", "repetitions": 1},
+        {"exercise": "standing_knee_hug", "hold_scale": 0.6}
+      ]
+    },
+    {
+      "id": "full_course",
+      "name": {"ko": "전체 스트레칭 코스", "en": "Full stretching course"},
+      "about": {
+        "ko": "자료 영상의 13가지 동작 전부를 안전한 순서로: 서서 하는 상체 동작, 목, 어깨, 다리 벌려 앉기, 균형, 런지, 마지막에 숙이는 동작, 그리고 위로 뻗으며 마무리해요. 진행자가 있는 수업용입니다.",
+        "en": "All 13 stretches of the source video in a safe order: upright upper body, neck, shoulders, wide squat, balance, lunge, the forward folds last, then a final upward reach. For staffed class use."
+      },
+      "audience": "class",
+      "budget_seconds": null,
+      "items": [
+        {"exercise": "clasp_push_forward"},
+        {"exercise": "standing_side_bend"},
+        {"exercise": "neck_side_tilt"},
+        {"exercise": "neck_extension_flexion"},
+        {"exercise": "hands_behind_back_opener"},
+        {"exercise": "overhead_triceps"},
+        {"exercise": "cross_body_shoulder"},
+        {"exercise": "wide_squat_shoulder_twist"},
+        {"exercise": "standing_knee_hug"},
+        {"exercise": "standing_quad_stretch"},
+        {"exercise": "forward_lunge_hold"},
+        {"exercise": "crossed_leg_fold", "gate": "head_down"},
+        {"exercise": "wide_fold_clasp", "gate": "head_down"},
+        {"exercise": "overhead_reach", "repetitions": 1}
+      ]
+    }
+  ],
+  "duel": [
+    "standing_side_bend",
+    "overhead_reach",
+    "neck_side_tilt",
+    "goalpost_chest_opener",
+    "cross_body_shoulder",
+    "star_stretch",
+    "overhead_triceps",
+    "side_lunge",
+    "wide_squat_shoulder_twist"
+  ],
+  "wall": [
+    "overhead_reach",
+    "goalpost_chest_opener",
+    "star_stretch",
+    "standing_side_bend",
+    "overhead_triceps",
+    "cross_body_shoulder",
+    "side_lunge",
+    "wide_squat_shoulder_twist"
+  ],
+  "wall_poses": [
+    "overhead_reach#up",
+    "goalpost_chest_opener#open",
+    "star_stretch#star",
+    "standing_side_bend#left",
+    "standing_side_bend#left~m",
+    "overhead_triceps#left",
+    "cross_body_shoulder#left",
+    "side_lunge#left",
+    "wide_squat_shoulder_twist#press_left"
+  ],
+  "pool_info": {
+    "duel": {
+      "name": {"ko": "2인 대결", "en": "Two-player duel"},
+      "about": {
+        "ko": "두 사람이 나란히 화면을 보고 서서 겨루는 동작들: 모두 정면에서 잘 보이고, 한 발 균형이나 머리를 숙이는 동작은 없어요.",
+        "en": "Moves for two players standing side by side facing the screen: all are well observed from the front, with no one-leg balance and no head-down position."
+      }
+    },
+    "wall": {
+      "name": {"ko": "포즈 월", "en": "Pose wall"},
+      "about": {
+        "ko": "화면의 모양을 몸으로 따라 하는 게임용 자세들: 정면에서 서로 뚜렷이 구별돼요.",
+        "en": "Shapes to copy in the pose-wall game: each is clearly told apart from the others when seen from the front."
+      }
+    }
+  },
+  "timing": {"transition_seconds": 11, "turn_extra_seconds": 1.5},
+  "gates": {
+    "head_down": {
+      "title": {"ko": "머리가 아래로 가는 동작이에요", "en": "This stretch takes your head down"},
+      "notice": {
+        "ko": "녹내장, 고혈압, 골다공증, 허리 통증, 어지럼증이 있거나 임신 중이라면 이 동작은 건너뛰세요. 손이 바닥에 닿지 않아도 괜찮고, 올라올 때는 천천히 일어나세요.",
+        "en": "Skip this stretch if you have glaucoma, high blood pressure, osteoporosis, back pain or dizziness, or are pregnant. Your hands do not need to reach the floor, and come up slowly."
+      },
+      "walkup": "skip",
+      "class": "ask"
+    }
+  }
+}

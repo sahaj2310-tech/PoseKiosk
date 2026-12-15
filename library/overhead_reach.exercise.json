@@ -1,0 +1,66 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "overhead_reach",
+  "name": {"ko": "두 팔 위로 뻗기", "en": "Overhead reach"},
+  "category": "shoulder",
+  "difficulty": 1,
+  "about": {
+    "ko": "어깨와 옆구리, 등을 위로 길게 늘려 줍니다. 어깨를 귀까지 으쓱하지 말고, 허리가 꺾이지 않게 배에 힘을 주세요.",
+    "en": "Lengthens the shoulders, the sides of the trunk and the back upward. Do not shrug your shoulders up to your ears, and tighten your stomach so your back does not arch."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "up": {
+      "pose": {
+        "l_shoulder": {"flexion": 172, "abduction": 14, "rotation": 90},
+        "r_shoulder": {"flexion": 172, "abduction": 14, "rotation": 90}
+      },
+      "label": {"ko": "깍지 끼고 위로 뻗기", "en": "Clasp and reach up"},
+      "scoring": {
+        "relations": [
+          {"a": "l_wrist", "b": "r_wrist", "label": "hands_clasped"}
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "up"], "seconds": 3},
+    {"hold": "up", "seconds": 10},
+    {"move": ["up", "neutral"], "seconds": 3}
+  ],
+  "sides": "none",
+  "repetitions": 2,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": [],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "forearm": {"ko": "팔꿈치를 쭉 펴세요.", "en": "Straighten your elbows."},
+    "hands_clasped": {"ko": "두 손은 깍지를 낀 채로 두세요.", "en": "Keep your fingers interlaced."},
+    "hold": {"ko": "숨을 천천히 내쉬며 위로 길게!", "en": "Breathe out slowly and grow tall."},
+    "shoulder_line": {
+      "ko": "어깨는 귀에서 멀리 내리세요.",
+      "en": "Keep your shoulders down, away from your ears."
+    },
+    "start": {
+      "ko": "깍지를 끼고 두 팔을 머리 위로 쭉 뻗으세요.",
+      "en": "Interlace your fingers and reach both arms straight up."
+    },
+    "trunk": {
+      "ko": "허리가 꺾이지 않게 배에 힘을 주세요.",
+      "en": "Tighten your stomach so your back doesn't arch."
+    },
+    "upper_arm": {"ko": "팔을 귀 옆으로 높이 올리세요.", "en": "Lift your arms high, beside your ears."}
+  },
+  "_source": "Additional safe classic for walk-up use and the duel (front-observable, symmetric). Straight arms up with the wrists together above the head; R9 section 10 (finish upright with a breathing reset)."
+}

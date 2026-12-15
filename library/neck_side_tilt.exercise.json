@@ -1,0 +1,59 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "neck_side_tilt",
+  "name": {"ko": "목 옆으로 기울이기", "en": "Neck side tilt"},
+  "category": "neck",
+  "difficulty": 1,
+  "about": {
+    "ko": "목 옆과 어깨 위쪽 근육(상부 승모근, 사각근)을 부드럽게 늘려 줍니다. 어깨는 내린 채 편한 만큼만 기울이세요. 어지럽거나 팔이 저리면 바로 멈추세요.",
+    "en": "Gently stretches the side of the neck and the top of the shoulder (upper trapezius, scalenes). Keep your shoulders down and tilt only as far as is comfortable. Stop at once if you feel dizzy or your arm tingles."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "left": {
+      "pose": {
+        "neck": {"lateral": 23},
+        "head": {"lateral": 12}
+      },
+      "label": {"ko": "왼쪽으로 기울이기", "en": "Tilt to the left"}
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "left"], "seconds": 2.5},
+    {"hold": "left", "seconds": 10},
+    {"move": ["left", "neutral"], "seconds": 2}
+  ],
+  "sides": "alternate",
+  "repetitions": 1,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "auto",
+    "critical": ["trunk"],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "ear_line": {
+      "ko": "귀를 어깨 쪽으로 조금 더 기울여 보세요.",
+      "en": "Tilt your ear a little more toward your shoulder."
+    },
+    "face": {"ko": "시선은 정면, 턱이 돌아가지 않게 하세요.", "en": "Eyes forward; don't let your chin turn."},
+    "neck": {"ko": "고개만 옆으로 천천히 기울이세요.", "en": "Tilt only your head, slowly, to the side."},
+    "safety": {
+      "ko": "어지럽거나 팔이 저리면 바로 멈추세요.",
+      "en": "Stop right away if you feel dizzy or your arm tingles."
+    },
+    "shoulder_line": {"ko": "어깨는 올리지 말고 편하게 내리세요.", "en": "Keep your shoulders down and relaxed."},
+    "start": {"ko": "귀를 어깨 쪽으로 천천히 기울이세요.", "en": "Slowly tilt your ear toward your shoulder."},
+    "switch": {"ko": "반대쪽도 똑같이 해 볼게요.", "en": "Now the other side."},
+    "trunk": {"ko": "몸은 기울이지 말고 고개만 움직이세요.", "en": "Keep your body upright; move only your head."}
+  },
+  "_source": "Deck E01 (slide 10, stills e01_neck_side_tilt_a/b). Targets and cues: research/notes/R9_exercise_specs.md section 5 E01 (head roll T 35 deg, F >= 30, ceiling 45: 35 deg authored, safe_overshoot 0.15 stops the reward at about 40 deg)."
+}

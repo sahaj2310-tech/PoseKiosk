@@ -1,0 +1,57 @@
+{
+  "schema": "posekiosk.exercise/1",
+  "id": "knee_lift_march",
+  "name": {"ko": "제자리 무릎 들기", "en": "Standing knee lift"},
+  "category": "hip",
+  "difficulty": 1,
+  "about": {
+    "ko": "엉덩관절을 굽히는 근육을 깨우는 가벼운 준비 운동이자 짧은 한 발 균형 연습입니다. 상체를 세운 채 천천히 하고, 흔들리면 발을 바로 내리세요.",
+    "en": "A light warm-up for the hip flexors and a short balance practice. Stay tall and move slowly; put the foot down at once if you wobble."
+  },
+  "facing": "auto",
+  "keyframes": {
+    "neutral": {
+      "pose": {},
+      "label": {"ko": "바로 서기", "en": "Stand tall"}
+    },
+    "left": {
+      "pose": {
+        "l_hip": {"flexion": 80},
+        "l_knee": {"flexion": 85}
+      },
+      "label": {"ko": "왼쪽 무릎 들기", "en": "Lift the left knee"}
+    }
+  },
+  "timeline": [
+    {"move": ["neutral", "left"], "seconds": 1.5},
+    {"hold": "left", "seconds": 2},
+    {"move": ["left", "neutral"], "seconds": 1.5}
+  ],
+  "sides": "alternate",
+  "repetitions": 3,
+  "scoring": {
+    "importance": "auto",
+    "dead_deg": "auto",
+    "tolerance_deg": "auto",
+    "relations": "none",
+    "critical": ["trunk"],
+    "safe_overshoot": 0.15,
+    "difficulty_scale": 1,
+    "pass": 0.7
+  },
+  "cues": {
+    "hold": {"ko": "잠깐 멈췄다가 천천히 내리세요.", "en": "Pause, then lower it slowly."},
+    "safety": {
+      "ko": "흔들리면 발을 바로 내려도 괜찮아요.",
+      "en": "If you wobble, it's fine to put the foot straight down."
+    },
+    "start": {
+      "ko": "바로 서서 한쪽 무릎을 엉덩이 높이까지 들어 올리세요.",
+      "en": "Stand tall and lift one knee up to hip height."
+    },
+    "switch": {"ko": "이번엔 반대쪽 무릎!", "en": "Now the other knee."},
+    "thigh": {"ko": "무릎을 엉덩이 높이까지 올려 보세요.", "en": "Lift your knee up to hip height."},
+    "trunk": {"ko": "상체는 곧게, 뒤로 젖히지 마세요.", "en": "Keep your body upright; don't lean back."}
+  },
+  "_source": "Additional safe classic (march / knee lift), a low-load warm-up: thigh lifted to about 10 deg below horizontal, arms relaxed, brief single-leg phases (2 s) instead of the long balance holds of E10/E11. Meant for the duel too, but the compiler plans it at 60 deg (seen from the front the lifted thigh points at the camera: front observability about 0.06), so library/courses.json keeps it out of the duel pool, which must face the screen."
+}
