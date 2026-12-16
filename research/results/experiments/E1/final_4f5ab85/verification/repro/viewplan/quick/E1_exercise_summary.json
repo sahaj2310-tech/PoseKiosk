@@ -1,0 +1,167 @@
+[
+ {
+  "axis_psi_a": -9.2,
+  "axis_psi_b": 170.8,
+  "axis_normal": [
+   0.16,
+   0.007,
+   0.987
+  ],
+  "anatomical_plane": "frontal",
+  "exercise": "cross_body_shoulder",
+  "deck": "E06",
+  "authored_facing": "auto",
+  "sides": "alternate",
+  "primary_leg": "neutral>left",
+  "n_forward_legs": 2,
+  "rec_main": 0.0,
+  "rec_main_screen_off": 0.0,
+  "rec_main_occl_off": 60.00000166965211,
+  "rec_main_both_off": 135.0000003416227,
+  "rec_level": 0.0,
+  "rec_level_both_off": 0.0,
+  "primary_leg_argmax_main": -44.99998098904268,
+  "primary_leg_argmax_main_nopref": 135.0000003416227,
+  "plane_psi_a": -30.1,
+  "plane_psi_b": 149.9,
+  "planarity": 0.282,
+  "verticality": 0.594,
+  "range_main": [
+   -7.5,
+   7.5
+  ],
+  "omega_max_main": 0.537
+ },
+ {
+  "axis_psi_a": -89.9,
+  "axis_psi_b": 90.1,
+  "axis_normal": [
+   1.0,
+   -0.0,
+   0.002
+  ],
+  "anatomical_plane": "sagittal",
+  "exercise": "crossed_leg_fold",
+  "deck": "E08",
+  "authored_facing": "auto",
+  "sides": "alternate",
+  "primary_leg": "neutral>fold",
+  "n_forward_legs": 2,
+  "rec_main": 0.0,
+  "rec_main_screen_off": 0.0,
+  "rec_main_occl_off": 15.00000041741302,
+  "rec_main_both_off": 15.00000041741302,
+  "rec_level": 60.00000166965211,
+  "rec_level_both_off": 135.0000003416227,
+  "primary_leg_argmax_main": -29.999983986724203,
+  "primary_leg_argmax_main_nopref": -29.999983986724203,
+  "plane_psi_a": -58.3,
+  "plane_psi_b": 121.7,
+  "planarity": 0.812,
+  "verticality": 0.521,
+  "range_main": [
+   -13.3,
+   13.3
+  ],
+  "omega_max_main": 0.569
+ },
+ {
+  "axis_psi_a": 84.7,
+  "axis_psi_b": -95.3,
+  "axis_normal": [
+   -0.996,
+   -0.007,
+   0.092
+  ],
+  "anatomical_plane": "sagittal",
+  "exercise": "forward_lunge_hold",
+  "deck": "E13",
+  "authored_facing": "auto",
+  "sides": "alternate",
+  "primary_leg": "neutral>left",
+  "n_forward_legs": 2,
+  "rec_main": 60.00000166965211,
+  "rec_main_screen_off": 60.00000166965211,
+  "rec_main_occl_off": 90.00000250447818,
+  "rec_main_both_off": 90.00000250447818,
+  "rec_level": 60.00000166965211,
+  "rec_level_both_off": 120.00000333930421,
+  "primary_leg_argmax_main": -44.99998098904268,
+  "primary_leg_argmax_main_nopref": -134.99999032371,
+  "plane_psi_a": 88.1,
+  "plane_psi_b": -91.9,
+  "planarity": 0.149,
+  "verticality": 0.028,
+  "range_main": [
+   52.5,
+   70.0
+  ],
+  "omega_max_main": 0.482
+ },
+ {
+  "axis_psi_a": 0.0,
+  "axis_psi_b": 180.0,
+  "axis_normal": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "anatomical_plane": "frontal",
+  "exercise": "neck_side_tilt",
+  "deck": "E01",
+  "authored_facing": "auto",
+  "sides": "alternate",
+  "primary_leg": "neutral>left",
+  "n_forward_legs": 2,
+  "rec_main": 0.0,
+  "rec_main_screen_off": 0.0,
+  "rec_main_occl_off": 0.0,
+  "rec_main_both_off": 0.0,
+  "rec_level": 0.0,
+  "rec_level_both_off": 0.0,
+  "primary_leg_argmax_main": -14.999986984405723,
+  "primary_leg_argmax_main_nopref": -164.99999798872523,
+  "plane_psi_a": 0.0,
+  "plane_psi_b": 180.0,
+  "planarity": 0.0,
+  "verticality": 0.0,
+  "range_main": [
+   -10.0,
+   10.0
+  ],
+  "omega_max_main": 0.85
+ },
+ {
+  "axis_psi_a": 84.2,
+  "axis_psi_b": -95.8,
+  "axis_normal": [
+   -0.995,
+   0.0,
+   0.101
+  ],
+  "anatomical_plane": "sagittal",
+  "exercise": "standing_knee_hug",
+  "deck": "E10",
+  "authored_facing": "auto",
+  "sides": "alternate",
+  "primary_leg": "neutral>left",
+  "n_forward_legs": 2,
+  "rec_main": 60.00000166965211,
+  "rec_main_screen_off": 60.00000166965211,
+  "rec_main_occl_off": 74.99999867197056,
+  "rec_main_both_off": 90.00000250447818,
+  "rec_level": 60.00000166965211,
+  "rec_level_both_off": 74.99999867197056,
+  "primary_leg_argmax_main": 45.00000125223909,
+  "primary_leg_argmax_main_nopref": -89.99999931675467,
+  "plane_psi_a": 77.3,
+  "plane_psi_b": -102.7,
+  "planarity": 0.276,
+  "verticality": 0.18,
+  "range_main": [
+   52.5,
+   71.8
+  ],
+  "omega_max_main": 0.398
+ }
+]

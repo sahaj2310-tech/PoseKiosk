@@ -1,0 +1,2 @@
+# 2026-11-15 22:19:35 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E4_diagnostics.py final_4f5ab85
+written <repo>\research\results\experiments\E4\final_4f5ab85\diagnostics.md

@@ -1,0 +1,647 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "load_before": {
+  "cpu_percent_1s": 100.0,
+  "other_python": [
+   "keep_awake",
+   "keep_awake",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python"
+  ],
+  "mem_used_pct": 60.6
+ },
+ "priority": "HIGH",
+ "compile_errors": {},
+ "crop_accuracy_vs_numpy_warp": {
+  "crop_rgb_cpu": [
+   {
+    "pixel_maxabs_0_255": 6.569953918457031,
+    "pixel_meanabs_0_255": 0.16836267709732056,
+    "landmark_px_median": 0.10895402729511261,
+    "landmark_px_max": 0.2669450342655182
+   },
+   {
+    "pixel_maxabs_0_255": 218.07281494140625,
+    "pixel_meanabs_0_255": 11.08346939086914,
+    "landmark_px_median": 17.443017959594727,
+    "landmark_px_max": 162.3462677001953
+   }
+  ],
+  "crop_planes_cpu": [
+   {
+    "pixel_maxabs_0_255": 0.009651482105255127,
+    "pixel_meanabs_0_255": 6.289451994234696e-05,
+    "landmark_px_median": 0.0001220703125,
+    "landmark_px_max": 0.00044434264418669045
+   },
+   {
+    "pixel_maxabs_0_255": 217.00555419921875,
+    "pixel_meanabs_0_255": 11.049330711364746,
+    "landmark_px_median": 17.54589080810547,
+    "landmark_px_max": 162.326416015625
+   }
+  ],
+  "crop_planes_u8_cpu": [
+   {
+    "pixel_maxabs_0_255": 1.5873572826385498,
+    "pixel_meanabs_0_255": 0.12137570232152939,
+    "landmark_px_median": 0.14075571298599243,
+    "landmark_px_max": 0.41217556595802307
+   },
+   {
+    "pixel_maxabs_0_255": 217.83660888671875,
+    "pixel_meanabs_0_255": 11.051307678222656,
+    "landmark_px_median": 17.537654876708984,
+    "landmark_px_max": 162.50759887695312
+   }
+  ],
+  "crop_rgb_gpu": [
+   {
+    "pixel_maxabs_0_255": 10.336935043334961,
+    "pixel_meanabs_0_255": 0.22930939495563507,
+    "landmark_px_median": 0.15653948485851288,
+    "landmark_px_max": 0.4491621255874634
+   },
+   {
+    "pixel_maxabs_0_255": 219.18585205078125,
+    "pixel_meanabs_0_255": 11.090087890625,
+    "landmark_px_median": 17.56056785583496,
+    "landmark_px_max": 162.38291931152344
+   }
+  ],
+  "crop_planes_gpu": [
+   {
+    "pixel_maxabs_0_255": 9.770947456359863,
+    "pixel_meanabs_0_255": 0.14749880135059357,
+    "landmark_px_median": 0.1718483865261078,
+    "landmark_px_max": 0.5979344248771667
+   },
+   {
+    "pixel_maxabs_0_255": 217.56719970703125,
+    "pixel_meanabs_0_255": 11.085796356201172,
+    "landmark_px_median": 17.651203155517578,
+    "landmark_px_max": 162.30918884277344
+   }
+  ],
+  "dcrop_planes_cpu": [
+   {
+    "pixel_maxabs_0_255": 0.006087273359298706,
+    "pixel_meanabs_0_255": 2.8345166356302798e-05
+   },
+   {
+    "pixel_maxabs_0_255": 0.011251196265220642,
+    "pixel_meanabs_0_255": 5.4618441936327145e-05
+   },
+   {
+    "pixel_maxabs_0_255": 0.00962868332862854,
+    "pixel_meanabs_0_255": 3.5142191336490214e-05
+   }
+  ],
+  "dcrop_planes_gpu": [
+   {
+    "pixel_maxabs_0_255": 11.904077529907227,
+    "pixel_meanabs_0_255": 0.11518707126379013
+   },
+   {
+    "pixel_maxabs_0_255": 14.384462356567383,
+    "pixel_meanabs_0_255": 0.13395404815673828
+   },
+   {
+    "pixel_maxabs_0_255": 16.092082977294922,
+    "pixel_meanabs_0_255": 0.10370488464832306
+   }
+  ]
+ },
+ "rounds": [
+  {
+   "round": 0,
+   "path": "lm/gpu_fused",
+   "n": 90,
+   "mean": 9.513733,
+   "max": 12.3499,
+   "p50": 9.2728,
+   "p95": 11.349735,
+   "p99": 11.718,
+   "cpu_ms_per_call": 5.03
+  },
+  {
+   "round": 0,
+   "path": "lm/numpy+npu",
+   "n": 90,
+   "mean": 15.071452,
+   "max": 15.4862,
+   "p50": 15.0859,
+   "p95": 15.37974,
+   "p99": 15.458966,
+   "cpu_ms_per_call": 13.54
+  },
+  {
+   "round": 0,
+   "path": "lm/crop_rgb_cpu+npu",
+   "n": 90,
+   "mean": 18.484737,
+   "max": 33.5547,
+   "p50": 16.52755,
+   "p95": 31.350335,
+   "p99": 32.88898,
+   "cpu_ms_per_call": 19.27
+  },
+  {
+   "round": 0,
+   "path": "lm/crop_planes_cpu+npu",
+   "n": 90,
+   "mean": 8.455108,
+   "max": 33.957,
+   "p50": 6.49115,
+   "p95": 16.28358,
+   "p99": 31.216067,
+   "cpu_ms_per_call": 5.56
+  },
+  {
+   "round": 0,
+   "path": "lm/crop_planes_u8_cpu+npu",
+   "n": 90,
+   "mean": 10.311618,
+   "max": 24.5056,
+   "p50": 8.3754,
+   "p95": 19.62155,
+   "p99": 23.595219,
+   "cpu_ms_per_call": 6.94
+  },
+  {
+   "round": 0,
+   "path": "lm/crop_rgb_gpu+npu",
+   "n": 90,
+   "mean": 9.736946,
+   "max": 11.5021,
+   "p50": 9.68175,
+   "p95": 10.82259,
+   "p99": 11.146011,
+   "cpu_ms_per_call": 3.65
+  },
+  {
+   "round": 0,
+   "path": "lm/crop_planes_gpu+npu",
+   "n": 90,
+   "mean": 7.156328,
+   "max": 9.8666,
+   "p50": 6.99505,
+   "p95": 8.44039,
+   "p99": 9.667863,
+   "cpu_ms_per_call": 3.3
+  },
+  {
+   "round": 0,
+   "path": "det/gpu_fused",
+   "n": 90,
+   "mean": 11.489646,
+   "max": 13.8853,
+   "p50": 11.3143,
+   "p95": 13.08936,
+   "p99": 13.453739,
+   "cpu_ms_per_call": 5.9
+  },
+  {
+   "round": 0,
+   "path": "det/numpy+npu",
+   "n": 90,
+   "mean": 16.516546,
+   "max": 18.6338,
+   "p50": 16.5016,
+   "p95": 16.947135,
+   "p99": 18.515964,
+   "cpu_ms_per_call": 16.15
+  },
+  {
+   "round": 0,
+   "path": "det/dcrop_planes_cpu+npu",
+   "n": 90,
+   "mean": 9.015921,
+   "max": 24.8065,
+   "p50": 7.8762,
+   "p95": 13.41163,
+   "p99": 18.316086,
+   "cpu_ms_per_call": 7.99
+  },
+  {
+   "round": 0,
+   "path": "det/dcrop_planes_gpu+npu",
+   "n": 90,
+   "mean": 8.851122,
+   "max": 11.3092,
+   "p50": 8.75065,
+   "p95": 10.13465,
+   "p99": 10.835542,
+   "cpu_ms_per_call": 4.34
+  },
+  {
+   "round": 1,
+   "path": "lm/gpu_fused",
+   "n": 90,
+   "mean": 9.387837,
+   "max": 13.4073,
+   "p50": 9.0259,
+   "p95": 11.14296,
+   "p99": 12.853542,
+   "cpu_ms_per_call": 6.08
+  },
+  {
+   "round": 1,
+   "path": "lm/numpy+npu",
+   "n": 90,
+   "mean": 14.992561,
+   "max": 18.8507,
+   "p50": 14.86905,
+   "p95": 15.43767,
+   "p99": 18.449132,
+   "cpu_ms_per_call": 13.72
+  },
+  {
+   "round": 1,
+   "path": "lm/crop_rgb_cpu+npu",
+   "n": 90,
+   "mean": 18.935898,
+   "max": 44.869,
+   "p50": 16.50815,
+   "p95": 33.24373,
+   "p99": 41.110085,
+   "cpu_ms_per_call": 20.83
+  },
+  {
+   "round": 1,
+   "path": "lm/crop_planes_cpu+npu",
+   "n": 90,
+   "mean": 9.159866,
+   "max": 34.1218,
+   "p50": 7.3147,
+   "p95": 18.32043,
+   "p99": 24.126566,
+   "cpu_ms_per_call": 5.9
+  },
+  {
+   "round": 1,
+   "path": "lm/crop_planes_u8_cpu+npu",
+   "n": 90,
+   "mean": 9.873261,
+   "max": 28.5606,
+   "p50": 8.0102,
+   "p95": 16.55521,
+   "p99": 21.25548,
+   "cpu_ms_per_call": 6.6
+  },
+  {
+   "round": 1,
+   "path": "lm/crop_rgb_gpu+npu",
+   "n": 90,
+   "mean": 9.836096,
+   "max": 11.8175,
+   "p50": 9.7492,
+   "p95": 11.173515,
+   "p99": 11.69112,
+   "cpu_ms_per_call": 2.26
+  },
+  {
+   "round": 1,
+   "path": "lm/crop_planes_gpu+npu",
+   "n": 90,
+   "mean": 7.004687,
+   "max": 9.2757,
+   "p50": 6.89875,
+   "p95": 8.07675,
+   "p99": 8.586395,
+   "cpu_ms_per_call": 3.82
+  },
+  {
+   "round": 1,
+   "path": "det/gpu_fused",
+   "n": 90,
+   "mean": 11.54938,
+   "max": 14.6061,
+   "p50": 11.4239,
+   "p95": 13.4853,
+   "p99": 14.265675,
+   "cpu_ms_per_call": 7.12
+  },
+  {
+   "round": 1,
+   "path": "det/numpy+npu",
+   "n": 90,
+   "mean": 16.24562,
+   "max": 20.2786,
+   "p50": 16.12035,
+   "p95": 16.81393,
+   "p99": 19.333331,
+   "cpu_ms_per_call": 15.45
+  },
+  {
+   "round": 1,
+   "path": "det/dcrop_planes_cpu+npu",
+   "n": 90,
+   "mean": 8.615893,
+   "max": 20.7562,
+   "p50": 7.67805,
+   "p95": 14.08256,
+   "p99": 19.595551,
+   "cpu_ms_per_call": 8.16
+  },
+  {
+   "round": 1,
+   "path": "det/dcrop_planes_gpu+npu",
+   "n": 90,
+   "mean": 9.158161,
+   "max": 12.0164,
+   "p50": 9.0477,
+   "p95": 10.95886,
+   "p99": 11.593917,
+   "cpu_ms_per_call": 3.3
+  },
+  {
+   "round": 2,
+   "path": "lm/gpu_fused",
+   "n": 90,
+   "mean": 9.232391,
+   "max": 11.1618,
+   "p50": 9.2197,
+   "p95": 10.310175,
+   "p99": 10.575913,
+   "cpu_ms_per_call": 5.21
+  },
+  {
+   "round": 2,
+   "path": "lm/numpy+npu",
+   "n": 90,
+   "mean": 15.000513,
+   "max": 16.3054,
+   "p50": 14.98715,
+   "p95": 15.38644,
+   "p99": 15.567946,
+   "cpu_ms_per_call": 13.19
+  },
+  {
+   "round": 2,
+   "path": "lm/crop_rgb_cpu+npu",
+   "n": 90,
+   "mean": 22.505063,
+   "max": 62.2409,
+   "p50": 17.31385,
+   "p95": 43.93988,
+   "p99": 61.670499,
+   "cpu_ms_per_call": 16.32
+  },
+  {
+   "round": 2,
+   "path": "lm/crop_planes_cpu+npu",
+   "n": 90,
+   "mean": 8.48007,
+   "max": 34.4714,
+   "p50": 7.26445,
+   "p95": 14.640765,
+   "p99": 31.888353,
+   "cpu_ms_per_call": 5.56
+  },
+  {
+   "round": 2,
+   "path": "lm/crop_planes_u8_cpu+npu",
+   "n": 90,
+   "mean": 10.131852,
+   "max": 21.467,
+   "p50": 9.0464,
+   "p95": 15.83576,
+   "p99": 20.728389,
+   "cpu_ms_per_call": 7.64
+  },
+  {
+   "round": 2,
+   "path": "lm/crop_rgb_gpu+npu",
+   "n": 90,
+   "mean": 9.607129,
+   "max": 12.091,
+   "p50": 9.4615,
+   "p95": 10.97943,
+   "p99": 12.020957,
+   "cpu_ms_per_call": 2.43
+  },
+  {
+   "round": 2,
+   "path": "lm/crop_planes_gpu+npu",
+   "n": 90,
+   "mean": 7.08668,
+   "max": 8.193,
+   "p50": 7.0175,
+   "p95": 7.932695,
+   "p99": 8.133014,
+   "cpu_ms_per_call": 3.12
+  },
+  {
+   "round": 2,
+   "path": "det/gpu_fused",
+   "n": 90,
+   "mean": 11.155916,
+   "max": 13.0995,
+   "p50": 10.94385,
+   "p95": 12.707795,
+   "p99": 13.0906,
+   "cpu_ms_per_call": 6.77
+  },
+  {
+   "round": 2,
+   "path": "det/numpy+npu",
+   "n": 90,
+   "mean": 16.362838,
+   "max": 19.11,
+   "p50": 16.3003,
+   "p95": 16.89547,
+   "p99": 17.666598,
+   "cpu_ms_per_call": 15.62
+  },
+  {
+   "round": 2,
+   "path": "det/dcrop_planes_cpu+npu",
+   "n": 90,
+   "mean": 9.073968,
+   "max": 28.2936,
+   "p50": 7.9831,
+   "p95": 13.963655,
+   "p99": 23.620477,
+   "cpu_ms_per_call": 9.72
+  },
+  {
+   "round": 2,
+   "path": "det/dcrop_planes_gpu+npu",
+   "n": 90,
+   "mean": 8.870041,
+   "max": 11.145,
+   "p50": 8.7137,
+   "p95": 10.347525,
+   "p99": 10.744233,
+   "cpu_ms_per_call": 5.56
+  }
+ ],
+ "summary": {
+  "lm/gpu_fused": {
+   "p50": 9.22,
+   "p95": 11.14,
+   "p99": 11.72,
+   "cpu_ms_per_call": 5.21
+  },
+  "lm/numpy+npu": {
+   "p50": 14.99,
+   "p95": 15.39,
+   "p99": 15.57,
+   "cpu_ms_per_call": 13.54
+  },
+  "lm/crop_rgb_cpu+npu": {
+   "p50": 16.53,
+   "p95": 33.24,
+   "p99": 41.11,
+   "cpu_ms_per_call": 19.27
+  },
+  "lm/crop_planes_cpu+npu": {
+   "p50": 7.26,
+   "p95": 16.28,
+   "p99": 31.22,
+   "cpu_ms_per_call": 5.56
+  },
+  "lm/crop_planes_u8_cpu+npu": {
+   "p50": 8.38,
+   "p95": 16.56,
+   "p99": 21.26,
+   "cpu_ms_per_call": 6.94
+  },
+  "lm/crop_rgb_gpu+npu": {
+   "p50": 9.68,
+   "p95": 10.98,
+   "p99": 11.69,
+   "cpu_ms_per_call": 2.43
+  },
+  "lm/crop_planes_gpu+npu": {
+   "p50": 7.0,
+   "p95": 8.08,
+   "p99": 8.59,
+   "cpu_ms_per_call": 3.3
+  },
+  "det/gpu_fused": {
+   "p50": 11.31,
+   "p95": 13.09,
+   "p99": 13.45,
+   "cpu_ms_per_call": 6.77
+  },
+  "det/numpy+npu": {
+   "p50": 16.3,
+   "p95": 16.9,
+   "p99": 18.52,
+   "cpu_ms_per_call": 15.62
+  },
+  "det/dcrop_planes_cpu+npu": {
+   "p50": 7.88,
+   "p95": 13.96,
+   "p99": 19.6,
+   "cpu_ms_per_call": 8.16
+  },
+  "det/dcrop_planes_gpu+npu": {
+   "p50": 8.75,
+   "p95": 10.35,
+   "p99": 10.84,
+   "cpu_ms_per_call": 4.34
+  }
+ },
+ "load_after": {
+  "cpu_percent_1s": 100.0,
+  "other_python": [
+   "keep_awake",
+   "keep_awake",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python"
+  ],
+  "mem_used_pct": 66.4
+ }
+}

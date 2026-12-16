@@ -1,0 +1,494 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "load_before": {
+  "cpu_percent_1s": 100.0,
+  "other_python": [
+   "keep_awake",
+   "keep_awake",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python"
+  ],
+  "mem_used_pct": 64.6
+ },
+ "rounds": [
+  {
+   "round": 0,
+   "priority": "normal",
+   "paced30": false,
+   "path": "gpu_fused_2p",
+   "p50": 89.44295,
+   "p95": 159.895855,
+   "p99": 189.827606
+  },
+  {
+   "round": 0,
+   "priority": "normal",
+   "paced30": false,
+   "path": "npu_2p",
+   "p50": 2.10605,
+   "p95": 3.415935,
+   "p99": 10.172204
+  },
+  {
+   "round": 0,
+   "priority": "normal",
+   "paced30": false,
+   "path": "cpucrop+npu_2p",
+   "p50": 24.20025,
+   "p95": 56.016635,
+   "p99": 69.344473
+  },
+  {
+   "round": 0,
+   "priority": "normal",
+   "paced30": true,
+   "path": "gpu_fused_2p",
+   "p50": 45.91805,
+   "p95": 120.829925,
+   "p99": 141.23596
+  },
+  {
+   "round": 0,
+   "priority": "normal",
+   "paced30": true,
+   "path": "npu_2p",
+   "p50": 3.78845,
+   "p95": 4.165605,
+   "p99": 4.464395
+  },
+  {
+   "round": 0,
+   "priority": "normal",
+   "paced30": true,
+   "path": "cpucrop+npu_2p",
+   "p50": 29.62755,
+   "p95": 55.309275,
+   "p99": 67.820254
+  },
+  {
+   "round": 0,
+   "priority": "high",
+   "paced30": false,
+   "path": "gpu_fused_2p",
+   "p50": 7.9922,
+   "p95": 9.87026,
+   "p99": 10.541158
+  },
+  {
+   "round": 0,
+   "priority": "high",
+   "paced30": false,
+   "path": "npu_2p",
+   "p50": 2.426,
+   "p95": 3.137955,
+   "p99": 3.16382
+  },
+  {
+   "round": 0,
+   "priority": "high",
+   "paced30": false,
+   "path": "cpucrop+npu_2p",
+   "p50": 14.7453,
+   "p95": 27.29213,
+   "p99": 34.658852
+  },
+  {
+   "round": 0,
+   "priority": "high",
+   "paced30": true,
+   "path": "gpu_fused_2p",
+   "p50": 9.74825,
+   "p95": 11.47894,
+   "p99": 12.111632
+  },
+  {
+   "round": 0,
+   "priority": "high",
+   "paced30": true,
+   "path": "npu_2p",
+   "p50": 3.7609,
+   "p95": 3.806755,
+   "p99": 3.940304
+  },
+  {
+   "round": 0,
+   "priority": "high",
+   "paced30": true,
+   "path": "cpucrop+npu_2p",
+   "p50": 14.8218,
+   "p95": 21.939495,
+   "p99": 31.00011
+  },
+  {
+   "round": 1,
+   "priority": "normal",
+   "paced30": false,
+   "path": "gpu_fused_2p",
+   "p50": 63.45515,
+   "p95": 105.0765,
+   "p99": 118.98075
+  },
+  {
+   "round": 1,
+   "priority": "normal",
+   "paced30": false,
+   "path": "npu_2p",
+   "p50": 2.2097,
+   "p95": 3.2088,
+   "p99": 4.479004
+  },
+  {
+   "round": 1,
+   "priority": "normal",
+   "paced30": false,
+   "path": "cpucrop+npu_2p",
+   "p50": 26.9898,
+   "p95": 53.648085,
+   "p99": 65.856576
+  },
+  {
+   "round": 1,
+   "priority": "normal",
+   "paced30": true,
+   "path": "gpu_fused_2p",
+   "p50": 74.56855,
+   "p95": 113.50331,
+   "p99": 124.531945
+  },
+  {
+   "round": 1,
+   "priority": "normal",
+   "paced30": true,
+   "path": "npu_2p",
+   "p50": 3.7638,
+   "p95": 4.163655,
+   "p99": 4.469181
+  },
+  {
+   "round": 1,
+   "priority": "normal",
+   "paced30": true,
+   "path": "cpucrop+npu_2p",
+   "p50": 25.73765,
+   "p95": 52.70472,
+   "p99": 72.657992
+  },
+  {
+   "round": 1,
+   "priority": "high",
+   "paced30": false,
+   "path": "gpu_fused_2p",
+   "p50": 8.0527,
+   "p95": 10.01868,
+   "p99": 10.485601
+  },
+  {
+   "round": 1,
+   "priority": "high",
+   "paced30": false,
+   "path": "npu_2p",
+   "p50": 2.452,
+   "p95": 3.16336,
+   "p99": 3.19709
+  },
+  {
+   "round": 1,
+   "priority": "high",
+   "paced30": false,
+   "path": "cpucrop+npu_2p",
+   "p50": 14.63445,
+   "p95": 23.49882,
+   "p99": 32.265221
+  },
+  {
+   "round": 1,
+   "priority": "high",
+   "paced30": true,
+   "path": "gpu_fused_2p",
+   "p50": 9.8636,
+   "p95": 11.43975,
+   "p99": 11.601433
+  },
+  {
+   "round": 1,
+   "priority": "high",
+   "paced30": true,
+   "path": "npu_2p",
+   "p50": 3.77625,
+   "p95": 4.082755,
+   "p99": 4.316017
+  },
+  {
+   "round": 1,
+   "priority": "high",
+   "paced30": true,
+   "path": "cpucrop+npu_2p",
+   "p50": 15.9308,
+   "p95": 29.532015,
+   "p99": 35.776462
+  },
+  {
+   "round": 2,
+   "priority": "normal",
+   "paced30": false,
+   "path": "gpu_fused_2p",
+   "p50": 54.68245,
+   "p95": 117.33132,
+   "p99": 152.203952
+  },
+  {
+   "round": 2,
+   "priority": "normal",
+   "paced30": false,
+   "path": "npu_2p",
+   "p50": 2.0931,
+   "p95": 3.152635,
+   "p99": 7.379918
+  },
+  {
+   "round": 2,
+   "priority": "normal",
+   "paced30": false,
+   "path": "cpucrop+npu_2p",
+   "p50": 20.6591,
+   "p95": 42.34594,
+   "p99": 55.065291
+  },
+  {
+   "round": 2,
+   "priority": "normal",
+   "paced30": true,
+   "path": "gpu_fused_2p",
+   "p50": 42.2029,
+   "p95": 106.46597,
+   "p99": 125.959172
+  },
+  {
+   "round": 2,
+   "priority": "normal",
+   "paced30": true,
+   "path": "npu_2p",
+   "p50": 3.7683,
+   "p95": 3.962485,
+   "p99": 4.97253
+  },
+  {
+   "round": 2,
+   "priority": "normal",
+   "paced30": true,
+   "path": "cpucrop+npu_2p",
+   "p50": 22.9284,
+   "p95": 50.074575,
+   "p99": 53.3476
+  },
+  {
+   "round": 2,
+   "priority": "high",
+   "paced30": false,
+   "path": "gpu_fused_2p",
+   "p50": 8.18315,
+   "p95": 9.38649,
+   "p99": 10.18058
+  },
+  {
+   "round": 2,
+   "priority": "high",
+   "paced30": false,
+   "path": "npu_2p",
+   "p50": 2.07805,
+   "p95": 3.16449,
+   "p99": 3.278558
+  },
+  {
+   "round": 2,
+   "priority": "high",
+   "paced30": false,
+   "path": "cpucrop+npu_2p",
+   "p50": 16.01345,
+   "p95": 35.09333,
+   "p99": 49.714737
+  },
+  {
+   "round": 2,
+   "priority": "high",
+   "paced30": true,
+   "path": "gpu_fused_2p",
+   "p50": 9.7741,
+   "p95": 11.5097,
+   "p99": 11.646617
+  },
+  {
+   "round": 2,
+   "priority": "high",
+   "paced30": true,
+   "path": "npu_2p",
+   "p50": 3.766,
+   "p95": 3.810565,
+   "p99": 3.843138
+  },
+  {
+   "round": 2,
+   "priority": "high",
+   "paced30": true,
+   "path": "cpucrop+npu_2p",
+   "p50": 17.2237,
+   "p95": 36.697505,
+   "p99": 46.915641
+  }
+ ],
+ "load_after": {
+  "cpu_percent_1s": 100.0,
+  "other_python": [
+   "keep_awake",
+   "keep_awake",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python"
+  ],
+  "mem_used_pct": 60.1
+ },
+ "summary": {
+  "gpu_fused_2p|normal|b2b": {
+   "p50": 63.46,
+   "p95": 117.33,
+   "p99": 152.2
+  },
+  "npu_2p|normal|b2b": {
+   "p50": 2.11,
+   "p95": 3.21,
+   "p99": 7.38
+  },
+  "cpucrop+npu_2p|normal|b2b": {
+   "p50": 24.2,
+   "p95": 53.65,
+   "p99": 65.86
+  },
+  "gpu_fused_2p|normal|paced30": {
+   "p50": 45.92,
+   "p95": 113.5,
+   "p99": 125.96
+  },
+  "npu_2p|normal|paced30": {
+   "p50": 3.77,
+   "p95": 4.16,
+   "p99": 4.47
+  },
+  "cpucrop+npu_2p|normal|paced30": {
+   "p50": 25.74,
+   "p95": 52.7,
+   "p99": 67.82
+  },
+  "gpu_fused_2p|high|b2b": {
+   "p50": 8.05,
+   "p95": 9.87,
+   "p99": 10.49
+  },
+  "npu_2p|high|b2b": {
+   "p50": 2.43,
+   "p95": 3.16,
+   "p99": 3.2
+  },
+  "cpucrop+npu_2p|high|b2b": {
+   "p50": 14.75,
+   "p95": 27.29,
+   "p99": 34.66
+  },
+  "gpu_fused_2p|high|paced30": {
+   "p50": 9.77,
+   "p95": 11.48,
+   "p99": 11.65
+  },
+  "npu_2p|high|paced30": {
+   "p50": 3.77,
+   "p95": 3.81,
+   "p99": 3.94
+  },
+  "cpucrop+npu_2p|high|paced30": {
+   "p50": 15.93,
+   "p95": 29.53,
+   "p99": 35.78
+  }
+ }
+}

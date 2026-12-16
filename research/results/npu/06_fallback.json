@@ -1,0 +1,206 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "victims": {
+  "npu_first": {
+   "exit_code": 3221226505,
+   "wall_s": 38.8,
+   "crashed": true,
+   "steps": [
+    {
+     "step": "compiled",
+     "t": 12.406
+    },
+    {
+     "frames": 60,
+     "ms_median": 49.28,
+     "px_err_vs_cpu": 1.085,
+     "step": "npu_normal",
+     "t": 15.708
+    },
+    {
+     "ms": 79.2,
+     "error": "fer_request.hpp:55: | Caught exception: Exception from src\\plugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+     "step": "fault_async_raised",
+     "t": 20.182
+    },
+    {
+     "step": "npu_landmarks_after_fault_attempt",
+     "t": 20.182
+    }
+   ],
+   "stderr_tail": []
+  },
+  "gpu_first": {
+   "exit_code": 3221226505,
+   "wall_s": 51.8,
+   "crashed": true,
+   "steps": [
+    {
+     "step": "compiled",
+     "t": 9.206
+    },
+    {
+     "frames": 60,
+     "ms_median": 34.82,
+     "px_err_vs_cpu": 1.085,
+     "step": "npu_normal",
+     "t": 11.51
+    },
+    {
+     "ms": 27.8,
+     "error": "fer_request.hpp:55: | Caught exception: Exception from src\\plugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+     "step": "fault_async_raised",
+     "t": 14.707
+    },
+    {
+     "first_frame_ms": 28.74,
+     "ms_median": 19.08,
+     "px_err_vs_cpu": 7.376,
+     "presence": 0.994,
+     "step": "gpu_warm_fallback",
+     "t": 16.087
+    },
+    {
+     "s": 0.83,
+     "step": "gpu_cold_fallback_compile",
+     "t": 16.912
+    },
+    {
+     "step": "npu_landmarks_after_fault_attempt",
+     "t": 16.912
+    }
+   ],
+   "stderr_tail": []
+  },
+  "release": {
+   "exit_code": 0,
+   "wall_s": 40.4,
+   "crashed": false,
+   "steps": [
+    {
+     "step": "compiled",
+     "t": 11.345
+    },
+    {
+     "frames": 60,
+     "ms_median": 59.17,
+     "px_err_vs_cpu": 1.085,
+     "step": "npu_normal",
+     "t": 15.137
+    },
+    {
+     "ms": 67.6,
+     "error": "fer_request.hpp:55: | Caught exception: Exception from src\\plugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+     "step": "fault_async_raised",
+     "t": 19.471
+    },
+    {
+     "step": "release_npu_objects_attempt",
+     "t": 19.471
+    },
+    {
+     "ok": true,
+     "ms": 1411.5,
+     "step": "release_npu_objects",
+     "t": 20.882
+    },
+    {
+     "first_frame_ms": 40.43,
+     "ms_median": 132.66,
+     "px_err_vs_cpu": 7.376,
+     "presence": 0.994,
+     "step": "gpu_warm_fallback",
+     "t": 28.943
+    },
+    {
+     "s": 3.67,
+     "step": "gpu_cold_fallback_compile",
+     "t": 32.609
+    },
+    {
+     "ok": false,
+     "s": 4.88,
+     "error": "c\\plugins\\intel_npu\\src\\plugin\\src\\plugin.cpp:586: | Exception from src\\plugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:323: | L0 zeCommandQueueCreate result: ZE_RESULT_ERROR_OUT_OF_HOST_MEMORY, code 0x70000002 - insufficient host memory to satisfy call",
+     "step": "npu_recover_same_core",
+     "t": 37.493
+    },
+    {
+     "ok": false,
+     "s": 0.36,
+     "error": "supported platform: 'AUTO_DETECT' | The current version of the compiler is unable to compile on the given platform. If you're using the compiler inside the plugin, please try using the 'NPU_PLATFORM' configuration option to set a supported platform explicitly.",
+     "step": "npu_recover_new_core",
+     "t": 37.858
+    },
+    {
+     "available": [
+      "CPU",
+      "GPU"
+     ],
+     "step": "npu_listed_after_fault",
+     "t": 37.986
+    }
+   ],
+   "stderr_tail": []
+  }
+ },
+ "bystander": {
+  "ok_inferences": 9911,
+  "errors": 0,
+  "first_error_t": null,
+  "error_sample": []
+ },
+ "fresh_process_after": {
+  "ok": true,
+  "s": 6.67,
+  "selftest_ok": true,
+  "rel_err": [
+   0.0014298408983571716,
+   0.0007763642540412282
+  ]
+ }
+}

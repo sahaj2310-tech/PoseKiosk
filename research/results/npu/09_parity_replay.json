@@ -1,0 +1,602 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "setup_s": 6.39,
+ "limits": [
+  {
+   "px_p95_frac": 0.0075,
+   "world_p95_m": 0.025,
+   "visibility_max": 0.05,
+   "presence_max": 0.05,
+   "score_diff": 0.05,
+   "raw_rel_err": 0.03
+  },
+  {
+   "px_p95_frac": 0.02,
+   "world_p95_m": 0.05,
+   "visibility_max": 0.1,
+   "presence_max": 0.1,
+   "score_diff": 0.1,
+   "raw_rel_err": 0.1
+  }
+ ],
+ "startup_selftest": {
+  "1920x1080": {
+   "pose": {
+    "crop": {
+     "device": "GPU",
+     "max_err_255": 0.0004,
+     "compile_s": 0.166
+    },
+    "parity": {
+     "vs_cpu": {
+      "px_p95_frac": 0.002439,
+      "world_p95_m": 0.008456,
+      "visibility_max": 0.008716,
+      "presence_max": 0.006059,
+      "score_diff": 0.001511,
+      "raw_rel_err": 0.009817
+     },
+     "vs_standby": {
+      "px_p95_frac": 0.005876,
+      "world_p95_m": 0.018561,
+      "visibility_max": 0.021622,
+      "presence_max": 0.027807,
+      "score_diff": 0.001831,
+      "raw_rel_err": 0.024308
+     },
+     "ok": true,
+     "reference": "CPU f32 and GPU (fused)"
+    },
+    "crop_device": "GPU"
+   },
+   "detector": {
+    "crop": {
+     "device": "GPU",
+     "max_err_255": 0.0004,
+     "compile_s": 0.163
+    },
+    "parity": {
+     "vs_cpu": {
+      "raw_rel_err": 0.001965
+     },
+     "vs_standby": {
+      "raw_rel_err": 0.035499
+     },
+     "ok": true,
+     "reference": "CPU f32 and GPU (fused)"
+    },
+    "crop_device": "GPU"
+   }
+  }
+ },
+ "probe": [
+  {
+   "seed": 11,
+   "roi_size": 756,
+   "npu_cpu": {
+    "px_p95_frac": 0.002439,
+    "world_p95_m": 0.008456,
+    "visibility_max": 0.008716,
+    "presence_max": 0.006059,
+    "score_diff": 0.001511,
+    "raw_rel_err": 0.009817
+   },
+   "fused_cpu": {
+    "px_p95_frac": 0.005764,
+    "world_p95_m": 0.016165,
+    "visibility_max": 0.023708,
+    "presence_max": 0.031419,
+    "score_diff": 0.00032,
+    "raw_rel_err": 0.020024
+   },
+   "npu_fused": {
+    "px_p95_frac": 0.005876,
+    "world_p95_m": 0.018561,
+    "visibility_max": 0.021622,
+    "presence_max": 0.027807,
+    "score_diff": 0.001831,
+    "raw_rel_err": 0.024308
+   }
+  },
+  {
+   "seed": 11,
+   "roi_size": 540,
+   "npu_cpu": {
+    "px_p95_frac": 0.004961,
+    "world_p95_m": 0.014645,
+    "visibility_max": 0.014573,
+    "presence_max": 0.006818,
+    "score_diff": 0.000654,
+    "raw_rel_err": 0.014747
+   },
+   "fused_cpu": {
+    "px_p95_frac": 0.010698,
+    "world_p95_m": 0.029557,
+    "visibility_max": 0.047343,
+    "presence_max": 0.036217,
+    "score_diff": 0.003118,
+    "raw_rel_err": 0.027128
+   },
+   "npu_fused": {
+    "px_p95_frac": 0.010596,
+    "world_p95_m": 0.024191,
+    "visibility_max": 0.054454,
+    "presence_max": 0.031661,
+    "score_diff": 0.002464,
+    "raw_rel_err": 0.025912
+   }
+  },
+  {
+   "seed": 7,
+   "roi_size": 756,
+   "npu_cpu": {
+    "px_p95_frac": 0.004601,
+    "world_p95_m": 0.007227,
+    "visibility_max": 0.018314,
+    "presence_max": 0.009065,
+    "score_diff": 0.010987,
+    "raw_rel_err": 0.007738
+   },
+   "fused_cpu": {
+    "px_p95_frac": 0.010789,
+    "world_p95_m": 0.024188,
+    "visibility_max": 0.059143,
+    "presence_max": 0.022315,
+    "score_diff": 0.004151,
+    "raw_rel_err": 0.023054
+   },
+   "npu_fused": {
+    "px_p95_frac": 0.007819,
+    "world_p95_m": 0.022334,
+    "visibility_max": 0.042168,
+    "presence_max": 0.030272,
+    "score_diff": 0.006836,
+    "raw_rel_err": 0.020779
+   }
+  },
+  {
+   "seed": 7,
+   "roi_size": 540,
+   "npu_cpu": {
+    "px_p95_frac": 0.010093,
+    "world_p95_m": 0.017138,
+    "visibility_max": 0.03018,
+    "presence_max": 0.03094,
+    "score_diff": 4e-06,
+    "raw_rel_err": 0.016208
+   },
+   "fused_cpu": {
+    "px_p95_frac": 0.050591,
+    "world_p95_m": 0.096531,
+    "visibility_max": 0.378015,
+    "presence_max": 0.080315,
+    "score_diff": 5e-06,
+    "raw_rel_err": 0.079517
+   },
+   "npu_fused": {
+    "px_p95_frac": 0.053156,
+    "world_p95_m": 0.097739,
+    "visibility_max": 0.392549,
+    "presence_max": 0.096685,
+    "score_diff": 9e-06,
+    "raw_rel_err": 0.083375
+   }
+  },
+  {
+   "seed": 3,
+   "roi_size": 756,
+   "npu_cpu": {
+    "px_p95_frac": 0.001539,
+    "world_p95_m": 0.002647,
+    "visibility_max": 0.013624,
+    "presence_max": 0.011398,
+    "score_diff": 0.000251,
+    "raw_rel_err": 0.003557
+   },
+   "fused_cpu": {
+    "px_p95_frac": 0.00957,
+    "world_p95_m": 0.019528,
+    "visibility_max": 0.030547,
+    "presence_max": 0.031472,
+    "score_diff": 0.002404,
+    "raw_rel_err": 0.020994
+   },
+   "npu_fused": {
+    "px_p95_frac": 0.008994,
+    "world_p95_m": 0.018541,
+    "visibility_max": 0.017457,
+    "presence_max": 0.020074,
+    "score_diff": 0.002655,
+    "raw_rel_err": 0.020173
+   }
+  },
+  {
+   "seed": 3,
+   "roi_size": 540,
+   "npu_cpu": {
+    "px_p95_frac": 0.001452,
+    "world_p95_m": 0.013732,
+    "visibility_max": 0.018012,
+    "presence_max": 0.015226,
+    "score_diff": 0.001021,
+    "raw_rel_err": 0.013087
+   },
+   "fused_cpu": {
+    "px_p95_frac": 0.028262,
+    "world_p95_m": 0.0395,
+    "visibility_max": 0.033931,
+    "presence_max": 0.040604,
+    "score_diff": 0.006217,
+    "raw_rel_err": 0.031458
+   },
+   "npu_fused": {
+    "px_p95_frac": 0.02821,
+    "world_p95_m": 0.038697,
+    "visibility_max": 0.046297,
+    "presence_max": 0.037485,
+    "score_diff": 0.005196,
+    "raw_rel_err": 0.031354
+   }
+  }
+ ],
+ "replay": [
+  {
+   "frame": "one_person",
+   "roi_size": 556,
+   "npu_cpu": {
+    "px_p95_frac": 0.000514,
+    "world_p95_m": 0.001331,
+    "visibility_max": 0.002006,
+    "presence_max": 5e-06,
+    "score_diff": 0.0,
+    "raw_rel_err": 0.001494
+   },
+   "fused_cpu": {
+    "px_p95_frac": 0.001152,
+    "world_p95_m": 0.003001,
+    "visibility_max": 0.004377,
+    "presence_max": 0.000111,
+    "score_diff": 0.0,
+    "raw_rel_err": 0.003884
+   },
+   "npu_fused": {
+    "px_p95_frac": 0.001092,
+    "world_p95_m": 0.002545,
+    "visibility_max": 0.006382,
+    "presence_max": 0.000107,
+    "score_diff": 0.0,
+    "raw_rel_err": 0.003897
+   }
+  },
+  {
+   "frame": "one_person_reach",
+   "roi_size": 550,
+   "npu_cpu": {
+    "px_p95_frac": 0.00084,
+    "world_p95_m": 0.012597,
+    "visibility_max": 0.006032,
+    "presence_max": 4.2e-05,
+    "score_diff": 5.1e-05,
+    "raw_rel_err": 0.009971
+   },
+   "fused_cpu": {
+    "px_p95_frac": 0.00131,
+    "world_p95_m": 0.004274,
+    "visibility_max": 0.018295,
+    "presence_max": 4.6e-05,
+    "score_diff": 5.1e-05,
+    "raw_rel_err": 0.005421
+   },
+   "npu_fused": {
+    "px_p95_frac": 0.001896,
+    "world_p95_m": 0.012033,
+    "visibility_max": 0.012864,
+    "presence_max": 8.2e-05,
+    "score_diff": 0.0,
+    "raw_rel_err": 0.010037
+   }
+  },
+  {
+   "frame": "two_people",
+   "roi_size": 549,
+   "npu_cpu": {
+    "px_p95_frac": 0.000719,
+    "world_p95_m": 0.00215,
+    "visibility_max": 0.001063,
+    "presence_max": 5.8e-05,
+    "score_diff": 0.0,
+    "raw_rel_err": 0.00244
+   },
+   "fused_cpu": {
+    "px_p95_frac": 0.001487,
+    "world_p95_m": 0.00595,
+    "visibility_max": 0.002131,
+    "presence_max": 6.4e-05,
+    "score_diff": 0.0,
+    "raw_rel_err": 0.006675
+   },
+   "npu_fused": {
+    "px_p95_frac": 0.001415,
+    "world_p95_m": 0.005467,
+    "visibility_max": 0.001139,
+    "presence_max": 8e-05,
+    "score_diff": 0.0,
+    "raw_rel_err": 0.005663
+   }
+  },
+  {
+   "frame": "two_people",
+   "roi_size": 562,
+   "npu_cpu": {
+    "px_p95_frac": 0.000676,
+    "world_p95_m": 0.009113,
+    "visibility_max": 0.006612,
+    "presence_max": 1.4e-05,
+    "score_diff": 5.4e-05,
+    "raw_rel_err": 0.007441
+   },
+   "fused_cpu": {
+    "px_p95_frac": 0.001523,
+    "world_p95_m": 0.003819,
+    "visibility_max": 0.021687,
+    "presence_max": 4.6e-05,
+    "score_diff": 5.4e-05,
+    "raw_rel_err": 0.00784
+   },
+   "npu_fused": {
+    "px_p95_frac": 0.001587,
+    "world_p95_m": 0.01148,
+    "visibility_max": 0.028299,
+    "presence_max": 4.1e-05,
+    "score_diff": 0.0,
+    "raw_rel_err": 0.009177
+   }
+  }
+ ],
+ "det_probe": [
+  {
+   "seed": 11,
+   "npu_cpu": [
+    0.00197,
+    0.00114,
+    0.00236,
+    0.00091,
+    0.00176,
+    0.0007
+   ],
+   "fused_cpu": [
+    0.0358,
+    0.01131,
+    0.01988,
+    0.00699,
+    0.02339,
+    0.00886
+   ],
+   "npu_fused": [
+    0.0355,
+    0.01154,
+    0.02169,
+    0.00745,
+    0.02328,
+    0.00887
+   ]
+  },
+  {
+   "seed": 7,
+   "npu_cpu": [
+    0.00241,
+    0.00109,
+    0.00212,
+    0.00126,
+    0.00152,
+    0.00087
+   ],
+   "fused_cpu": [
+    0.02348,
+    0.01025,
+    0.02433,
+    0.01187,
+    0.02325,
+    0.01174
+   ],
+   "npu_fused": [
+    0.02364,
+    0.01051,
+    0.02377,
+    0.01154,
+    0.02403,
+    0.01158
+   ]
+  },
+  {
+   "seed": 3,
+   "npu_cpu": [
+    0.00176,
+    0.00084,
+    0.00225,
+    0.00107,
+    0.00126,
+    0.00083
+   ],
+   "fused_cpu": [
+    0.03398,
+    0.0104,
+    0.06767,
+    0.01427,
+    0.01147,
+    0.00911
+   ],
+   "npu_fused": [
+    0.03504,
+    0.01076,
+    0.06923,
+    0.01429,
+    0.01144,
+    0.00919
+   ]
+  }
+ ],
+ "det_replay": [
+  {
+   "frame": "one_person",
+   "npu_cpu": [
+    0.00635,
+    0.00123,
+    0.00139,
+    0.00052,
+    0.00347,
+    0.00073
+   ],
+   "fused_cpu": [
+    0.03014,
+    0.00709,
+    0.01018,
+    0.00392,
+    0.02439,
+    0.0058
+   ],
+   "npu_fused": [
+    0.03557,
+    0.00804,
+    0.01094,
+    0.00407,
+    0.02724,
+    0.00627
+   ],
+   "people": {
+    "npu": 1,
+    "fused": 1,
+    "cpu": 1
+   },
+   "iou_npu_cpu": [
+    0.99978
+   ],
+   "score_npu_cpu": [
+    3e-05
+   ]
+  },
+  {
+   "frame": "one_person_reach",
+   "npu_cpu": [
+    0.007,
+    0.00106,
+    0.0015,
+    0.00066,
+    0.00819,
+    0.00118
+   ],
+   "fused_cpu": [
+    0.04161,
+    0.01002,
+    0.01586,
+    0.00631,
+    0.0643,
+    0.0151
+   ],
+   "npu_fused": [
+    0.04663,
+    0.0108,
+    0.01637,
+    0.00655,
+    0.07107,
+    0.01591
+   ],
+   "people": {
+    "npu": 1,
+    "fused": 1,
+    "cpu": 1
+   },
+   "iou_npu_cpu": [
+    0.99987
+   ],
+   "score_npu_cpu": [
+    2e-05
+   ]
+  },
+  {
+   "frame": "two_people",
+   "npu_cpu": [
+    0.00219,
+    0.0006,
+    0.00173,
+    0.00053,
+    0.00239,
+    0.00074
+   ],
+   "fused_cpu": [
+    0.02656,
+    0.00715,
+    0.02606,
+    0.00845,
+    0.02374,
+    0.00679
+   ],
+   "npu_fused": [
+    0.02604,
+    0.007,
+    0.02666,
+    0.00835,
+    0.0251,
+    0.00698
+   ],
+   "people": {
+    "npu": 2,
+    "fused": 2,
+    "cpu": 2
+   },
+   "iou_npu_cpu": [
+    0.99988,
+    0.99974
+   ],
+   "score_npu_cpu": [
+    1e-05,
+    4e-05
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+﻿rows 19404 19404
+design identical (cfg..heading,u): False
+ only orig 984 only final 984
+ first diffs [180, 181, 182, 183, 184]
+  o ('61', 'S0_clean', 'planned', 'drop', 'crossed_leg_fold', 'neutral>fold', 'L19_20', '1.7476', '2.936', '0.224', '7.48', '0')
+  n ('61', 'S0_clean', 'planned', 'drop', 'crossed_leg_fold', 'neutral>fold', 'L19_20', '1.7476', '2.936', '0.224', '67.48', '0')
+  o ('61', 'S0_clean', 'planned', 'drop', 'crossed_leg_fold', 'neutral>fold', 'L19_20', '1.7476', '2.936', '0.224', '7.48', '0.5')
+  n ('61', 'S0_clean', 'planned', 'drop', 'crossed_leg_fold', 'neutral>fold', 'L19_20', '1.7476', '2.936', '0.224', '67.48', '0.5')
+  o ('61', 'S0_clean', 'planned', 'drop', 'crossed_leg_fold', 'neutral>fold', 'L19_20', '1.7476', '2.936', '0.224', '7.48', '1')
+  n ('61', 'S0_clean', 'planned', 'drop', 'crossed_leg_fold', 'neutral>fold', 'L19_20', '1.7476', '2.936', '0.224', '67.48', '1')
+facing_deg differs in 1890 rows
+
+[orig] N=17028
+ misleading no gate 0.1942; gated 0.1695; withheld 0.2493
+ useful no gate 0.8058; gated 0.5812
+ misleading among displayed (gated) 0.2258; no gate 0.1942
+ of withheld: ungated misleading 0.4412  (fine scores withheld = 0.1393 of all)
+ hard 0.35: withheld 0.2493 misleading 0.0842
+ coverage switch at budget 0.249: thr 0.349 withheld 0.2490 misleading(ungated label) 0.0842
+ coverage switch at budget 0.300: thr 0.424 withheld 0.3000 misleading(ungated label) 0.0751
+ coverage switch at budget 0.367: thr 0.506 withheld 0.3670 misleading(ungated label) 0.0653
+ goal trials 5676: silent false fail 749 (0.1320); displayed false fail 0.2306; withheld at goal 0.2308; nogate false fail 0.2486
+ false pass rest: nogate 0.0014 gated 0.0002
+   S0_clean: mis nogate 0.068 gated 0.107 withheld 0.022
+   S1_turned: mis nogate 0.196 gated 0.167 withheld 0.178
+   S2_dropout: mis nogate 0.226 gated 0.149 withheld 0.459
+   S3_truncation: mis nogate 0.240 gated 0.185 withheld 0.305
+   S4_lowconf: mis nogate 0.193 gated 0.347 withheld 0.126
+
+[final] N=17028
+ misleading no gate 0.2856; gated 0.0963; withheld 0.3671
+ useful no gate 0.7144; gated 0.5366
+ misleading among displayed (gated) 0.1522; no gate 0.2856
+ of withheld: ungated misleading 0.5044  (fine scores withheld = 0.1819 of all)
+ hard 0.35: withheld 0.2264 misleading 0.1471
+ coverage switch at budget 0.249: thr 0.391 withheld 0.2490 misleading(ungated label) 0.1367
+ coverage switch at budget 0.300: thr 0.455 withheld 0.3000 misleading(ungated label) 0.1174
+ coverage switch at budget 0.367: thr 0.535 withheld 0.3670 misleading(ungated label) 0.0982
+ goal trials 5676: silent false fail 2 (0.0004); displayed false fail 0.1441; withheld at goal 0.3661; nogate false fail 0.4228
+ |score - nogate| when gate open: max 0.5579, >1e-3: 3740
+ false pass rest: nogate 0.0009 gated 0.0009
+   S0_clean: mis nogate 0.125 gated 0.100 withheld 0.045
+   S1_turned: mis nogate 0.218 gated 0.125 withheld 0.170
+   S2_dropout: mis nogate 0.467 gated 0.026 withheld 0.844
+   S3_truncation: mis nogate 0.267 gated 0.100 withheld 0.360
+   S4_lowconf: mis nogate 0.264 gated 0.192 withheld 0.192

@@ -1,0 +1,924 @@
+{
+ "date": "2026-11-15 22:39:31",
+ "argv": [
+  "<repo>\\research\\bench\\experiments\\E2_verify_rerun.py",
+  "--sens",
+  "noise_hi,outlier"
+ ],
+ "base_seed": 20261114,
+ "library_quiet_minutes_at_start": 117.1,
+ "posekiosk_files_sha256_at_start": {
+  "posekiosk/__init__.py": "fdc7acd0bada49266fb30c0f187cce67521f4ab359436899244e8ec67ca3136b",
+  "posekiosk/core/__init__.py": "84f6b1ad9fc39d463cb477a3c60b74eea3b43fef39a43f66923d38e3992ae565",
+  "posekiosk/core/camera.py": "a29f17a771f938c0a34783adf3461361a388d77f05810b278019bffd1d1d7197",
+  "posekiosk/core/rot.py": "7fcdafa10948460a4f66746721bc907cea819ff1276418c822171515dcf81a2e",
+  "posekiosk/core/skeleton_def.py": "33a1d35333b5b33751a77aa5dea9a53eea411a45b2cdd5830754fa3c064f5d2b",
+  "posekiosk/core/types.py": "7619a0243e1549c3fdc9ea62eb9798bdd95e93d1e6fa76db7127db577d9e9679",
+  "posekiosk/engine/__init__.py": "c6e5344711bc23ce82a2668f2a18a04c25d26b501a821c4455634b2ac6f08d98",
+  "posekiosk/engine/body.py": "cb2d7c8fbc0ddab5509413096caa8f911725374a586c8cff7195b47e78e0023e",
+  "posekiosk/geometry/__init__.py": "0621faa50d3ad3ac5f5dc9fa9ac51ad6f6c5526d32ea1efa9ca8ce7748dde14f",
+  "posekiosk/geometry/filters.py": "05f292af9f5b02917da6dd5efebd7390589dce9cc72bbe51c9d434dedd7da281",
+  "posekiosk/geometry/floor.py": "532677d6268cea75126e5010d87d987d8634fca5beb9d7223f6aea588559546a",
+  "posekiosk/kinematics/__init__.py": "a29f4f77619b68dc430174e2396e708a576b97ba69e10915aa3b8d434f637b4e",
+  "posekiosk/kinematics/anatomy.py": "479eebbca4daa1268f2af9348685354836598e54a51527d0095cff649deba5e9",
+  "posekiosk/kinematics/body_volume.py": "5dea7318bccd8e58e0918efbfe8ca5f43b0f8482f96c349a1eefe99cbabe4537",
+  "posekiosk/kinematics/fk.py": "fe94449d140fd5980ed08a2b06aee7564e1750864188990ab80d7f4d8494cbd4",
+  "posekiosk/kinematics/limits.py": "8a1a09e3aaf943461b3eed5e3d30cefb2152c355bbcf15d9c1614664f56474fd",
+  "posekiosk/kinematics/poseops.py": "92fd7c2ce5b52dcd23b65b50cf9950b9f1b2bb7d5435966841e113cfcebee8d2",
+  "posekiosk/posekit/__init__.py": "24ee98ff2bb0949fca9655ef94dade9cfd2e55d766e24464b0ab699695f5c62c",
+  "posekiosk/posekit/compiler.py": "13a15ceec52e61e463669bff989e6a8d9e0036560bfb1625fb18d9fcfbdce4dd",
+  "posekiosk/posekit/io.py": "40897b7f3666d8d874e7e751942f3001286544962e9771b9fde0017cce9e77f7",
+  "posekiosk/posekit/schema.py": "04ae788a6a1385b88c0f03146f4b384d2e367321db21e67c2956e1d2dc0e382c",
+  "posekiosk/posekit/viewplan.py": "3c0c8bd7b64b3770de4d0d768b3d88e9215259f05586dea921c133dd5d205aa8",
+  "posekiosk/scoring/__init__.py": "b25832e1a143c298cdf0ba75450c8026693ec34c705f03b934f5570462389189",
+  "posekiosk/scoring/adapt.py": "6a39b56307cf24491996671104252a713db03bafc3b48e1c350cb244d0972d40",
+  "posekiosk/scoring/cues.py": "832b6968c38662898cda79e174cb74ef2f552b469ce48c8f73dba5e5cdaa9207",
+  "posekiosk/scoring/grade.py": "92f541f22cb0de7b937275ccf1b1782967909b2a3608b3c571df969ad7fa7e76",
+  "posekiosk/scoring/matcher.py": "22b9c6a04dbf7c1115a5edd5b5cfc6094d785ab2b655c62d7500e88d4055ea54",
+  "posekiosk/scoring/runner.py": "7496181ab687b6d659b568daef9ee4ad40461a54861009084772011fc033e757",
+  "posekiosk/scoring/synth.py": "9f7774d967d40808cbff9d5a5a7ed65952f1bf7b0c840748111998798032181c"
+ },
+ "priority": {
+  "untyped_call_returned": 0,
+  "typed_call_returned": 1,
+  "priority_class": "0x4000"
+ },
+ "library": {
+  "clasp_push_forward.exercise.json": {
+   "sha256": "778b3438e94282971d4ef257e037b64ffedcb4f5e771572fe6b0187bdb4eb014",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 3622
+  },
+  "cross_body_shoulder.exercise.json": {
+   "sha256": "b311773f654fd5bc3f3ddc4878123d75eb2341f706f3cf9bd4a1f7b2c160ba59",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 3325
+  },
+  "crossed_leg_fold.exercise.json": {
+   "sha256": "f56ca6ac226f4f7e32209e59f67c6ef32edc524e06bd479ec29fa42111df46cb",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 4167
+  },
+  "forward_lunge_hold.exercise.json": {
+   "sha256": "7f083af14cee85f2b75e04fb54aadd37f15cf4eef07ad26543a15692c36b883b",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 3969
+  },
+  "goalpost_chest_opener.exercise.json": {
+   "sha256": "643039ab573d68f228eca44d13378ba8529765445bf5d904fd89f004d922af1d",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 2681
+  },
+  "hands_behind_back_opener.exercise.json": {
+   "sha256": "b55cd233a84a6426559aff899b9a9312d31f8f6da91e4939638753abeabe4983",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 4130
+  },
+  "knee_lift_march.exercise.json": {
+   "sha256": "8971a66cd1c5987fc927b6d22ea9e9c9853852ca4674e778da3ba78ce912b2b8",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 2527
+  },
+  "neck_extension_flexion.exercise.json": {
+   "sha256": "d66390ea6f9cfe58f15e7ea5001ae46e3472ebddb3b79ecfd3a73d4c88c46a1b",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 6240
+  },
+  "neck_side_tilt.exercise.json": {
+   "sha256": "45fbad315ca4760525c109d66b4619f04cd40a5259fd9871a01a7b1b7151afff",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 2703
+  },
+  "overhead_reach.exercise.json": {
+   "sha256": "bfddf958ebb7e04de66e87422defe54e036d03f98d5b951d248521a82cced11e",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 2602
+  },
+  "overhead_triceps.exercise.json": {
+   "sha256": "a154dbfcf746a4c812bd75765ef2c7adb2d6e3d8226700ed9ae8684019f1e953",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 3214
+  },
+  "side_lunge.exercise.json": {
+   "sha256": "960d914e3f234d968b6aa223ab47fc7d16e4aa0fd1c219b4614e6c06c9e6bf13",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 3929
+  },
+  "standing_knee_hug.exercise.json": {
+   "sha256": "0c241a18eace406a880e6bd9b3bbf8addfa26bb99ca3023d513ae24a6dd6117c",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 3240
+  },
+  "standing_quad_stretch.exercise.json": {
+   "sha256": "2d1c8d39427ef5d7344a176422bb35b379cccd343ec8c32f34e178cb4c7c5cc2",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 3414
+  },
+  "standing_side_bend.exercise.json": {
+   "sha256": "02c021bae5bad225a009cc91f836ac659034ac56052078f841e77039c4c975f5",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 4205
+  },
+  "star_stretch.exercise.json": {
+   "sha256": "966ab72a564d8c0633d9a021e2e73e88055e6b827eb15d42bc3721b25170bdc3",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 2547
+  },
+  "wide_fold_clasp.exercise.json": {
+   "sha256": "1d947e8df62cab0924507d204d2318d0517a333d4bb917b2117a344b63498068",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 4268
+  },
+  "wide_squat_shoulder_twist.exercise.json": {
+   "sha256": "a381ff3b9f2c91e6854aa4610ee2a53aa62e6adb894f1a7ea0f6d9d4789b0d70",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 5712
+  },
+  "courses.json": {
+   "sha256": "dba977374ed660685831be2181887fde597547ac6fff88d70df68b7a0c144dbf",
+   "mtime": "2026-11-15 20:42:25",
+   "bytes": 5833
+  }
+ },
+ "legs": [
+  "clasp_push_forward:pull>push",
+  "cross_body_shoulder:neutral>left",
+  "crossed_leg_fold:neutral>fold",
+  "forward_lunge_hold:neutral>left",
+  "goalpost_chest_opener:neutral>open",
+  "hands_behind_back_opener:neutral>open",
+  "hands_behind_back_opener:open>bow",
+  "knee_lift_march:neutral>left",
+  "neck_extension_flexion:hands>up",
+  "neck_extension_flexion:up>down",
+  "neck_side_tilt:neutral>left",
+  "overhead_reach:neutral>up",
+  "overhead_triceps:neutral>left",
+  "side_lunge:wide>left",
+  "standing_knee_hug:neutral>left",
+  "standing_quad_stretch:neutral>left",
+  "standing_side_bend:hips>left",
+  "star_stretch:neutral>star",
+  "wide_fold_clasp:neutral>clasp",
+  "wide_fold_clasp:clasp>fold",
+  "wide_fold_clasp:fold>clasp",
+  "wide_squat_shoulder_twist:squat>press_left"
+ ],
+ "lindera_phase0": {
+  "chosen": "height",
+  "auc": {
+   "height": 0.9554545454545454,
+   "rms": 0.9495454545454546
+  }
+ },
+ "condition_seconds": {
+  "calib": 111.4,
+  "ref": 29.1,
+  "vsens:noise_hi:adult:1.75": 20.6,
+  "vsens:noise_hi:child:1.25": 19.8,
+  "vsens:outlier:adult:1.75": 19.7,
+  "vsens:outlier:child:1.25": 19.6
+ },
+ "reproduction": {
+  "n_compared": 3300,
+  "n_not_in_original": 2640,
+  "max_rel_diff_per_column": {
+   "posekiosk_true": 4.516164989105147e-06,
+   "posekiosk_true_cov": 7.783726996494334e-07,
+   "posekiosk_est": 4.829378090181266e-06,
+   "posekiosk_stat": 4.502483489457282e-06,
+   "posekiosk_cue": 4.504213273632597e-06,
+   "L0_mean": 4.813680489690349e-06,
+   "L0_max": 4.884771182404329e-06,
+   "L1_mean": 4.846542964068929e-06,
+   "L1_max": 4.82504328021668e-06,
+   "L2_mean": 4.800996447907303e-06,
+   "L2_max": 4.7524048991297135e-06,
+   "L3_mean": 4.800636901970485e-06,
+   "L3_max": 4.729866327718973e-06,
+   "A0_max": 4.895575005978948e-06,
+   "A0_rms": 4.9134303596032805e-06,
+   "A1_max": 4.89215324966383e-06,
+   "A1_rms": 4.89363097420714e-06,
+   "D3_max": 4.801577841057406e-06,
+   "D3_rms": 4.762316986442903e-06,
+   "D6_max": 4.836918513829113e-06,
+   "D6_rms": 4.897949954832285e-06,
+   "D10_max": 4.796763465940722e-06,
+   "D10_rms": 4.720912506956456e-06,
+   "D6c_max": 4.889482859542284e-06,
+   "D6c_rms": 4.811947113016769e-06
+  },
+  "max_rel_diff": 4.9134303596032805e-06
+ },
+ "analysis": {
+  "choice": {
+   "L0": "L0_mean",
+   "L1": "L1_max",
+   "L2": "L2_max",
+   "L3": "L3_mean",
+   "A1": "A1_rms",
+   "D3": "D3_rms",
+   "D6": "D6_rms",
+   "D10": "D10_rms",
+   "L0w": "L0w_max",
+   "L3w": "L3w_mean",
+   "L3bc": "L3bc",
+   "L3wbc": "L3wbc",
+   "Dch6": "Dch6_rms",
+   "Dch10": "Dch10_rms",
+   "L3_est": "L3_est_mean",
+   "L3bc_est": "L3bc_est",
+   "L3wbc_est": "L3wbc_est"
+  },
+  "conditions": {
+   "ref": {
+    "posekiosk_true": {
+     "FR_B": 0.004545454545454519,
+     "FA_A": 0.07272727272727272,
+     "FA_half_B": 0.08181818181818182,
+     "AUC_gh": 0.995909090909091,
+     "withheld_goal": 0.0
+    },
+    "posekiosk_est": {
+     "FR_B": 0.009090909090909038,
+     "FA_A": 0.031818181818181815,
+     "FA_half_B": 0.07272727272727272,
+     "AUC_gh": 0.995909090909091,
+     "withheld_goal": 0.0
+    },
+    "L0": {
+     "FR_B": 0.09090909090909094,
+     "FA_A": 0.022727272727272728,
+     "FA_half_B": 0.06818181818181818,
+     "AUC_gh": 0.9559090909090909
+    },
+    "L1": {
+     "FR_B": 0.09090909090909094,
+     "FA_A": 0.04090909090909091,
+     "FA_half_B": 0.08181818181818182,
+     "AUC_gh": 0.9554545454545454
+    },
+    "L2": {
+     "FR_B": 0.07272727272727275,
+     "FA_A": 0.045454545454545456,
+     "FA_half_B": 0.10454545454545454,
+     "AUC_gh": 0.965
+    },
+    "L3": {
+     "FR_B": 0.07272727272727275,
+     "FA_A": 0.05,
+     "FA_half_B": 0.08181818181818182,
+     "AUC_gh": 0.9654545454545456
+    },
+    "A1": {
+     "FR_B": 0.13181818181818183,
+     "FA_A": 0.09090909090909091,
+     "FA_half_B": 0.08181818181818182,
+     "AUC_gh": 0.9390909090909091
+    },
+    "D3": {
+     "FR_B": 0.11363636363636365,
+     "FA_A": 0.08181818181818182,
+     "FA_half_B": 0.05909090909090909,
+     "AUC_gh": 0.9809090909090908
+    },
+    "D6": {
+     "FR_B": 0.2318181818181818,
+     "FA_A": 0.09090909090909091,
+     "FA_half_B": 0.07272727272727272,
+     "AUC_gh": 0.9113636363636364
+    },
+    "D10": {
+     "FR_B": 0.36818181818181817,
+     "FA_A": 0.06363636363636363,
+     "FA_half_B": 0.1,
+     "AUC_gh": 0.8086363636363636
+    },
+    "L0w": {
+     "FR_B": 0.050000000000000044,
+     "FA_A": 0.045454545454545456,
+     "FA_half_B": 0.06818181818181818,
+     "AUC_gh": 0.9863636363636363
+    },
+    "L3w": {
+     "FR_B": 0.027272727272727226,
+     "FA_A": 0.03636363636363636,
+     "FA_half_B": 0.07727272727272727,
+     "AUC_gh": 0.9831818181818182
+    },
+    "L3bc": {
+     "FR_B": 0.036363636363636376,
+     "FA_A": 0.07727272727272727,
+     "FA_half_B": 0.08636363636363636,
+     "AUC_gh": 0.9854545454545455
+    },
+    "L3wbc": {
+     "FR_B": 0.027272727272727226,
+     "FA_A": 0.05454545454545454,
+     "FA_half_B": 0.08636363636363636,
+     "AUC_gh": 0.9877272727272728
+    },
+    "Dch6": {
+     "FR_B": 0.08181818181818179,
+     "FA_A": 0.05454545454545454,
+     "FA_half_B": 0.06363636363636363,
+     "AUC_gh": 0.9759090909090908
+    },
+    "Dch10": {
+     "FR_B": 0.1636363636363637,
+     "FA_A": 0.05454545454545454,
+     "FA_half_B": 0.05909090909090909,
+     "AUC_gh": 0.9436363636363637
+    },
+    "L3_est": {
+     "FR_B": 0.08636363636363631,
+     "FA_A": 0.05,
+     "FA_half_B": 0.07727272727272727,
+     "AUC_gh": 0.9622727272727274
+    },
+    "L3bc_est": {
+     "FR_B": 0.045454545454545414,
+     "FA_A": 0.05454545454545454,
+     "FA_half_B": 0.08181818181818182,
+     "AUC_gh": 0.984090909090909
+    },
+    "L3wbc_est": {
+     "FR_B": 0.036363636363636376,
+     "FA_A": 0.05,
+     "FA_half_B": 0.08181818181818182,
+     "AUC_gh": 0.9872727272727272
+    },
+    "posekiosk_true@0.70": {
+     "FR_B": 0.013636363636363669,
+     "FA_A": 0.0,
+     "FA_half_B": 0.013636363636363636
+    },
+    "posekiosk_est@0.70": {
+     "FR_B": 0.013636363636363669,
+     "FA_A": 0.0,
+     "FA_half_B": 0.00909090909090909
+    }
+   },
+   "vsens:noise_hi:adult:1.75": {
+    "posekiosk_true": {
+     "FR_B": 0.05909090909090908,
+     "FA_A": 0.17272727272727273,
+     "FA_half_B": 0.05909090909090909,
+     "AUC_gh": 0.9854545454545452,
+     "withheld_goal": 0.0
+    },
+    "posekiosk_est": {
+     "FR_B": 0.07272727272727275,
+     "FA_A": 0.18636363636363637,
+     "FA_half_B": 0.06818181818181818,
+     "AUC_gh": 0.9813636363636363,
+     "withheld_goal": 0.0
+    },
+    "L0": {
+     "FR_B": 0.2863636363636364,
+     "FA_A": 0.06363636363636363,
+     "FA_half_B": 0.022727272727272728,
+     "AUC_gh": 0.9431818181818182
+    },
+    "L1": {
+     "FR_B": 0.18181818181818177,
+     "FA_A": 0.11818181818181818,
+     "FA_half_B": 0.07272727272727272,
+     "AUC_gh": 0.9409090909090909
+    },
+    "L2": {
+     "FR_B": 0.1636363636363637,
+     "FA_A": 0.12272727272727273,
+     "FA_half_B": 0.08181818181818182,
+     "AUC_gh": 0.9595454545454547
+    },
+    "L3": {
+     "FR_B": 0.25909090909090904,
+     "FA_A": 0.06363636363636363,
+     "FA_half_B": 0.022727272727272728,
+     "AUC_gh": 0.9422727272727273
+    },
+    "A1": {
+     "FR_B": 0.17727272727272725,
+     "FA_A": 0.25,
+     "FA_half_B": 0.14545454545454545,
+     "AUC_gh": 0.9040909090909092
+    },
+    "D3": {
+     "FR_B": 0.15909090909090906,
+     "FA_A": 0.19545454545454546,
+     "FA_half_B": 0.14545454545454545,
+     "AUC_gh": 0.9327272727272728
+    },
+    "D6": {
+     "FR_B": 0.26363636363636367,
+     "FA_A": 0.09545454545454546,
+     "FA_half_B": 0.08181818181818182,
+     "AUC_gh": 0.8704545454545456
+    },
+    "D10": {
+     "FR_B": 0.3909090909090909,
+     "FA_A": 0.07272727272727272,
+     "FA_half_B": 0.09545454545454546,
+     "AUC_gh": 0.815909090909091
+    },
+    "L0w": {
+     "FR_B": 0.12272727272727268,
+     "FA_A": 0.14545454545454545,
+     "FA_half_B": 0.10909090909090909,
+     "AUC_gh": 0.9690909090909091
+    },
+    "L3w": {
+     "FR_B": 0.11363636363636365,
+     "FA_A": 0.12272727272727273,
+     "FA_half_B": 0.06363636363636363,
+     "AUC_gh": 0.9681818181818183
+    },
+    "L3bc": {
+     "FR_B": 0.08636363636363631,
+     "FA_A": 0.5909090909090909,
+     "FA_half_B": 0.12727272727272726,
+     "AUC_gh": 0.9863636363636363
+    },
+    "L3wbc": {
+     "FR_B": 0.09090909090909094,
+     "FA_A": 0.45,
+     "FA_half_B": 0.10909090909090909,
+     "AUC_gh": 0.9854545454545455
+    },
+    "Dch6": {
+     "FR_B": 0.15909090909090906,
+     "FA_A": 0.18181818181818182,
+     "FA_half_B": 0.11818181818181818,
+     "AUC_gh": 0.9299999999999998
+    },
+    "Dch10": {
+     "FR_B": 0.2090909090909091,
+     "FA_A": 0.10454545454545454,
+     "FA_half_B": 0.09545454545454546,
+     "AUC_gh": 0.8872727272727274
+    },
+    "L3_est": {
+     "FR_B": 0.2727272727272727,
+     "FA_A": 0.08181818181818182,
+     "FA_half_B": 0.031818181818181815,
+     "AUC_gh": 0.9327272727272727
+    },
+    "L3bc_est": {
+     "FR_B": 0.09999999999999998,
+     "FA_A": 0.5772727272727273,
+     "FA_half_B": 0.12727272727272726,
+     "AUC_gh": 0.9822727272727273
+    },
+    "L3wbc_est": {
+     "FR_B": 0.08181818181818179,
+     "FA_A": 0.41818181818181815,
+     "FA_half_B": 0.11818181818181818,
+     "AUC_gh": 0.9836363636363636
+    },
+    "posekiosk_true@0.70": {
+     "FR_B": 0.12727272727272732,
+     "FA_A": 0.0,
+     "FA_half_B": 0.004545454545454545
+    },
+    "posekiosk_est@0.70": {
+     "FR_B": 0.13181818181818183,
+     "FA_A": 0.0,
+     "FA_half_B": 0.004545454545454545
+    }
+   },
+   "vsens:noise_hi:child:1.25": {
+    "posekiosk_true": {
+     "FR_B": 0.0636363636363636,
+     "FA_A": 0.19090909090909092,
+     "FA_half_B": 0.08181818181818182,
+     "AUC_gh": 0.9736363636363635,
+     "withheld_goal": 0.0
+    },
+    "posekiosk_est": {
+     "FR_B": 0.0636363636363636,
+     "FA_A": 0.22727272727272727,
+     "FA_half_B": 0.06363636363636363,
+     "AUC_gh": 0.9786363636363635,
+     "withheld_goal": 0.0
+    },
+    "L0": {
+     "FR_B": 0.34090909090909094,
+     "FA_A": 0.045454545454545456,
+     "FA_half_B": 0.00909090909090909,
+     "AUC_gh": 0.911818181818182
+    },
+    "L1": {
+     "FR_B": 0.23636363636363633,
+     "FA_A": 0.10454545454545454,
+     "FA_half_B": 0.09090909090909091,
+     "AUC_gh": 0.9268181818181819
+    },
+    "L2": {
+     "FR_B": 0.2090909090909091,
+     "FA_A": 0.1409090909090909,
+     "FA_half_B": 0.12727272727272726,
+     "AUC_gh": 0.8931818181818181
+    },
+    "L3": {
+     "FR_B": 0.28181818181818186,
+     "FA_A": 0.15454545454545454,
+     "FA_half_B": 0.1,
+     "AUC_gh": 0.9422727272727275
+    },
+    "A1": {
+     "FR_B": 0.19545454545454544,
+     "FA_A": 0.2863636363636364,
+     "FA_half_B": 0.19090909090909092,
+     "AUC_gh": 0.9031818181818182
+    },
+    "D3": {
+     "FR_B": 0.1863636363636364,
+     "FA_A": 0.32272727272727275,
+     "FA_half_B": 0.14545454545454545,
+     "AUC_gh": 0.9231818181818183
+    },
+    "D6": {
+     "FR_B": 0.34545454545454546,
+     "FA_A": 0.2409090909090909,
+     "FA_half_B": 0.11363636363636363,
+     "AUC_gh": 0.8377272727272725
+    },
+    "D10": {
+     "FR_B": 0.48636363636363633,
+     "FA_A": 0.1318181818181818,
+     "FA_half_B": 0.10909090909090909,
+     "AUC_gh": 0.7168181818181818
+    },
+    "L0w": {
+     "FR_B": 0.19090909090909092,
+     "FA_A": 0.18636363636363637,
+     "FA_half_B": 0.05909090909090909,
+     "AUC_gh": 0.9227272727272727
+    },
+    "L3w": {
+     "FR_B": 0.12272727272727268,
+     "FA_A": 0.2863636363636364,
+     "FA_half_B": 0.1409090909090909,
+     "AUC_gh": 0.9604545454545454
+    },
+    "L3bc": {
+     "FR_B": 0.06818181818181823,
+     "FA_A": 0.5545454545454546,
+     "FA_half_B": 0.1409090909090909,
+     "AUC_gh": 0.9831818181818182
+    },
+    "L3wbc": {
+     "FR_B": 0.06818181818181823,
+     "FA_A": 0.38181818181818183,
+     "FA_half_B": 0.15,
+     "AUC_gh": 0.9850000000000001
+    },
+    "Dch6": {
+     "FR_B": 0.18181818181818177,
+     "FA_A": 0.2590909090909091,
+     "FA_half_B": 0.12272727272727273,
+     "AUC_gh": 0.910909090909091
+    },
+    "Dch10": {
+     "FR_B": 0.23636363636363633,
+     "FA_A": 0.23636363636363636,
+     "FA_half_B": 0.1,
+     "AUC_gh": 0.8681818181818183
+    },
+    "L3_est": {
+     "FR_B": 0.3136363636363636,
+     "FA_A": 0.1318181818181818,
+     "FA_half_B": 0.1,
+     "AUC_gh": 0.9304545454545454
+    },
+    "L3bc_est": {
+     "FR_B": 0.06818181818181823,
+     "FA_A": 0.5954545454545455,
+     "FA_half_B": 0.16363636363636364,
+     "AUC_gh": 0.9822727272727273
+    },
+    "L3wbc_est": {
+     "FR_B": 0.08636363636363631,
+     "FA_A": 0.4090909090909091,
+     "FA_half_B": 0.16363636363636364,
+     "AUC_gh": 0.9795454545454546
+    },
+    "posekiosk_true@0.70": {
+     "FR_B": 0.10909090909090913,
+     "FA_A": 0.0,
+     "FA_half_B": 0.02727272727272727
+    },
+    "posekiosk_est@0.70": {
+     "FR_B": 0.12272727272727268,
+     "FA_A": 0.0,
+     "FA_half_B": 0.02727272727272727
+    }
+   },
+   "vsens:outlier:adult:1.75": {
+    "posekiosk_true": {
+     "FR_B": 0.12727272727272732,
+     "FA_A": 0.09545454545454546,
+     "FA_half_B": 0.03636363636363636,
+     "AUC_gh": 0.9545454545454546,
+     "withheld_goal": 0.0
+    },
+    "posekiosk_est": {
+     "FR_B": 0.15454545454545454,
+     "FA_A": 0.10909090909090909,
+     "FA_half_B": 0.031818181818181815,
+     "AUC_gh": 0.9563636363636365,
+     "withheld_goal": 0.0
+    },
+    "L0": {
+     "FR_B": 0.21363636363636362,
+     "FA_A": 0.05454545454545454,
+     "FA_half_B": 0.05,
+     "AUC_gh": 0.910909090909091
+    },
+    "L1": {
+     "FR_B": 0.31818181818181823,
+     "FA_A": 0.14545454545454545,
+     "FA_half_B": 0.07727272727272727,
+     "AUC_gh": 0.8609090909090908
+    },
+    "L2": {
+     "FR_B": 0.31818181818181823,
+     "FA_A": 0.12727272727272726,
+     "FA_half_B": 0.05909090909090909,
+     "AUC_gh": 0.853181818181818
+    },
+    "L3": {
+     "FR_B": 0.20454545454545459,
+     "FA_A": 0.1,
+     "FA_half_B": 0.05,
+     "AUC_gh": 0.9186363636363637
+    },
+    "A1": {
+     "FR_B": 0.1681818181818182,
+     "FA_A": 0.12727272727272726,
+     "FA_half_B": 0.06363636363636363,
+     "AUC_gh": 0.9213636363636364
+    },
+    "D3": {
+     "FR_B": 0.1454545454545455,
+     "FA_A": 0.17272727272727273,
+     "FA_half_B": 0.10909090909090909,
+     "AUC_gh": 0.9413636363636364
+    },
+    "D6": {
+     "FR_B": 0.2681818181818182,
+     "FA_A": 0.09545454545454546,
+     "FA_half_B": 0.10909090909090909,
+     "AUC_gh": 0.8936363636363637
+    },
+    "D10": {
+     "FR_B": 0.3772727272727273,
+     "FA_A": 0.05454545454545454,
+     "FA_half_B": 0.06363636363636363,
+     "AUC_gh": 0.818181818181818
+    },
+    "L0w": {
+     "FR_B": 0.24090909090909096,
+     "FA_A": 0.11363636363636363,
+     "FA_half_B": 0.06818181818181818,
+     "AUC_gh": 0.8613636363636363
+    },
+    "L3w": {
+     "FR_B": 0.11818181818181817,
+     "FA_A": 0.14545454545454545,
+     "FA_half_B": 0.07272727272727272,
+     "AUC_gh": 0.9472727272727273
+    },
+    "L3bc": {
+     "FR_B": 0.08181818181818179,
+     "FA_A": 0.4318181818181818,
+     "FA_half_B": 0.08636363636363636,
+     "AUC_gh": 0.9695454545454545
+    },
+    "L3wbc": {
+     "FR_B": 0.0636363636363636,
+     "FA_A": 0.34545454545454546,
+     "FA_half_B": 0.07727272727272727,
+     "AUC_gh": 0.9677272727272727
+    },
+    "Dch6": {
+     "FR_B": 0.1454545454545455,
+     "FA_A": 0.19090909090909092,
+     "FA_half_B": 0.10454545454545454,
+     "AUC_gh": 0.9286363636363635
+    },
+    "Dch10": {
+     "FR_B": 0.20454545454545459,
+     "FA_A": 0.10454545454545454,
+     "FA_half_B": 0.07727272727272727,
+     "AUC_gh": 0.9054545454545455
+    },
+    "L3_est": {
+     "FR_B": 0.25,
+     "FA_A": 0.08181818181818182,
+     "FA_half_B": 0.05909090909090909,
+     "AUC_gh": 0.9104545454545455
+    },
+    "L3bc_est": {
+     "FR_B": 0.08181818181818179,
+     "FA_A": 0.5,
+     "FA_half_B": 0.10909090909090909,
+     "AUC_gh": 0.9636363636363636
+    },
+    "L3wbc_est": {
+     "FR_B": 0.07272727272727275,
+     "FA_A": 0.4318181818181818,
+     "FA_half_B": 0.08181818181818182,
+     "AUC_gh": 0.9659090909090909
+    },
+    "posekiosk_true@0.70": {
+     "FR_B": 0.32272727272727275,
+     "FA_A": 0.0,
+     "FA_half_B": 0.0
+    },
+    "posekiosk_est@0.70": {
+     "FR_B": 0.38636363636363635,
+     "FA_A": 0.0,
+     "FA_half_B": 0.0
+    }
+   },
+   "vsens:outlier:child:1.25": {
+    "posekiosk_true": {
+     "FR_B": 0.1681818181818182,
+     "FA_A": 0.06363636363636363,
+     "FA_half_B": 0.02727272727272727,
+     "AUC_gh": 0.9393181818181818,
+     "withheld_goal": 0.0
+    },
+    "posekiosk_est": {
+     "FR_B": 0.21818181818181814,
+     "FA_A": 0.08181818181818182,
+     "FA_half_B": 0.031818181818181815,
+     "AUC_gh": 0.9390909090909091,
+     "withheld_goal": 0.0
+    },
+    "L0": {
+     "FR_B": 0.31818181818181823,
+     "FA_A": 0.03636363636363636,
+     "FA_half_B": 0.02727272727272727,
+     "AUC_gh": 0.8640909090909091
+    },
+    "L1": {
+     "FR_B": 0.30454545454545456,
+     "FA_A": 0.09090909090909091,
+     "FA_half_B": 0.08636363636363636,
+     "AUC_gh": 0.8490909090909091
+    },
+    "L2": {
+     "FR_B": 0.35,
+     "FA_A": 0.12727272727272726,
+     "FA_half_B": 0.11818181818181818,
+     "AUC_gh": 0.7959090909090908
+    },
+    "L3": {
+     "FR_B": 0.2272727272727273,
+     "FA_A": 0.15454545454545454,
+     "FA_half_B": 0.11818181818181818,
+     "AUC_gh": 0.8990909090909092
+    },
+    "A1": {
+     "FR_B": 0.19545454545454544,
+     "FA_A": 0.19545454545454546,
+     "FA_half_B": 0.17727272727272728,
+     "AUC_gh": 0.8845454545454544
+    },
+    "D3": {
+     "FR_B": 0.19545454545454544,
+     "FA_A": 0.22272727272727272,
+     "FA_half_B": 0.1590909090909091,
+     "AUC_gh": 0.9145454545454546
+    },
+    "D6": {
+     "FR_B": 0.35,
+     "FA_A": 0.15454545454545454,
+     "FA_half_B": 0.11818181818181818,
+     "AUC_gh": 0.8436363636363636
+    },
+    "D10": {
+     "FR_B": 0.49090909090909096,
+     "FA_A": 0.13636363636363635,
+     "FA_half_B": 0.10454545454545454,
+     "AUC_gh": 0.7318181818181819
+    },
+    "L0w": {
+     "FR_B": 0.28181818181818186,
+     "FA_A": 0.17272727272727273,
+     "FA_half_B": 0.045454545454545456,
+     "AUC_gh": 0.8381818181818183
+    },
+    "L3w": {
+     "FR_B": 0.12272727272727268,
+     "FA_A": 0.2818181818181818,
+     "FA_half_B": 0.1409090909090909,
+     "AUC_gh": 0.9490909090909091
+    },
+    "L3bc": {
+     "FR_B": 0.045454545454545414,
+     "FA_A": 0.39090909090909093,
+     "FA_half_B": 0.15454545454545454,
+     "AUC_gh": 0.9918181818181817
+    },
+    "L3wbc": {
+     "FR_B": 0.036363636363636376,
+     "FA_A": 0.34545454545454546,
+     "FA_half_B": 0.12272727272727273,
+     "AUC_gh": 0.9922727272727272
+    },
+    "Dch6": {
+     "FR_B": 0.1863636363636364,
+     "FA_A": 0.24545454545454545,
+     "FA_half_B": 0.08181818181818182,
+     "AUC_gh": 0.9072727272727273
+    },
+    "Dch10": {
+     "FR_B": 0.24545454545454548,
+     "FA_A": 0.23636363636363636,
+     "FA_half_B": 0.11818181818181818,
+     "AUC_gh": 0.8559090909090908
+    },
+    "L3_est": {
+     "FR_B": 0.2681818181818182,
+     "FA_A": 0.13636363636363635,
+     "FA_half_B": 0.10909090909090909,
+     "AUC_gh": 0.8977272727272726
+    },
+    "L3bc_est": {
+     "FR_B": 0.06818181818181823,
+     "FA_A": 0.4818181818181818,
+     "FA_half_B": 0.19090909090909092,
+     "AUC_gh": 0.9863636363636363
+    },
+    "L3wbc_est": {
+     "FR_B": 0.036363636363636376,
+     "FA_A": 0.41818181818181815,
+     "FA_half_B": 0.15,
+     "AUC_gh": 0.989090909090909
+    },
+    "posekiosk_true@0.70": {
+     "FR_B": 0.3772727272727273,
+     "FA_A": 0.0,
+     "FA_half_B": 0.0
+    },
+    "posekiosk_est@0.70": {
+     "FR_B": 0.44999999999999996,
+     "FA_A": 0.0,
+     "FA_half_B": 0.0
+    }
+   }
+  },
+  "parity": {}
+ },
+ "library_unchanged_during_run": true,
+ "posekiosk_files_sha256": {
+  "posekiosk/__init__.py": "fdc7acd0bada49266fb30c0f187cce67521f4ab359436899244e8ec67ca3136b",
+  "posekiosk/core/__init__.py": "84f6b1ad9fc39d463cb477a3c60b74eea3b43fef39a43f66923d38e3992ae565",
+  "posekiosk/core/camera.py": "a29f17a771f938c0a34783adf3461361a388d77f05810b278019bffd1d1d7197",
+  "posekiosk/core/paths.py": "ca71fccbd1a7aac21ff931effd302b0d9158a16ed281e9c573d7e59209f60efc",
+  "posekiosk/core/rot.py": "7fcdafa10948460a4f66746721bc907cea819ff1276418c822171515dcf81a2e",
+  "posekiosk/core/skeleton_def.py": "33a1d35333b5b33751a77aa5dea9a53eea411a45b2cdd5830754fa3c064f5d2b",
+  "posekiosk/core/types.py": "7619a0243e1549c3fdc9ea62eb9798bdd95e93d1e6fa76db7127db577d9e9679",
+  "posekiosk/engine/__init__.py": "c6e5344711bc23ce82a2668f2a18a04c25d26b501a821c4455634b2ac6f08d98",
+  "posekiosk/engine/body.py": "cb2d7c8fbc0ddab5509413096caa8f911725374a586c8cff7195b47e78e0023e",
+  "posekiosk/geometry/__init__.py": "0621faa50d3ad3ac5f5dc9fa9ac51ad6f6c5526d32ea1efa9ca8ce7748dde14f",
+  "posekiosk/geometry/filters.py": "05f292af9f5b02917da6dd5efebd7390589dce9cc72bbe51c9d434dedd7da281",
+  "posekiosk/geometry/floor.py": "532677d6268cea75126e5010d87d987d8634fca5beb9d7223f6aea588559546a",
+  "posekiosk/kinematics/__init__.py": "a29f4f77619b68dc430174e2396e708a576b97ba69e10915aa3b8d434f637b4e",
+  "posekiosk/kinematics/anatomy.py": "479eebbca4daa1268f2af9348685354836598e54a51527d0095cff649deba5e9",
+  "posekiosk/kinematics/body_volume.py": "5dea7318bccd8e58e0918efbfe8ca5f43b0f8482f96c349a1eefe99cbabe4537",
+  "posekiosk/kinematics/fk.py": "fe94449d140fd5980ed08a2b06aee7564e1750864188990ab80d7f4d8494cbd4",
+  "posekiosk/kinematics/limits.py": "8a1a09e3aaf943461b3eed5e3d30cefb2152c355bbcf15d9c1614664f56474fd",
+  "posekiosk/kinematics/poseops.py": "92fd7c2ce5b52dcd23b65b50cf9950b9f1b2bb7d5435966841e113cfcebee8d2",
+  "posekiosk/posekit/__init__.py": "24ee98ff2bb0949fca9655ef94dade9cfd2e55d766e24464b0ab699695f5c62c",
+  "posekiosk/posekit/compiler.py": "13a15ceec52e61e463669bff989e6a8d9e0036560bfb1625fb18d9fcfbdce4dd",
+  "posekiosk/posekit/io.py": "40897b7f3666d8d874e7e751942f3001286544962e9771b9fde0017cce9e77f7",
+  "posekiosk/posekit/schema.py": "04ae788a6a1385b88c0f03146f4b384d2e367321db21e67c2956e1d2dc0e382c",
+  "posekiosk/posekit/viewplan.py": "3c0c8bd7b64b3770de4d0d768b3d88e9215259f05586dea921c133dd5d205aa8",
+  "posekiosk/scoring/__init__.py": "b25832e1a143c298cdf0ba75450c8026693ec34c705f03b934f5570462389189",
+  "posekiosk/scoring/adapt.py": "6a39b56307cf24491996671104252a713db03bafc3b48e1c350cb244d0972d40",
+  "posekiosk/scoring/cues.py": "832b6968c38662898cda79e174cb74ef2f552b469ce48c8f73dba5e5cdaa9207",
+  "posekiosk/scoring/grade.py": "92f541f22cb0de7b937275ccf1b1782967909b2a3608b3c571df969ad7fa7e76",
+  "posekiosk/scoring/matcher.py": "22b9c6a04dbf7c1115a5edd5b5cfc6094d785ab2b655c62d7500e88d4055ea54",
+  "posekiosk/scoring/runner.py": "7496181ab687b6d659b568daef9ee4ad40461a54861009084772011fc033e757",
+  "posekiosk/scoring/synth.py": "9f7774d967d40808cbff9d5a5a7ed65952f1bf7b0c840748111998798032181c"
+ },
+ "environment": {
+  "python": "3.13.17",
+  "numpy": "2.4.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4"
+ },
+ "harness_sha256": {
+  "E2_verify_rerun.py": "35770e62555c183b727ea6e2928c958dfe4cdfe8dde05dd941b6d358ba42c9d5",
+  "E2_personalisation.py": "84103ff4db374a1e3893bdbfdfb6cced73df938e6eab41a61f897a9401b1c788",
+  "E2_harness.py": "7578bf4e74ce9cc4aa6b99ca6f662ceef99b41ea6628ee19d9ece8e61fef6b42"
+ },
+ "seconds": 227.4
+}

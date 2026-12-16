@@ -1,0 +1,1179 @@
+{
+ "generated": "2026-11-15 22:35:02",
+ "cameras": {
+  "kiosk": {
+   "n_ref": 283,
+   "stats": {
+    "D_cam": {
+     "spearman_conf": -0.4207586421699975,
+     "spearman_rank": -0.42555698753738924,
+     "spearman_margin": 0.5145929490785216,
+     "auc": 0.8550581831831832,
+     "precision_top_nref": 0.9434628975265018
+    },
+    "D_3d": {
+     "spearman_conf": 0.06411362751715216,
+     "spearman_rank": 0.0036830872370477094,
+     "spearman_margin": 0.1179825239312334,
+     "auc": 0.38963963963963966,
+     "precision_top_nref": 0.8833922261484098
+    },
+    "joint": {
+     "spearman_conf": 0.08498908427527929,
+     "spearman_rank": 0.02245440188839973,
+     "spearman_margin": 0.050036215608239634,
+     "auc": 0.3877158408408408,
+     "precision_top_nref": 0.8798586572438163
+    },
+    "n2d_mean": {
+     "spearman_conf": -0.32628306276405505,
+     "spearman_rank": -0.36545631499412723,
+     "spearman_margin": 0.4065345288658172,
+     "auc": 0.7195007507507507,
+     "precision_top_nref": 0.9045936395759717
+    },
+    "n2d_max": {
+     "spearman_conf": -0.15086335354183358,
+     "spearman_rank": -0.22099128985524383,
+     "spearman_margin": 0.28186893371750593,
+     "auc": 0.5548517267267268,
+     "precision_top_nref": 0.8904593639575972
+    },
+    "n2d_vis_max": {
+     "spearman_conf": -0.45081667129807307,
+     "spearman_rank": -0.45845803582943123,
+     "spearman_margin": 0.5215771823219425,
+     "auc": 0.8722785285285285,
+     "precision_top_nref": 0.9469964664310954
+    },
+    "a2d_max": {
+     "spearman_conf": 0.012801467843527491,
+     "spearman_rank": -0.06284159474429525,
+     "spearman_margin": 0.06217755660668412,
+     "auc": 0.45687875375375375,
+     "precision_top_nref": 0.8798586572438163
+    },
+    "pose_omega0": {
+     "spearman_conf": -0.30247017701988294,
+     "spearman_rank": -0.3028441332550707,
+     "spearman_margin": 0.3917163846154859,
+     "auc": 0.7949981231231231,
+     "precision_top_nref": 0.9399293286219081
+    },
+    "pose_dist0": {
+     "spearman_conf": -0.2377953255590739,
+     "spearman_rank": -0.27033262110749234,
+     "spearman_margin": 0.31696511361800234,
+     "auc": 0.737941066066066,
+     "precision_top_nref": 0.9151943462897526
+    }
+   },
+   "stats_without_quad": {
+    "D_cam": {
+     "spearman_conf": -0.3118672224716921,
+     "spearman_rank": -0.32793401727655,
+     "spearman_margin": 0.4585436231334434,
+     "auc": 0.799969806763285
+    },
+    "D_3d": {
+     "spearman_conf": -0.02965857726688564,
+     "spearman_rank": -0.07175555289570303,
+     "spearman_margin": 0.18129827876866753,
+     "auc": 0.45320048309178745
+    },
+    "joint": {
+     "spearman_conf": 0.0286510363172193,
+     "spearman_rank": -0.02397036165040124,
+     "spearman_margin": 0.08703321793345829,
+     "auc": 0.41417572463768115
+    },
+    "n2d_mean": {
+     "spearman_conf": -0.29981701216440426,
+     "spearman_rank": -0.34204791065491347,
+     "spearman_margin": 0.39847598306647847,
+     "auc": 0.7326388888888888
+    },
+    "n2d_max": {
+     "spearman_conf": -0.2177158541956136,
+     "spearman_rank": -0.2728795716127875,
+     "spearman_margin": 0.3320100244925685,
+     "auc": 0.628094806763285
+    },
+    "n2d_vis_max": {
+     "spearman_conf": -0.35456191393216707,
+     "spearman_rank": -0.37062947089713644,
+     "spearman_margin": 0.4754167675022958,
+     "auc": 0.8344655797101449
+    },
+    "a2d_max": {
+     "spearman_conf": -0.09069409508181836,
+     "spearman_rank": -0.13895497683743108,
+     "spearman_margin": 0.13023699853021886,
+     "auc": 0.5584993961352657
+    },
+    "pose_omega0": {
+     "spearman_conf": -0.1788710926661785,
+     "spearman_rank": -0.20192158935366036,
+     "spearman_margin": 0.329366339994206,
+     "auc": 0.7254679951690821
+    },
+    "pose_dist0": {
+     "spearman_conf": -0.09346471143230115,
+     "spearman_rank": -0.16124319811976176,
+     "spearman_margin": 0.23799164543595008,
+     "auc": 0.6336805555555556
+    }
+   },
+   "two_way": {
+    "D_cam": {
+     "spearman_95": [
+      -0.620591272720004,
+      -0.11689304790067806
+     ],
+     "auc_95": [
+      0.6088643707482994,
+      0.9635171585415487
+     ]
+    },
+    "D_3d": {
+     "spearman_95": [
+      -0.1722714336425961,
+      0.27365088213662414
+     ],
+     "auc_95": [
+      0.25317450376390976,
+      0.6331964508771615
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.840001789180591,
+      -0.06346566429776478
+     ],
+     "ref_minus_this_auc_95": [
+      0.0975999655602057,
+      0.672412210635773
+     ]
+    },
+    "n2d_mean": {
+     "spearman_95": [
+      -0.4657013393181246,
+      -0.1432084761745652
+     ],
+     "auc_95": [
+      0.6094647282804614,
+      0.8974740554116384
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.3306628343265037,
+      0.18690633572321383
+     ],
+     "ref_minus_this_auc_95": [
+      -0.21980203865901535,
+      0.27453129907569435
+     ]
+    },
+    "n2d_max": {
+     "spearman_95": [
+      -0.33555623357508974,
+      0.06243796228884534
+     ],
+     "auc_95": [
+      0.41590989029668274,
+      0.8052960303794354
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.6242891307903349,
+      0.10794721521725878
+     ],
+     "ref_minus_this_auc_95": [
+      -0.12906003587379566,
+      0.4942692426851709
+     ]
+    },
+    "n2d_vis_max": {
+     "spearman_95": [
+      -0.6233596094129061,
+      -0.20281168717237102
+     ],
+     "auc_95": [
+      0.7079319620930133,
+      0.9642943974140487
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.059720660727763664,
+      0.13941406531028197
+     ],
+     "ref_minus_this_auc_95": [
+      -0.1447081493619709,
+      0.0436975055911577
+     ]
+    },
+    "a2d_max": {
+     "spearman_95": [
+      -0.22073794422211254,
+      0.2597845486100386
+     ],
+     "auc_95": [
+      0.2712512085332662,
+      0.7231634888295362
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.7999522497068386,
+      -0.06128965631722002
+     ],
+     "ref_minus_this_auc_95": [
+      0.04927419292019972,
+      0.6359623700526909
+     ]
+    },
+    "pose_omega0": {
+     "spearman_95": [
+      -0.5502607166829255,
+      0.029361547480852887
+     ],
+     "auc_95": [
+      0.45317286098690995,
+      0.9248720037846929
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.3274316093295712,
+      0.05194338651337694
+     ],
+     "ref_minus_this_auc_95": [
+      -0.05483056040986465,
+      0.28735717804363115
+     ]
+    },
+    "pose_dist0": {
+     "spearman_95": [
+      -0.5081342117864226,
+      0.1982766577065795
+     ],
+     "auc_95": [
+      0.2540258385203477,
+      0.9181253722453842
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.46763588569410375,
+      0.03301731844672498
+     ],
+     "ref_minus_this_auc_95": [
+      -0.005122621564482015,
+      0.3985177865612644
+     ]
+    }
+   },
+   "frontal_pairs": {
+    "n": 231,
+    "n_confusable": 8,
+    "base_rate": 0.9653679653679653,
+    "precision_dcam3": 0.9647577092511013,
+    "stats": {
+     "D_cam": {
+      "spearman_conf": -0.17148291974820606,
+      "spearman_rank": -0.1736655910783566,
+      "spearman_margin": 0.27185881464711836,
+      "auc": 0.6104260089686099
+     },
+     "D_3d": {
+      "spearman_conf": -0.07513422292541705,
+      "spearman_rank": -0.0652720309254392,
+      "spearman_margin": 0.16352570799734495,
+      "auc": 0.45123318385650224
+     },
+     "joint": {
+      "spearman_conf": -0.023838181727261407,
+      "spearman_rank": -0.040723838224654696,
+      "spearman_margin": 0.06621847873734057,
+      "auc": 0.45711883408071746
+     },
+     "n2d_mean": {
+      "spearman_conf": -0.2879970187291632,
+      "spearman_rank": -0.29806340172129175,
+      "spearman_margin": 0.38452364726727545,
+      "auc": 0.8082959641255605
+     },
+     "n2d_max": {
+      "spearman_conf": -0.24541761932134884,
+      "spearman_rank": -0.231827247075501,
+      "spearman_margin": 0.29546735686664705,
+      "auc": 0.7331838565022422
+     },
+     "n2d_vis_max": {
+      "spearman_conf": -0.24094135076903053,
+      "spearman_rank": -0.22824599302112283,
+      "spearman_margin": 0.3285729099306264,
+      "auc": 0.7365470852017937
+     },
+     "a2d_max": {
+      "spearman_conf": -0.03994691505579401,
+      "spearman_rank": -0.059834227909306203,
+      "spearman_margin": 0.02830222462627554,
+      "auc": 0.5114910313901345
+     },
+     "pose_omega0": {
+      "spearman_conf": -0.0030119036388537115,
+      "spearman_rank": 0.025413013485282205,
+      "spearman_margin": 0.10892335274343883,
+      "auc": 0.5008408071748879
+     },
+     "pose_dist0": {
+      "spearman_conf": 0.17137214507039425,
+      "spearman_rank": 0.11313999488847962,
+      "spearman_margin": -0.0874987187997849,
+      "auc": 0.23710762331838564
+     }
+    }
+   },
+   "excluded_by_pose_filter": {
+    "n": 94,
+    "n_confusable": 29
+   },
+   "spearman_between_measures": {
+    "D_cam": 0.9999999999999999,
+    "D_3d": 0.4978049358897289,
+    "joint": 0.3260488498109416,
+    "n2d_mean": 0.4521343419694986,
+    "n2d_max": 0.6227112293839553,
+    "n2d_vis_max": 0.855337164332706,
+    "a2d_max": 0.4673928266065948,
+    "pose_omega0": 0.4285739479699226,
+    "pose_dist0": 0.419283196926148
+   }
+  },
+  "steep": {
+   "n_ref": 275,
+   "stats": {
+    "D_cam": {
+     "spearman_conf": -0.457205818719604,
+     "spearman_rank": -0.41908279314312047,
+     "spearman_margin": 0.4943022686418774,
+     "auc": 0.8589473684210527,
+     "precision_top_nref": 0.9527272727272728
+    },
+    "D_3d": {
+     "spearman_conf": 0.1267087815724883,
+     "spearman_rank": 0.06746580445818975,
+     "spearman_margin": 0.11068727213370412,
+     "auc": 0.3825,
+     "precision_top_nref": 0.8690909090909091
+    },
+    "joint": {
+     "spearman_conf": 0.10594970940302315,
+     "spearman_rank": 0.07453894016349542,
+     "spearman_margin": 0.050139894599719605,
+     "auc": 0.4284210526315789,
+     "precision_top_nref": 0.8690909090909091
+    },
+    "n2d_mean": {
+     "spearman_conf": -0.3110660629011749,
+     "spearman_rank": -0.2662159931989593,
+     "spearman_margin": 0.4247552129760719,
+     "auc": 0.757719298245614,
+     "precision_top_nref": 0.9090909090909091
+    },
+    "n2d_max": {
+     "spearman_conf": -0.13047372707484767,
+     "spearman_rank": -0.10425991411781863,
+     "spearman_margin": 0.28548573297970004,
+     "auc": 0.5987719298245614,
+     "precision_top_nref": 0.8872727272727273
+    },
+    "n2d_vis_max": {
+     "spearman_conf": -0.47293294737542513,
+     "spearman_rank": -0.40227575901785756,
+     "spearman_margin": 0.508877484860844,
+     "auc": 0.8813157894736842,
+     "precision_top_nref": 0.9527272727272728
+    },
+    "a2d_max": {
+     "spearman_conf": 0.030379256036236806,
+     "spearman_rank": 0.057913948157408364,
+     "spearman_margin": 0.06198063771765431,
+     "auc": 0.4710526315789474,
+     "precision_top_nref": 0.8690909090909091
+    },
+    "pose_omega0": {
+     "spearman_conf": -0.3152895153985528,
+     "spearman_rank": -0.30534837160194805,
+     "spearman_margin": 0.2936979670841161,
+     "auc": 0.770438596491228,
+     "precision_top_nref": 0.9127272727272727
+    },
+    "pose_dist0": {
+     "spearman_conf": -0.27706368848485313,
+     "spearman_rank": -0.2923747474512838,
+     "spearman_margin": 0.3542310162671967,
+     "auc": 0.7421929824561404,
+     "precision_top_nref": 0.9127272727272727
+    }
+   },
+   "stats_without_quad": {
+    "D_cam": {
+     "spearman_conf": -0.3433757982004548,
+     "spearman_rank": -0.32315454066533916,
+     "spearman_margin": 0.44033695325468775,
+     "auc": 0.8017454545454545
+    },
+    "D_3d": {
+     "spearman_conf": 0.033946992977074084,
+     "spearman_rank": -0.01490632370738364,
+     "spearman_margin": 0.172440307867029,
+     "auc": 0.45643636363636364
+    },
+    "joint": {
+     "spearman_conf": 0.049741802630993905,
+     "spearman_rank": 0.029392704318826825,
+     "spearman_margin": 0.08612469767095884,
+     "auc": 0.47563636363636363
+    },
+    "n2d_mean": {
+     "spearman_conf": -0.2635686907639856,
+     "spearman_rank": -0.23020025902934418,
+     "spearman_margin": 0.41371081900910006,
+     "auc": 0.766109090909091
+    },
+    "n2d_max": {
+     "spearman_conf": -0.19219951044716588,
+     "spearman_rank": -0.1531901360721132,
+     "spearman_margin": 0.3278809149256061,
+     "auc": 0.688509090909091
+    },
+    "n2d_vis_max": {
+     "spearman_conf": -0.36411199104180214,
+     "spearman_rank": -0.3075640877636765,
+     "spearman_margin": 0.4647060212693584,
+     "auc": 0.8424727272727273
+    },
+    "a2d_max": {
+     "spearman_conf": -0.09317067420438792,
+     "spearman_rank": -0.03749336112508955,
+     "spearman_margin": 0.12977812832547173,
+     "auc": 0.5942545454545455
+    },
+    "pose_omega0": {
+     "spearman_conf": -0.17050583553840837,
+     "spearman_rank": -0.1758701520458649,
+     "spearman_margin": 0.2197528904669831,
+     "auc": 0.6666181818181818
+    },
+    "pose_dist0": {
+     "spearman_conf": -0.118042358317102,
+     "spearman_rank": -0.15924094260203847,
+     "spearman_margin": 0.2922590847362565,
+     "auc": 0.6197818181818182
+    }
+   },
+   "two_way": {
+    "D_cam": {
+     "spearman_95": [
+      -0.6375118993103254,
+      -0.11451827943111399
+     ],
+     "auc_95": [
+      0.6105102241061267,
+      0.955073536049465
+     ]
+    },
+    "D_3d": {
+     "spearman_95": [
+      -0.11312387827861067,
+      0.32547244717917606
+     ],
+     "auc_95": [
+      0.23737224974338378,
+      0.6234278917449333
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.8855213154210482,
+      -0.12236116618099485
+     ],
+     "ref_minus_this_auc_95": [
+      0.13502368347729174,
+      0.6500468256313504
+     ]
+    },
+    "n2d_mean": {
+     "spearman_95": [
+      -0.44737070454810673,
+      -0.07533402292431639
+     ],
+     "auc_95": [
+      0.5527229371655996,
+      0.8960122448979592
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.3466922527554969,
+      0.10923188964871401
+     ],
+     "ref_minus_this_auc_95": [
+      -0.14196970520063734,
+      0.27048089855952795
+     ]
+    },
+    "n2d_max": {
+     "spearman_95": [
+      -0.310785843435734,
+      0.07355617861246275
+     ],
+     "auc_95": [
+      0.4220959832174649,
+      0.8348977591600543
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.6241271423901031,
+      0.05045420523776886
+     ],
+     "ref_minus_this_auc_95": [
+      -0.07671753542747953,
+      0.4817919003092493
+     ]
+    },
+    "n2d_vis_max": {
+     "spearman_95": [
+      -0.6402881389398137,
+      -0.11371653672268366
+     ],
+     "auc_95": [
+      0.635004662591943,
+      0.9680944318925025
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.07585450510660524,
+      0.11174633643319862
+     ],
+     "ref_minus_this_auc_95": [
+      -0.10645720788165546,
+      0.058830149940480754
+     ]
+    },
+    "a2d_max": {
+     "spearman_95": [
+      -0.22974841186343736,
+      0.28700602998340863
+     ],
+     "auc_95": [
+      0.2643258839616548,
+      0.716020622659618
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.8571739102604835,
+      -0.049734067354414054
+     ],
+     "ref_minus_this_auc_95": [
+      0.03960205391527598,
+      0.6360849680170577
+     ]
+    },
+    "pose_omega0": {
+     "spearman_95": [
+      -0.5462830236812681,
+      0.07741438523905612
+     ],
+     "auc_95": [
+      0.39734236500081577,
+      0.9097567480889366
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.3356361714965799,
+      0.026152530507001236
+     ],
+     "ref_minus_this_auc_95": [
+      -0.03887405370728722,
+      0.3552498994379467
+     ]
+    },
+    "pose_dist0": {
+     "spearman_95": [
+      -0.5249987655446023,
+      0.1583793129109946
+     ],
+     "auc_95": [
+      0.28338689101127473,
+      0.9068995667154497
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.395209746956241,
+      -0.010220195934758118
+     ],
+     "ref_minus_this_auc_95": [
+      -0.010585711758462091,
+      0.4070285739938498
+     ]
+    }
+   },
+   "frontal_pairs": {
+    "n": 210,
+    "n_confusable": 10,
+    "base_rate": 0.9523809523809523,
+    "precision_dcam3": 0.9609756097560975,
+    "stats": {
+     "D_cam": {
+      "spearman_conf": -0.1603798335533596,
+      "spearman_rank": -0.15727968247797258,
+      "spearman_margin": 0.259499860926721,
+      "auc": 0.70725
+     },
+     "D_3d": {
+      "spearman_conf": 0.033219162753420246,
+      "spearman_rank": -0.060627717486890026,
+      "spearman_margin": 0.14439179019927653,
+      "auc": 0.4765
+     },
+     "joint": {
+      "spearman_conf": -0.023567560868468104,
+      "spearman_rank": -0.06832724029181501,
+      "spearman_margin": 0.05790428598479639,
+      "auc": 0.577
+     },
+     "n2d_mean": {
+      "spearman_conf": -0.20099094432602144,
+      "spearman_rank": -0.14053260074591833,
+      "spearman_margin": 0.3883385758666377,
+      "auc": 0.8385
+     },
+     "n2d_max": {
+      "spearman_conf": -0.18651633790685243,
+      "spearman_rank": -0.13736568460656534,
+      "spearman_margin": 0.2745777209355121,
+      "auc": 0.7965
+     },
+     "n2d_vis_max": {
+      "spearman_conf": -0.18622892412014924,
+      "spearman_rank": -0.1379314234948706,
+      "spearman_margin": 0.31448470792612104,
+      "auc": 0.7855
+     },
+     "a2d_max": {
+      "spearman_conf": -0.018339146460116806,
+      "spearman_rank": 0.08069286275859743,
+      "spearman_margin": -0.0022245369082559002,
+      "auc": 0.63325
+     },
+     "pose_omega0": {
+      "spearman_conf": 0.048932040330801785,
+      "spearman_rank": 0.09093236259136678,
+      "spearman_margin": -0.03854583604546196,
+      "auc": 0.48425
+     },
+     "pose_dist0": {
+      "spearman_conf": 0.1642022183364801,
+      "spearman_rank": 0.20605133063886075,
+      "spearman_margin": -0.07529697765804762,
+      "auc": 0.37875
+     }
+    }
+   },
+   "excluded_by_pose_filter": {
+    "n": 115,
+    "n_confusable": 30
+   },
+   "spearman_between_measures": {
+    "D_cam": 1.0,
+    "D_3d": 0.4542095655791246,
+    "joint": 0.2974232406154982,
+    "n2d_mean": 0.47715134859215996,
+    "n2d_max": 0.6633707870669864,
+    "n2d_vis_max": 0.8643437262261955,
+    "a2d_max": 0.48516314050754894,
+    "pose_omega0": 0.4291706049911831,
+    "pose_dist0": 0.424260772580402
+   }
+  },
+  "level": {
+   "n_ref": 288,
+   "stats": {
+    "D_cam": {
+     "spearman_conf": -0.3460698725257915,
+     "spearman_rank": -0.4304311686113508,
+     "spearman_margin": 0.5196341257120389,
+     "auc": 0.800181313993174,
+     "precision_top_nref": 0.9513888888888888
+    },
+    "D_3d": {
+     "spearman_conf": 0.04404260310890349,
+     "spearman_rank": -0.03782222565311924,
+     "spearman_margin": 0.12589356440745778,
+     "auc": 0.3980908703071672,
+     "precision_top_nref": 0.9027777777777778
+    },
+    "joint": {
+     "spearman_conf": 0.07784066689824456,
+     "spearman_rank": 0.010859304070695412,
+     "spearman_margin": 0.0481449919137391,
+     "auc": 0.38118600682593856,
+     "precision_top_nref": 0.8888888888888888
+    },
+    "n2d_mean": {
+     "spearman_conf": -0.2801891869681727,
+     "spearman_rank": -0.27399160466572436,
+     "spearman_margin": 0.39191302675965256,
+     "auc": 0.7431740614334471,
+     "precision_top_nref": 0.9166666666666666
+    },
+    "n2d_max": {
+     "spearman_conf": -0.12653837785669397,
+     "spearman_rank": -0.16567614333447292,
+     "spearman_margin": 0.25361661806944646,
+     "auc": 0.5604202218430034,
+     "precision_top_nref": 0.9097222222222222
+    },
+    "n2d_vis_max": {
+     "spearman_conf": -0.42770341207695906,
+     "spearman_rank": -0.4858107456739452,
+     "spearman_margin": 0.554601476540681,
+     "auc": 0.8837990614334471,
+     "precision_top_nref": 0.9444444444444444
+    },
+    "a2d_max": {
+     "spearman_conf": 0.04829847499280198,
+     "spearman_rank": -0.03209306387323789,
+     "spearman_margin": 0.10692605475126554,
+     "auc": 0.36902730375426623,
+     "precision_top_nref": 0.8888888888888888
+    },
+    "pose_omega0": {
+     "spearman_conf": -0.2717436261608139,
+     "spearman_rank": -0.3198346670498037,
+     "spearman_margin": 0.4320210260198709,
+     "auc": 0.7693579351535836,
+     "precision_top_nref": 0.9375
+    },
+    "pose_dist0": {
+     "spearman_conf": -0.19205695435464795,
+     "spearman_rank": -0.2948685479190711,
+     "spearman_margin": 0.3708150196176502,
+     "auc": 0.7463737201365188,
+     "precision_top_nref": 0.9375
+    }
+   },
+   "stats_without_quad": {
+    "D_cam": {
+     "spearman_conf": -0.2667216040782941,
+     "spearman_rank": -0.34043292782226914,
+     "spearman_margin": 0.4589277238987935,
+     "auc": 0.7379005886200131
+    },
+    "D_3d": {
+     "spearman_conf": -0.01244837272061977,
+     "spearman_rank": -0.10627010824932881,
+     "spearman_margin": 0.18795547981057736,
+     "auc": 0.4538914323086985
+    },
+    "joint": {
+     "spearman_conf": 0.033746873616582594,
+     "spearman_rank": -0.03064456749610968,
+     "spearman_margin": 0.08712169140164394,
+     "auc": 0.41514061478090253
+    },
+    "n2d_mean": {
+     "spearman_conf": -0.2879974135864397,
+     "spearman_rank": -0.2726610724677274,
+     "spearman_margin": 0.399792442138246,
+     "auc": 0.7923479398299542
+    },
+    "n2d_max": {
+     "spearman_conf": -0.1990128625755018,
+     "spearman_rank": -0.2500065920038056,
+     "spearman_margin": 0.3300313283277159,
+     "auc": 0.6602354480052322
+    },
+    "n2d_vis_max": {
+     "spearman_conf": -0.3716323515664696,
+     "spearman_rank": -0.40915304930616625,
+     "spearman_margin": 0.5134814551072284,
+     "auc": 0.8718933943754088
+    },
+    "a2d_max": {
+     "spearman_conf": -0.057772224803979366,
+     "spearman_rank": -0.1709417883278475,
+     "spearman_margin": 0.21593072930701537,
+     "auc": 0.46108567691301505
+    },
+    "pose_omega0": {
+     "spearman_conf": -0.18931143633189346,
+     "spearman_rank": -0.2102381792935587,
+     "spearman_margin": 0.36922860921011275,
+     "auc": 0.7126389797253107
+    },
+    "pose_dist0": {
+     "spearman_conf": -0.08511064139551748,
+     "spearman_rank": -0.18001880211159982,
+     "spearman_margin": 0.29272844449165325,
+     "auc": 0.6774035317200785
+    }
+   },
+   "two_way": {
+    "D_cam": {
+     "spearman_95": [
+      -0.5504297209968211,
+      -0.06164162264278737
+     ],
+     "auc_95": [
+      0.48176512052352605,
+      0.9612103981411144
+     ]
+    },
+    "D_3d": {
+     "spearman_95": [
+      -0.1660796594274933,
+      0.2410929971140389
+     ],
+     "auc_95": [
+      0.2494188724299822,
+      0.6327673205318255
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.7269620281118884,
+      -0.027399088378288316
+     ],
+     "ref_minus_this_auc_95": [
+      0.015437907086577503,
+      0.6467563673306886
+     ]
+    },
+    "n2d_mean": {
+     "spearman_95": [
+      -0.4316288277873014,
+      -0.09834343451989985
+     ],
+     "auc_95": [
+      0.5748398253532182,
+      0.9042867807817416
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.3708024541108667,
+      0.24816579617007728
+     ],
+     "ref_minus_this_auc_95": [
+      -0.3360766458042164,
+      0.3217631109860213
+     ]
+    },
+    "n2d_max": {
+     "spearman_95": [
+      -0.34336617348901,
+      0.1252182452592928
+     ],
+     "auc_95": [
+      0.3552979345526938,
+      0.8376957946979936
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.6207255109087088,
+      0.207632512146344
+     ],
+     "ref_minus_this_auc_95": [
+      -0.2708181927116965,
+      0.5698871962606388
+     ]
+    },
+    "n2d_vis_max": {
+     "spearman_95": [
+      -0.5815430158392643,
+      -0.2219469518948324
+     ],
+     "auc_95": [
+      0.7147524984253417,
+      0.9639098541383988
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.03703382856488527,
+      0.21752806579820086
+     ],
+     "ref_minus_this_auc_95": [
+      -0.27043937447689953,
+      0.03187393820344021
+     ]
+    },
+    "a2d_max": {
+     "spearman_95": [
+      -0.19325264501118247,
+      0.2860900075185434
+     ],
+     "auc_95": [
+      0.1790277866672356,
+      0.6558779347947035
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.7786418505717104,
+      -0.03833934532332668
+     ],
+     "ref_minus_this_auc_95": [
+      0.03401364926290165,
+      0.6920216710313641
+     ]
+    },
+    "pose_omega0": {
+     "spearman_95": [
+      -0.4753028927195303,
+      0.020443500746425293
+     ],
+     "auc_95": [
+      0.45703850294750964,
+      0.917627329916123
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.3172453828665264,
+      0.10371273504205732
+     ],
+     "ref_minus_this_auc_95": [
+      -0.16592601373200253,
+      0.24947463147275742
+     ]
+    },
+    "pose_dist0": {
+     "spearman_95": [
+      -0.4438893782621006,
+      0.19493242062502725
+     ],
+     "auc_95": [
+      0.28912571556852623,
+      0.924175216977233
+     ],
+     "ref_minus_this_spearman_95": [
+      -0.4476636755189605,
+      0.050031750763460385
+     ],
+     "ref_minus_this_auc_95": [
+      -0.10776442493993653,
+      0.34446309518868845
+     ]
+    }
+   },
+   "frontal_pairs": {
+    "n": 231,
+    "n_confusable": 9,
+    "base_rate": 0.961038961038961,
+    "precision_dcam3": 0.9605263157894737,
+    "stats": {
+     "D_cam": {
+      "spearman_conf": -0.15639004713351637,
+      "spearman_rank": -0.17458756975445056,
+      "spearman_margin": 0.2591782826884859,
+      "auc": 0.4594594594594595
+     },
+     "D_3d": {
+      "spearman_conf": -0.10820672205229462,
+      "spearman_rank": -0.1452067500469619,
+      "spearman_margin": 0.17347383355223106,
+      "auc": 0.4364364364364364
+     },
+     "joint": {
+      "spearman_conf": -0.08090472215565003,
+      "spearman_rank": -0.09754848571853658,
+      "spearman_margin": 0.08170150750840961,
+      "auc": 0.48348348348348347
+     },
+     "n2d_mean": {
+      "spearman_conf": -0.3201415049702615,
+      "spearman_rank": -0.2780738476125599,
+      "spearman_margin": 0.40671936758893285,
+      "auc": 0.9064064064064065
+     },
+     "n2d_max": {
+      "spearman_conf": -0.31496099688234,
+      "spearman_rank": -0.3090976176202156,
+      "spearman_margin": 0.3492607465811316,
+      "auc": 0.8318318318318318
+     },
+     "n2d_vis_max": {
+      "spearman_conf": -0.3098858627335021,
+      "spearman_rank": -0.2974447657161859,
+      "spearman_margin": 0.38503438123332523,
+      "auc": 0.8088088088088088
+     },
+     "a2d_max": {
+      "spearman_conf": -0.11320563512394642,
+      "spearman_rank": -0.15752470130353646,
+      "spearman_margin": 0.14996137391937364,
+      "auc": 0.39039039039039036
+     },
+     "pose_omega0": {
+      "spearman_conf": -0.05089811968467877,
+      "spearman_rank": 0.006869393109655559,
+      "spearman_margin": 0.19018621800559377,
+      "auc": 0.526026026026026
+     },
+     "pose_dist0": {
+      "spearman_conf": 0.1379950275929682,
+      "spearman_rank": 0.23260879780094684,
+      "spearman_margin": -0.08505972043332907,
+      "auc": 0.39464464464464466
+     }
+    }
+   },
+   "excluded_by_pose_filter": {
+    "n": 94,
+    "n_confusable": 23
+   },
+   "spearman_between_measures": {
+    "D_cam": 0.9999999999999999,
+    "D_3d": 0.5614801927798767,
+    "joint": 0.39319811921652503,
+    "n2d_mean": 0.3889402100425482,
+    "n2d_max": 0.49941193092580066,
+    "n2d_vis_max": 0.8060525172100209,
+    "a2d_max": 0.43835299405360545,
+    "pose_omega0": 0.4726109982068175,
+    "pose_dist0": 0.4929877873877182
+   }
+  }
+ },
+ "discordant": [
+  {
+   "flagged_only_for": "kiosk",
+   "not_for": "level",
+   "n": 8,
+   "confusion_did": [
+    0.01808917197452229,
+    0.01136833200636943,
+    0.02522372611464968
+   ],
+   "confusion_flagging": 0.020625,
+   "confusion_other": 0.000625,
+   "pairs": [
+    "clasp_push_forward#pull vs hands_behind_back_opener#bow (D 2.75/4.35; conf 0.0/0.0 %)",
+    "clasp_push_forward#push vs hands_behind_back_opener#bow (D 1.89/4.54; conf 0.0/0.0 %)",
+    "forward_lunge_hold#left vs standing_knee_hug#left (D 2.57/4.65; conf 0.5/0.0 %)",
+    "hands_behind_back_opener#open vs knee_lift_march#left (D 2.50/4.76; conf 5.0/0.0 %)",
+    "hands_behind_back_opener#bow vs standing_quad_stretch#left (D 2.72/3.15; conf 0.0/0.5 %)",
+    "knee_lift_march#left vs standing_knee_hug#left (D 2.73/3.24; conf 0.0/0.0 %)",
+    "knee_lift_march#left vs standing_quad_stretch#left (D 1.89/6.14; conf 10.0/0.0 %)",
+    "knee_lift_march#left vs wide_fold_clasp#clasp (D 2.63/4.76; conf 1.0/0.0 %)"
+   ],
+   "poses": {
+    "knee_lift_march#left": 4,
+    "hands_behind_back_opener#bow": 3,
+    "standing_knee_hug#left": 2,
+    "standing_quad_stretch#left": 2,
+    "clasp_push_forward#pull": 1,
+    "clasp_push_forward#push": 1,
+    "forward_lunge_hold#left": 1,
+    "hands_behind_back_opener#open": 1,
+    "wide_fold_clasp#clasp": 1
+   }
+  },
+  {
+   "flagged_only_for": "steep",
+   "not_for": "kiosk",
+   "n": 8,
+   "confusion_did": [
+    0.012872634069400637,
+    0.0011620662460567804,
+    0.025039087145110404
+   ],
+   "confusion_flagging": 0.0225,
+   "confusion_other": 0.009375,
+   "pairs": [
+    "forward_lunge_hold#left vs hands_behind_back_opener#open (D 2.93/5.69; conf 0.0/0.0 %)",
+    "forward_lunge_hold#left vs wide_fold_clasp#clasp (D 2.78/5.78; conf 0.0/0.0 %)",
+    "hands_behind_back_opener#open vs standing_side_bend#left (D 2.96/3.00; conf 7.0/1.5 %)",
+    "knee_lift_march#left vs neck_side_tilt#left (D 2.96/3.00; conf 1.0/0.5 %)",
+    "neck_extension_flexion#hands vs neck_extension_flexion#down (D 2.98/3.19; conf 4.0/2.0 %)",
+    "neck_extension_flexion#down vs standing_quad_stretch#left (D 2.98/3.19; conf 2.0/0.5 %)",
+    "neck_extension_flexion#down vs wide_fold_clasp#clasp (D 2.98/3.14; conf 0.0/0.0 %)",
+    "neck_side_tilt#left vs standing_quad_stretch#left (D 2.96/3.00; conf 4.0/3.0 %)"
+   ],
+   "poses": {
+    "neck_extension_flexion#down": 3,
+    "forward_lunge_hold#left": 2,
+    "hands_behind_back_opener#open": 2,
+    "wide_fold_clasp#clasp": 2,
+    "neck_side_tilt#left": 2,
+    "standing_quad_stretch#left": 2,
+    "standing_side_bend#left": 1,
+    "knee_lift_march#left": 1,
+    "neck_extension_flexion#hands": 1
+   }
+  },
+  {
+   "flagged_only_for": "steep",
+   "not_for": "level",
+   "n": 15,
+   "confusion_did": [
+    0.011963203463203466,
+    0.005092884199134199,
+    0.019316152597402606
+   ],
+   "confusion_flagging": 0.018000000000000002,
+   "confusion_other": 0.0036666666666666666,
+   "pairs": [
+    "clasp_push_forward#pull vs hands_behind_back_opener#bow (D 2.90/4.35; conf 0.0/0.0 %)",
+    "clasp_push_forward#push vs hands_behind_back_opener#bow (D 1.84/4.54; conf 2.0/0.0 %)",
+    "forward_lunge_hold#left vs hands_behind_back_opener#open (D 2.93/4.65; conf 0.0/0.0 %)",
+    "forward_lunge_hold#left vs standing_knee_hug#left (D 0.64/4.65; conf 0.0/0.0 %)",
+    "forward_lunge_hold#left vs wide_fold_clasp#clasp (D 2.78/4.95; conf 0.0/0.0 %)",
+    "hands_behind_back_opener#open vs knee_lift_march#left (D 2.28/4.76; conf 4.0/0.0 %)",
+    "hands_behind_back_opener#open vs standing_side_bend#left (D 2.96/3.00; conf 7.0/4.0 %)",
+    "hands_behind_back_opener#bow vs standing_quad_stretch#left (D 2.56/3.15; conf 1.0/0.5 %)",
+    "knee_lift_march#left vs neck_side_tilt#left (D 2.96/4.76; conf 1.0/0.0 %)",
+    "knee_lift_march#left vs standing_knee_hug#left (D 3.00/3.24; conf 0.0/0.0 %)",
+    "knee_lift_march#left vs standing_quad_stretch#left (D 0.79/6.14; conf 6.0/0.0 %)",
+    "knee_lift_march#left vs wide_fold_clasp#clasp (D 2.08/4.76; conf 0.0/0.0 %)",
+    "neck_extension_flexion#hands vs neck_extension_flexion#down (D 2.98/3.20; conf 4.0/1.0 %)",
+    "neck_extension_flexion#down vs standing_quad_stretch#left (D 2.98/3.73; conf 2.0/0.0 %)",
+    "neck_extension_flexion#down vs wide_fold_clasp#clasp (D 2.98/3.42; conf 0.0/0.0 %)"
+   ],
+   "poses": {
+    "knee_lift_march#left": 5,
+    "hands_behind_back_opener#bow": 3,
+    "forward_lunge_hold#left": 3,
+    "hands_behind_back_opener#open": 3,
+    "wide_fold_clasp#clasp": 3,
+    "standing_quad_stretch#left": 3,
+    "neck_extension_flexion#down": 3,
+    "standing_knee_hug#left": 2,
+    "clasp_push_forward#pull": 1,
+    "clasp_push_forward#push": 1,
+    "standing_side_bend#left": 1,
+    "neck_side_tilt#left": 1,
+    "neck_extension_flexion#hands": 1
+   }
+  },
+  {
+   "flagged_only_for": "level",
+   "not_for": "kiosk",
+   "n": 3,
+   "confusion_did": [
+    0.0019108280254777118,
+    -0.009079087048832273,
+    0.012661491507430999
+   ],
+   "confusion_flagging": 0.01,
+   "confusion_other": 0.01,
+   "pairs": [
+    "neck_side_tilt#left vs standing_quad_stretch#left (D 2.94/3.00; conf 3.0/3.0 %)",
+    "side_lunge#wide vs side_lunge#left (D 2.97/3.32; conf 0.0/0.0 %)",
+    "side_lunge#left vs standing_side_bend#hips (D 2.87/3.33; conf 0.0/0.0 %)"
+   ],
+   "poses": {
+    "side_lunge#left": 2,
+    "neck_side_tilt#left": 1,
+    "standing_quad_stretch#left": 1,
+    "side_lunge#wide": 1,
+    "standing_side_bend#hips": 1
+   }
+  },
+  {
+   "flagged_only_for": "level",
+   "not_for": "steep",
+   "n": 2,
+   "confusion_did": [
+    0.0023701298701298695,
+    0.00021103896103896215,
+    0.0045620941558441605
+   ],
+   "confusion_flagging": 0.0,
+   "confusion_other": 0.0,
+   "pairs": [
+    "side_lunge#wide vs side_lunge#left (D 2.97/3.36; conf 0.0/0.0 %)",
+    "side_lunge#left vs standing_side_bend#hips (D 2.87/3.37; conf 0.0/0.0 %)"
+   ],
+   "poses": {
+    "side_lunge#left": 2,
+    "side_lunge#wide": 1,
+    "standing_side_bend#hips": 1
+   }
+  }
+ ]
+}

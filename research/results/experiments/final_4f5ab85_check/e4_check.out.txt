@@ -1,0 +1,39 @@
+﻿missing v2final
+rows 42352 42352
+design identical: False
+ differs: dist 363
+facing differs 3600
+
+[orig] n rest 6786 goal 6786
+ mean rest 0.0202; rest withheld 0.0071; mean rest among shown 0.0204; mean rest nogate 0.0208
+ goal pass 0.9758; goal withheld 0.0055; half pass 0.0130
+ AUC goal vs rest 0.9949
+ lowest exercise AUC standing_quad_stretch 0.9253; n above 0.5 rest 0
+ MAE 0.1035
+ knee lift left goal n 208: pass 0.9760 withheld 0.0000
+  withheld heading_off_deg: []
+  withheld heading_err_deg: []
+  facing_deg of knee-lift left: [60.0]
+  all heading_off range: -14.909 14.911
+  shown heading_off abs max 14.911  withheld heading_off abs min None
+  withheld cameras {}
+  withheld coverage []
+ exercises: 
+
+[final] n rest 6786 goal 6786
+ mean rest 0.0204; rest withheld 0.0029; mean rest among shown 0.0205; mean rest nogate 0.0204
+ goal pass 0.9909; goal withheld 0.0027; half pass 0.0143
+ AUC goal vs rest 0.9975
+ lowest exercise AUC knee_lift_march 0.9736; n above 0.5 rest 0
+ MAE 0.0940
+ knee lift left goal n 208: pass 0.9279 withheld 0.0721
+  withheld heading_off_deg: [14.8 14.  12.6  9.1 12.8 14.5 14.2 11.7 10.2  9.9 14.8 12.4 13.5 12.2
+ 11. ]
+  withheld heading_err_deg: [ 4.1  8.8  5.3  3.9  5.8  0.2 -3.6  7.1  5.2  3.4  3.5  1.5  3.7 -1.9
+ 10.7]
+  facing_deg of knee-lift left: [60.0]
+  all heading_off range: -14.909 14.911
+  shown heading_off abs max 14.911  withheld heading_off abs min 9.101
+  withheld cameras {np.str_('P18_15'): 4, np.str_('L19_20'): 3, np.str_('P20_20'): 2, np.str_('P22_28'): 6}
+  withheld coverage [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+ exercises: [np.str_('clasp_push_forward'), np.str_('cross_body_shoulder'), np.str_('crossed_leg_fold'), np.str_('forward_lunge_hold'), np.str_('goalpost_chest_opener'), np.str_('hands_behind_back_opener'), np.str_('knee_lift_march'), np.str_('neck_extension_flexion'), np.str_('neck_side_tilt'), np.str_('overhead_reach'), np.str_('overhead_triceps'), np.str_('side_lunge'), np.str_('standing_knee_hug'), np.str_('standing_quad_stretch'), np.str_('standing_side_bend'), np.str_('star_stretch'), np.str_('wide_fold_clasp'), np.str_('wide_squat_shoulder_twist')]

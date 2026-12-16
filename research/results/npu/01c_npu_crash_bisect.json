@@ -1,0 +1,126 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "runs": [
+  {
+   "kind": "f32_mean_small",
+   "compile_s": 0.42,
+   "ok": true,
+   "ms_median": 0.7,
+   "rel_err_vs_cpu": 0.0
+  },
+  {
+   "kind": "u8_mean_small",
+   "compile_s": 0.44,
+   "ok": true,
+   "ms_median": 6.79,
+   "rel_err_vs_cpu": 0.0
+  },
+  {
+   "kind": "nv12_mean_small",
+   "compile_s": 0.43,
+   "ok": true,
+   "ms_median": 3.711,
+   "rel_err_vs_cpu": 0.7977405190467834
+  },
+  {
+   "kind": "f32_mean_full",
+   "compile_s": 6.54,
+   "ok": true,
+   "ms_median": 19.205,
+   "rel_err_vs_cpu": 0.0
+  },
+  {
+   "kind": "u8_mean_full",
+   "compile_s": 5.99,
+   "ok": true,
+   "ms_median": 8.162,
+   "rel_err_vs_cpu": 0.0
+  },
+  {
+   "kind": "nv12_mean_full",
+   "compile_s": 7.34,
+   "ok": false,
+   "error": "lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+  },
+  {
+   "kind": "f32_det_input_scale",
+   "compile_s": 2.85,
+   "ok": true,
+   "ms_median": 17.157,
+   "rel_err_vs_cpu": 0.011168127879500389
+  },
+  {
+   "kind": "u8_det_input",
+   "compile_s": 2.64,
+   "ok": true,
+   "ms_median": 18.396,
+   "rel_err_vs_cpu": 0.00970675889402628
+  },
+  {
+   "kind": "f32_slice_det_full",
+   "compile_s": 3.06,
+   "ok": true,
+   "ms_median": 26.012,
+   "rel_err_vs_cpu": 0.011168127879500389
+  },
+  {
+   "kind": "f32_interp_det_448",
+   "compile_s": 3.74,
+   "ok": true,
+   "ms_median": 22.615,
+   "rel_err_vs_cpu": 0.011169275268912315
+  },
+  {
+   "kind": "f32_interp_det_1080",
+   "compile_s": 3.84,
+   "ok": true,
+   "ms_median": 23.76,
+   "rel_err_vs_cpu": 0.01120069995522499
+  }
+ ]
+}

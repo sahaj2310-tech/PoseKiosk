@@ -1,0 +1,801 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "load_before": {
+  "cpu_percent_1s": 100.0,
+  "other_python": [
+   "keep_awake",
+   "keep_awake",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python"
+  ],
+  "mem_used_pct": 63.7
+ },
+ "priority": "HIGH",
+ "compile_errors": {},
+ "crop_accuracy_vs_numpy_warp": {
+  "crop_rgb_cpu": [
+   {
+    "pixel_maxabs_0_255": 6.569953918457031,
+    "pixel_meanabs_0_255": 0.16836267709732056,
+    "landmark_px_median": 0.10895402729511261,
+    "landmark_px_max": 0.2669450342655182
+   },
+   {
+    "pixel_maxabs_0_255": 5.432355880737305,
+    "pixel_meanabs_0_255": 0.1703532338142395,
+    "landmark_px_median": 0.11015425622463226,
+    "landmark_px_max": 0.33151331543922424
+   }
+  ],
+  "crop_planes_cpu": [
+   {
+    "pixel_maxabs_0_255": 0.009651482105255127,
+    "pixel_meanabs_0_255": 6.289451994234696e-05,
+    "landmark_px_median": 0.0001220703125,
+    "landmark_px_max": 0.00044434264418669045
+   },
+   {
+    "pixel_maxabs_0_255": 0.013892054557800293,
+    "pixel_meanabs_0_255": 8.783518569543958e-05,
+    "landmark_px_median": 0.0003662109375,
+    "landmark_px_max": 0.0006573687423951924
+   }
+  ],
+  "crop_planes_u8_cpu": [
+   {
+    "pixel_maxabs_0_255": 1.5873572826385498,
+    "pixel_meanabs_0_255": 0.12137570232152939,
+    "landmark_px_median": 0.14075571298599243,
+    "landmark_px_max": 0.41217556595802307
+   },
+   {
+    "pixel_maxabs_0_255": 1.5894851684570312,
+    "pixel_meanabs_0_255": 0.1194344088435173,
+    "landmark_px_median": 0.10254786908626556,
+    "landmark_px_max": 0.25087159872055054
+   }
+  ],
+  "crop_rgb_gpu": [
+   {
+    "pixel_maxabs_0_255": 10.336935043334961,
+    "pixel_meanabs_0_255": 0.22930939495563507,
+    "landmark_px_median": 0.15653948485851288,
+    "landmark_px_max": 0.4491621255874634
+   },
+   {
+    "pixel_maxabs_0_255": 19.695589065551758,
+    "pixel_meanabs_0_255": 0.23632720112800598,
+    "landmark_px_median": 0.1357038915157318,
+    "landmark_px_max": 1.8721237182617188
+   }
+  ],
+  "crop_planes_gpu": [
+   {
+    "pixel_maxabs_0_255": 9.770947456359863,
+    "pixel_meanabs_0_255": 0.14749880135059357,
+    "landmark_px_median": 0.1718483865261078,
+    "landmark_px_max": 0.5979344248771667
+   },
+   {
+    "pixel_maxabs_0_255": 19.695589065551758,
+    "pixel_meanabs_0_255": 0.14987759292125702,
+    "landmark_px_median": 0.10934802144765854,
+    "landmark_px_max": 0.6770930886268616
+   }
+  ],
+  "crop_planes_gpu_f32": [
+   {
+    "pixel_maxabs_0_255": 0.00965908169746399,
+    "pixel_meanabs_0_255": 6.295102502917871e-05,
+    "landmark_px_median": 0.0001220703125,
+    "landmark_px_max": 0.00044434264418669045
+   },
+   {
+    "pixel_maxabs_0_255": 0.013892054557800293,
+    "pixel_meanabs_0_255": 8.792909648036584e-05,
+    "landmark_px_median": 0.00030517578125,
+    "landmark_px_max": 0.0006573687423951924
+   }
+  ],
+  "dcrop_planes_cpu": [
+   {
+    "pixel_maxabs_0_255": 0.006087273359298706,
+    "pixel_meanabs_0_255": 2.8345166356302798e-05
+   },
+   {
+    "pixel_maxabs_0_255": 0.011251196265220642,
+    "pixel_meanabs_0_255": 5.4618441936327145e-05
+   },
+   {
+    "pixel_maxabs_0_255": 0.00962868332862854,
+    "pixel_meanabs_0_255": 3.5142191336490214e-05
+   }
+  ],
+  "dcrop_planes_gpu": [
+   {
+    "pixel_maxabs_0_255": 11.904077529907227,
+    "pixel_meanabs_0_255": 0.11518707126379013
+   },
+   {
+    "pixel_maxabs_0_255": 14.384462356567383,
+    "pixel_meanabs_0_255": 0.13395404815673828
+   },
+   {
+    "pixel_maxabs_0_255": 16.092082977294922,
+    "pixel_meanabs_0_255": 0.10370488464832306
+   }
+  ],
+  "dcrop_planes_gpu_f32": [
+   {
+    "pixel_maxabs_0_255": 0.006087273359298706,
+    "pixel_meanabs_0_255": 2.840642446244601e-05
+   },
+   {
+    "pixel_maxabs_0_255": 0.011251196265220642,
+    "pixel_meanabs_0_255": 5.467846858664416e-05
+   },
+   {
+    "pixel_maxabs_0_255": 0.00962868332862854,
+    "pixel_meanabs_0_255": 3.518990706652403e-05
+   }
+  ]
+ },
+ "device_busy_pct_30hz": {
+  "lm/gpu_fused": {
+   "GPU/neural": 33.6
+  },
+  "lm/numpy+npu": {
+   "NPU/neural": 10.0
+  },
+  "lm/crop_rgb_cpu+npu": {
+   "NPU/neural": 10.5
+  },
+  "lm/crop_planes_cpu+npu": {
+   "NPU/neural": 9.1
+  },
+  "lm/crop_planes_u8_cpu+npu": {
+   "NPU/neural": 10.4
+  },
+  "lm/crop_rgb_gpu+npu": {
+   "GPU/neural": 24.2,
+   "NPU/neural": 11.3
+  },
+  "lm/crop_planes_gpu+npu": {
+   "GPU/neural": 18.6,
+   "NPU/neural": 11.2
+  },
+  "lm/crop_planes_gpu_f32+npu": {
+   "GPU/neural": 18.7,
+   "NPU/neural": 11.3
+  },
+  "det/gpu_fused": {
+   "GPU/neural": 34.9
+  },
+  "det/numpy+npu": {
+   "NPU/neural": 9.3
+  },
+  "det/dcrop_planes_cpu+npu": {
+   "NPU/neural": 8.7
+  },
+  "det/dcrop_planes_gpu+npu": {
+   "GPU/neural": 26.0,
+   "NPU/neural": 10.5
+  },
+  "det/dcrop_planes_gpu_f32+npu": {
+   "GPU/neural": 20.6,
+   "NPU/neural": 10.5
+  }
+ },
+ "rounds": [
+  {
+   "round": 0,
+   "path": "lm/gpu_fused",
+   "n": 90,
+   "mean": 10.432648,
+   "max": 12.199,
+   "p50": 10.3313,
+   "p95": 11.65675,
+   "p99": 12.142129,
+   "cpu_ms_per_call": 6.42
+  },
+  {
+   "round": 0,
+   "path": "lm/numpy+npu",
+   "n": 90,
+   "mean": 15.040186,
+   "max": 16.8534,
+   "p50": 14.9716,
+   "p95": 15.375995,
+   "p99": 16.780865,
+   "cpu_ms_per_call": 13.19
+  },
+  {
+   "round": 0,
+   "path": "lm/crop_rgb_cpu+npu",
+   "n": 90,
+   "mean": 15.520173,
+   "max": 29.6842,
+   "p50": 14.8333,
+   "p95": 20.143275,
+   "p99": 24.874729,
+   "cpu_ms_per_call": 21.18
+  },
+  {
+   "round": 0,
+   "path": "lm/crop_planes_cpu+npu",
+   "n": 90,
+   "mean": 7.453311,
+   "max": 16.2792,
+   "p50": 6.5175,
+   "p95": 11.76617,
+   "p99": 14.087308,
+   "cpu_ms_per_call": 5.38
+  },
+  {
+   "round": 0,
+   "path": "lm/crop_planes_u8_cpu+npu",
+   "n": 90,
+   "mean": 9.220669,
+   "max": 17.6034,
+   "p50": 8.62655,
+   "p95": 14.16161,
+   "p99": 17.253096,
+   "cpu_ms_per_call": 8.16
+  },
+  {
+   "round": 0,
+   "path": "lm/crop_rgb_gpu+npu",
+   "n": 90,
+   "mean": 10.834902,
+   "max": 12.8526,
+   "p50": 10.74615,
+   "p95": 12.019045,
+   "p99": 12.470879,
+   "cpu_ms_per_call": 3.65
+  },
+  {
+   "round": 0,
+   "path": "lm/crop_planes_gpu+npu",
+   "n": 90,
+   "mean": 8.011206,
+   "max": 10.3141,
+   "p50": 7.8078,
+   "p95": 9.389015,
+   "p99": 9.975188,
+   "cpu_ms_per_call": 3.82
+  },
+  {
+   "round": 0,
+   "path": "lm/crop_planes_gpu_f32+npu",
+   "n": 90,
+   "mean": 7.814314,
+   "max": 9.7076,
+   "p50": 7.58195,
+   "p95": 9.0703,
+   "p99": 9.681879,
+   "cpu_ms_per_call": 3.47
+  },
+  {
+   "round": 0,
+   "path": "det/gpu_fused",
+   "n": 90,
+   "mean": 12.584828,
+   "max": 15.5163,
+   "p50": 12.4636,
+   "p95": 14.138825,
+   "p99": 14.83723,
+   "cpu_ms_per_call": 7.29
+  },
+  {
+   "round": 0,
+   "path": "det/numpy+npu",
+   "n": 90,
+   "mean": 16.053433,
+   "max": 19.7667,
+   "p50": 15.9367,
+   "p95": 16.886225,
+   "p99": 19.233145,
+   "cpu_ms_per_call": 15.28
+  },
+  {
+   "round": 0,
+   "path": "det/dcrop_planes_cpu+npu",
+   "n": 90,
+   "mean": 8.819701,
+   "max": 16.3158,
+   "p50": 8.22775,
+   "p95": 12.824255,
+   "p99": 14.7494,
+   "cpu_ms_per_call": 6.25
+  },
+  {
+   "round": 0,
+   "path": "det/dcrop_planes_gpu+npu",
+   "n": 90,
+   "mean": 9.46529,
+   "max": 11.1685,
+   "p50": 9.35765,
+   "p95": 10.51811,
+   "p99": 11.008478,
+   "cpu_ms_per_call": 3.99
+  },
+  {
+   "round": 0,
+   "path": "det/dcrop_planes_gpu_f32+npu",
+   "n": 90,
+   "mean": 9.591204,
+   "max": 11.9148,
+   "p50": 9.4554,
+   "p95": 11.076075,
+   "p99": 11.701645,
+   "cpu_ms_per_call": 5.03
+  },
+  {
+   "round": 1,
+   "path": "lm/gpu_fused",
+   "n": 90,
+   "mean": 10.318928,
+   "max": 12.2276,
+   "p50": 10.148,
+   "p95": 11.586145,
+   "p99": 12.149903,
+   "cpu_ms_per_call": 5.56
+  },
+  {
+   "round": 1,
+   "path": "lm/numpy+npu",
+   "n": 90,
+   "mean": 15.027233,
+   "max": 19.6082,
+   "p50": 14.9191,
+   "p95": 15.361765,
+   "p99": 17.180903,
+   "cpu_ms_per_call": 13.02
+  },
+  {
+   "round": 1,
+   "path": "lm/crop_rgb_cpu+npu",
+   "n": 90,
+   "mean": 14.018379,
+   "max": 27.0255,
+   "p50": 13.31885,
+   "p95": 17.947955,
+   "p99": 25.228412,
+   "cpu_ms_per_call": 15.97
+  },
+  {
+   "round": 1,
+   "path": "lm/crop_planes_cpu+npu",
+   "n": 90,
+   "mean": 8.419411,
+   "max": 40.8274,
+   "p50": 7.24085,
+   "p95": 13.87522,
+   "p99": 24.417936,
+   "cpu_ms_per_call": 6.77
+  },
+  {
+   "round": 1,
+   "path": "lm/crop_planes_u8_cpu+npu",
+   "n": 90,
+   "mean": 10.561,
+   "max": 29.5438,
+   "p50": 9.5217,
+   "p95": 17.117505,
+   "p99": 19.467754,
+   "cpu_ms_per_call": 6.25
+  },
+  {
+   "round": 1,
+   "path": "lm/crop_rgb_gpu+npu",
+   "n": 90,
+   "mean": 10.910289,
+   "max": 12.5931,
+   "p50": 10.8655,
+   "p95": 12.045355,
+   "p99": 12.387866,
+   "cpu_ms_per_call": 2.08
+  },
+  {
+   "round": 1,
+   "path": "lm/crop_planes_gpu+npu",
+   "n": 90,
+   "mean": 7.81923,
+   "max": 11.8064,
+   "p50": 7.52105,
+   "p95": 10.073055,
+   "p99": 11.346359,
+   "cpu_ms_per_call": 2.26
+  },
+  {
+   "round": 1,
+   "path": "lm/crop_planes_gpu_f32+npu",
+   "n": 90,
+   "mean": 7.713857,
+   "max": 9.3698,
+   "p50": 7.56585,
+   "p95": 9.071035,
+   "p99": 9.319515,
+   "cpu_ms_per_call": 3.99
+  },
+  {
+   "round": 1,
+   "path": "det/gpu_fused",
+   "n": 90,
+   "mean": 13.160492,
+   "max": 17.0059,
+   "p50": 13.07885,
+   "p95": 15.614355,
+   "p99": 16.95962,
+   "cpu_ms_per_call": 7.12
+  },
+  {
+   "round": 1,
+   "path": "det/numpy+npu",
+   "n": 90,
+   "mean": 16.240247,
+   "max": 19.3534,
+   "p50": 16.0622,
+   "p95": 17.62894,
+   "p99": 18.850194,
+   "cpu_ms_per_call": 15.28
+  },
+  {
+   "round": 1,
+   "path": "det/dcrop_planes_cpu+npu",
+   "n": 90,
+   "mean": 10.618381,
+   "max": 20.976,
+   "p50": 10.0436,
+   "p95": 18.883255,
+   "p99": 20.90747,
+   "cpu_ms_per_call": 8.51
+  },
+  {
+   "round": 1,
+   "path": "det/dcrop_planes_gpu+npu",
+   "n": 90,
+   "mean": 9.493436,
+   "max": 12.0776,
+   "p50": 9.4649,
+   "p95": 10.642335,
+   "p99": 11.194008,
+   "cpu_ms_per_call": 4.51
+  },
+  {
+   "round": 1,
+   "path": "det/dcrop_planes_gpu_f32+npu",
+   "n": 90,
+   "mean": 9.101609,
+   "max": 10.4872,
+   "p50": 9.05225,
+   "p95": 9.988005,
+   "p99": 10.24957,
+   "cpu_ms_per_call": 4.51
+  },
+  {
+   "round": 2,
+   "path": "lm/gpu_fused",
+   "n": 90,
+   "mean": 9.966119,
+   "max": 12.2478,
+   "p50": 9.8431,
+   "p95": 11.526365,
+   "p99": 12.158622,
+   "cpu_ms_per_call": 5.21
+  },
+  {
+   "round": 2,
+   "path": "lm/numpy+npu",
+   "n": 90,
+   "mean": 15.138939,
+   "max": 16.9751,
+   "p50": 15.09235,
+   "p95": 15.57811,
+   "p99": 16.89411,
+   "cpu_ms_per_call": 13.54
+  },
+  {
+   "round": 2,
+   "path": "lm/crop_rgb_cpu+npu",
+   "n": 90,
+   "mean": 15.335212,
+   "max": 28.5864,
+   "p50": 13.94125,
+   "p95": 23.121575,
+   "p99": 27.81655,
+   "cpu_ms_per_call": 20.83
+  },
+  {
+   "round": 2,
+   "path": "lm/crop_planes_cpu+npu",
+   "n": 90,
+   "mean": 9.143247,
+   "max": 21.4572,
+   "p50": 8.21735,
+   "p95": 18.00924,
+   "p99": 21.428008,
+   "cpu_ms_per_call": 5.56
+  },
+  {
+   "round": 2,
+   "path": "lm/crop_planes_u8_cpu+npu",
+   "n": 90,
+   "mean": 12.35811,
+   "max": 39.9214,
+   "p50": 10.8492,
+   "p95": 23.6828,
+   "p99": 29.469952,
+   "cpu_ms_per_call": 6.94
+  },
+  {
+   "round": 2,
+   "path": "lm/crop_rgb_gpu+npu",
+   "n": 90,
+   "mean": 10.770848,
+   "max": 13.6654,
+   "p50": 10.69985,
+   "p95": 11.982125,
+   "p99": 12.750124,
+   "cpu_ms_per_call": 3.99
+  },
+  {
+   "round": 2,
+   "path": "lm/crop_planes_gpu+npu",
+   "n": 90,
+   "mean": 7.782994,
+   "max": 10.1763,
+   "p50": 7.6085,
+   "p95": 9.270915,
+   "p99": 9.889008,
+   "cpu_ms_per_call": 3.47
+  },
+  {
+   "round": 2,
+   "path": "lm/crop_planes_gpu_f32+npu",
+   "n": 90,
+   "mean": 7.901099,
+   "max": 11.3352,
+   "p50": 7.59295,
+   "p95": 9.603365,
+   "p99": 10.891713,
+   "cpu_ms_per_call": 2.95
+  },
+  {
+   "round": 2,
+   "path": "det/gpu_fused",
+   "n": 90,
+   "mean": 13.071317,
+   "max": 16.6083,
+   "p50": 13.0869,
+   "p95": 15.105145,
+   "p99": 16.546178,
+   "cpu_ms_per_call": 6.42
+  },
+  {
+   "round": 2,
+   "path": "det/numpy+npu",
+   "n": 90,
+   "mean": 16.673498,
+   "max": 19.0445,
+   "p50": 16.66805,
+   "p95": 17.29038,
+   "p99": 18.428531,
+   "cpu_ms_per_call": 16.84
+  },
+  {
+   "round": 2,
+   "path": "det/dcrop_planes_cpu+npu",
+   "n": 90,
+   "mean": 10.290431,
+   "max": 29.4235,
+   "p50": 7.7603,
+   "p95": 19.684225,
+   "p99": 23.55395,
+   "cpu_ms_per_call": 8.51
+  },
+  {
+   "round": 2,
+   "path": "det/dcrop_planes_gpu+npu",
+   "n": 90,
+   "mean": 9.564611,
+   "max": 11.1652,
+   "p50": 9.54195,
+   "p95": 10.800345,
+   "p99": 11.119365,
+   "cpu_ms_per_call": 3.99
+  },
+  {
+   "round": 2,
+   "path": "det/dcrop_planes_gpu_f32+npu",
+   "n": 90,
+   "mean": 9.385777,
+   "max": 11.9482,
+   "p50": 9.3414,
+   "p95": 10.962435,
+   "p99": 11.94019,
+   "cpu_ms_per_call": 5.21
+  }
+ ],
+ "summary": {
+  "lm/gpu_fused": {
+   "p50": 10.15,
+   "p95": 11.59,
+   "p99": 12.15,
+   "cpu_ms_per_call": 5.56
+  },
+  "lm/numpy+npu": {
+   "p50": 14.97,
+   "p95": 15.38,
+   "p99": 16.89,
+   "cpu_ms_per_call": 13.19
+  },
+  "lm/crop_rgb_cpu+npu": {
+   "p50": 13.94,
+   "p95": 20.14,
+   "p99": 25.23,
+   "cpu_ms_per_call": 20.83
+  },
+  "lm/crop_planes_cpu+npu": {
+   "p50": 7.24,
+   "p95": 13.88,
+   "p99": 21.43,
+   "cpu_ms_per_call": 5.56
+  },
+  "lm/crop_planes_u8_cpu+npu": {
+   "p50": 9.52,
+   "p95": 17.12,
+   "p99": 19.47,
+   "cpu_ms_per_call": 6.94
+  },
+  "lm/crop_rgb_gpu+npu": {
+   "p50": 10.75,
+   "p95": 12.02,
+   "p99": 12.47,
+   "cpu_ms_per_call": 3.65
+  },
+  "lm/crop_planes_gpu+npu": {
+   "p50": 7.61,
+   "p95": 9.39,
+   "p99": 9.98,
+   "cpu_ms_per_call": 3.47
+  },
+  "lm/crop_planes_gpu_f32+npu": {
+   "p50": 7.58,
+   "p95": 9.07,
+   "p99": 9.68,
+   "cpu_ms_per_call": 3.47
+  },
+  "det/gpu_fused": {
+   "p50": 13.08,
+   "p95": 15.11,
+   "p99": 16.55,
+   "cpu_ms_per_call": 7.12
+  },
+  "det/numpy+npu": {
+   "p50": 16.06,
+   "p95": 17.29,
+   "p99": 18.85,
+   "cpu_ms_per_call": 15.28
+  },
+  "det/dcrop_planes_cpu+npu": {
+   "p50": 8.23,
+   "p95": 18.88,
+   "p99": 20.91,
+   "cpu_ms_per_call": 8.51
+  },
+  "det/dcrop_planes_gpu+npu": {
+   "p50": 9.46,
+   "p95": 10.64,
+   "p99": 11.12,
+   "cpu_ms_per_call": 3.99
+  },
+  "det/dcrop_planes_gpu_f32+npu": {
+   "p50": 9.34,
+   "p95": 10.96,
+   "p99": 11.7,
+   "cpu_ms_per_call": 5.03
+  }
+ },
+ "load_after": {
+  "cpu_percent_1s": 100.0,
+  "other_python": [
+   "keep_awake",
+   "keep_awake",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python"
+  ],
+  "mem_used_pct": 66.4
+ }
+}

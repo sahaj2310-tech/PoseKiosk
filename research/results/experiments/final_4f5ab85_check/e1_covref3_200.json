@@ -1,0 +1,450 @@
+{
+ "harness": {
+  "rec": {
+   "clasp_push_forward": [
+    0.989975,
+    0.0
+   ],
+   "cross_body_shoulder": [
+    1.0,
+    0.0
+   ],
+   "crossed_leg_fold": [
+    0.999275,
+    0.0
+   ],
+   "forward_lunge_hold": [
+    0.9947625,
+    0.005
+   ],
+   "goalpost_chest_opener": [
+    1.0,
+    0.0
+   ],
+   "hands_behind_back_opener": [
+    0.9447375,
+    0.0
+   ],
+   "knee_lift_march": [
+    0.946825,
+    0.055
+   ],
+   "neck_extension_flexion": [
+    0.8948875000000001,
+    0.03
+   ],
+   "neck_side_tilt": [
+    0.85505,
+    0.0
+   ],
+   "overhead_reach": [
+    0.96,
+    0.04
+   ],
+   "overhead_triceps": [
+    0.99845,
+    0.0
+   ],
+   "side_lunge": [
+    0.968975,
+    0.005
+   ],
+   "standing_knee_hug": [
+    0.999975,
+    0.0
+   ],
+   "standing_quad_stretch": [
+    0.969575,
+    0.03
+   ],
+   "standing_side_bend": [
+    1.0,
+    0.0
+   ],
+   "star_stretch": [
+    1.0,
+    0.0
+   ],
+   "wide_fold_clasp": [
+    0.980425,
+    0.0
+   ],
+   "wide_squat_shoulder_twist": [
+    0.990575,
+    0.0
+   ]
+  },
+  "rec_leg": {
+   "clasp_push_forward": [
+    0.989975,
+    0.0
+   ],
+   "cross_body_shoulder": [
+    1.0,
+    0.0
+   ],
+   "crossed_leg_fold": [
+    0.992825,
+    0.0
+   ],
+   "forward_lunge_hold": [
+    0.8326,
+    0.18
+   ],
+   "goalpost_chest_opener": [
+    1.0,
+    0.0
+   ],
+   "hands_behind_back_opener": [
+    0.9619375,
+    0.0
+   ],
+   "knee_lift_march": [
+    0.956125,
+    0.045
+   ],
+   "neck_extension_flexion": [
+    0.8948875000000001,
+    0.03
+   ],
+   "neck_side_tilt": [
+    0.85645,
+    0.0
+   ],
+   "overhead_reach": [
+    0.96,
+    0.04
+   ],
+   "overhead_triceps": [
+    1.0,
+    0.0
+   ],
+   "side_lunge": [
+    0.98075,
+    0.0
+   ],
+   "standing_knee_hug": [
+    0.999975,
+    0.0
+   ],
+   "standing_quad_stretch": [
+    0.99845,
+    0.0
+   ],
+   "standing_side_bend": [
+    1.0,
+    0.0
+   ],
+   "star_stretch": [
+    1.0,
+    0.0
+   ],
+   "wide_fold_clasp": [
+    0.980425,
+    0.0
+   ],
+   "wide_squat_shoulder_twist": [
+    0.9884,
+    0.0
+   ]
+  },
+  "rec_leg_v2": {
+   "clasp_push_forward": [
+    0.989975,
+    0.0
+   ],
+   "cross_body_shoulder": [
+    1.0,
+    0.0
+   ],
+   "crossed_leg_fold": [
+    0.992825,
+    0.0
+   ],
+   "forward_lunge_hold": [
+    0.997375,
+    0.0
+   ],
+   "goalpost_chest_opener": [
+    1.0,
+    0.0
+   ],
+   "hands_behind_back_opener": [
+    0.9535625000000001,
+    0.0
+   ],
+   "knee_lift_march": [
+    0.946825,
+    0.055
+   ],
+   "neck_extension_flexion": [
+    0.8948875000000001,
+    0.03
+   ],
+   "neck_side_tilt": [
+    0.85645,
+    0.0
+   ],
+   "overhead_reach": [
+    0.96,
+    0.04
+   ],
+   "overhead_triceps": [
+    1.0,
+    0.0
+   ],
+   "side_lunge": [
+    0.983525,
+    0.0
+   ],
+   "standing_knee_hug": [
+    1.0,
+    0.0
+   ],
+   "standing_quad_stretch": [
+    0.99845,
+    0.0
+   ],
+   "standing_side_bend": [
+    1.0,
+    0.0
+   ],
+   "star_stretch": [
+    1.0,
+    0.0
+   ],
+   "wide_fold_clasp": [
+    0.980425,
+    0.0
+   ],
+   "wide_squat_shoulder_twist": [
+    0.987325,
+    0.0
+   ]
+  }
+ },
+ "own": {
+  "rec": {
+   "clasp_push_forward": [
+    0.989975,
+    0.0
+   ],
+   "cross_body_shoulder": [
+    1.0,
+    0.0
+   ],
+   "crossed_leg_fold": [
+    0.999275,
+    0.0
+   ],
+   "forward_lunge_hold": [
+    0.9947625,
+    0.005
+   ],
+   "goalpost_chest_opener": [
+    1.0,
+    0.0
+   ],
+   "hands_behind_back_opener": [
+    0.9447375,
+    0.0
+   ],
+   "knee_lift_march": [
+    0.946825,
+    0.055
+   ],
+   "neck_extension_flexion": [
+    0.8948875000000001,
+    0.03
+   ],
+   "neck_side_tilt": [
+    0.85505,
+    0.0
+   ],
+   "overhead_reach": [
+    0.96,
+    0.04
+   ],
+   "overhead_triceps": [
+    0.99845,
+    0.0
+   ],
+   "side_lunge": [
+    0.968975,
+    0.005
+   ],
+   "standing_knee_hug": [
+    0.999975,
+    0.0
+   ],
+   "standing_quad_stretch": [
+    0.969575,
+    0.03
+   ],
+   "standing_side_bend": [
+    1.0,
+    0.0
+   ],
+   "star_stretch": [
+    1.0,
+    0.0
+   ],
+   "wide_fold_clasp": [
+    0.980425,
+    0.0
+   ],
+   "wide_squat_shoulder_twist": [
+    0.990575,
+    0.0
+   ]
+  },
+  "rec_leg": {
+   "clasp_push_forward": [
+    0.989975,
+    0.0
+   ],
+   "cross_body_shoulder": [
+    1.0,
+    0.0
+   ],
+   "crossed_leg_fold": [
+    0.992825,
+    0.0
+   ],
+   "forward_lunge_hold": [
+    0.9682875,
+    0.025
+   ],
+   "goalpost_chest_opener": [
+    1.0,
+    0.0
+   ],
+   "hands_behind_back_opener": [
+    0.9619375,
+    0.0
+   ],
+   "knee_lift_march": [
+    0.956125,
+    0.045
+   ],
+   "neck_extension_flexion": [
+    0.8948875000000001,
+    0.03
+   ],
+   "neck_side_tilt": [
+    0.85645,
+    0.0
+   ],
+   "overhead_reach": [
+    0.96,
+    0.04
+   ],
+   "overhead_triceps": [
+    1.0,
+    0.0
+   ],
+   "side_lunge": [
+    0.933675,
+    0.055
+   ],
+   "standing_knee_hug": [
+    0.999975,
+    0.0
+   ],
+   "standing_quad_stretch": [
+    0.99845,
+    0.0
+   ],
+   "standing_side_bend": [
+    1.0,
+    0.0
+   ],
+   "star_stretch": [
+    1.0,
+    0.0
+   ],
+   "wide_fold_clasp": [
+    0.980425,
+    0.0
+   ],
+   "wide_squat_shoulder_twist": [
+    0.9884,
+    0.0
+   ]
+  },
+  "rec_leg_v2": {
+   "clasp_push_forward": [
+    0.989975,
+    0.0
+   ],
+   "cross_body_shoulder": [
+    1.0,
+    0.0
+   ],
+   "crossed_leg_fold": [
+    0.992825,
+    0.0
+   ],
+   "forward_lunge_hold": [
+    0.997375,
+    0.0
+   ],
+   "goalpost_chest_opener": [
+    1.0,
+    0.0
+   ],
+   "hands_behind_back_opener": [
+    0.9535625000000001,
+    0.0
+   ],
+   "knee_lift_march": [
+    0.946825,
+    0.055
+   ],
+   "neck_extension_flexion": [
+    0.8948875000000001,
+    0.03
+   ],
+   "neck_side_tilt": [
+    0.85645,
+    0.0
+   ],
+   "overhead_reach": [
+    0.96,
+    0.04
+   ],
+   "overhead_triceps": [
+    1.0,
+    0.0
+   ],
+   "side_lunge": [
+    0.983525,
+    0.0
+   ],
+   "standing_knee_hug": [
+    1.0,
+    0.0
+   ],
+   "standing_quad_stretch": [
+    0.99845,
+    0.0
+   ],
+   "standing_side_bend": [
+    1.0,
+    0.0
+   ],
+   "star_stretch": [
+    1.0,
+    0.0
+   ],
+   "wide_fold_clasp": [
+    0.980425,
+    0.0
+   ],
+   "wide_squat_shoulder_twist": [
+    0.987325,
+    0.0
+   ]
+  }
+ }
+}

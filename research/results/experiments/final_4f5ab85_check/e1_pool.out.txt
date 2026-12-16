@@ -1,0 +1,9 @@
+﻿== e1_covref_200.json
+harness rec=0.9719(w0.009) front=0.8692(w0.155) plane_a=0.9344(w0.071) axis_a=0.9378(w0.071) rec_leg=0.9663(w0.016)
+own rec=0.9719(w0.009) front=0.9073(w0.096) plane_a=0.9339(w0.070) axis_a=0.9345(w0.073) rec_leg=0.9712(w0.011)
+== e1_covref2_200.json
+harness rec=0.9719(w0.009) near_side=0.9635(w0.021) etri_one=0.9034(w0.117) etri_leg=0.9434(w0.060) levelrec=0.9716(w0.009)
+own rec=0.9719(w0.009) near_side=0.9593(w0.024) etri_one=0.9630(w0.030) etri_leg=0.9752(w0.011) levelrec=0.9737(w0.007)
+== e1_covref3_200.json
+harness rec=0.9719(w0.009) rec_leg=0.9663(w0.016) rec_leg_v2=0.9745(w0.007)
+own rec=0.9719(w0.009) rec_leg=0.9712(w0.011) rec_leg_v2=0.9745(w0.007)

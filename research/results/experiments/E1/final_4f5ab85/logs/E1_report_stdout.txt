@@ -1,0 +1,2 @@
+# 2026-11-15 22:19:30 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E1_report.py
+wrote <repo>\research\results\experiments\E1\final_4f5ab85\E1_tables.md

@@ -1,0 +1,11 @@
+# 2026-11-15 22:06:45 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E1_viewplan.py --no-wait
+[22:06:45] 18 exercises: ['clasp_push_forward', 'cross_body_shoulder', 'crossed_leg_fold', 'forward_lunge_hold', 'goalpost_chest_opener', 'hands_behind_back_opener', 'knee_lift_march', 'neck_extension_flexion', 'neck_side_tilt', 'overhead_reach', 'overhead_triceps', 'side_lunge', 'standing_knee_hug', 'standing_quad_stretch', 'standing_side_bend', 'star_stretch', 'wide_fold_clasp', 'wide_squat_shoulder_twist']
+[22:07:31] compiled 10/78 cameras (45 s)
+[22:08:23] compiled 20/78 cameras (98 s)
+[22:09:24] compiled 30/78 cameras (158 s)
+[22:10:32] compiled 40/78 cameras (227 s)
+[22:12:00] compiled 50/78 cameras (315 s)
+[22:13:51] compiled 60/78 cameras (425 s)
+[22:16:11] compiled 70/78 cameras (565 s)
+[22:18:20] compiled 78/78 cameras (694 s)
+[22:18:21] done in 695 s -> <repo>\research\results\experiments\E1\final_4f5ab85\viewplan

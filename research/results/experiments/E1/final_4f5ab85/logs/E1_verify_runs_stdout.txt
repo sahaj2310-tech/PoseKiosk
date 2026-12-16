@@ -1,0 +1,31 @@
+# 2026-11-15 21:08:24 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E1_verify_runs.py --n-var 200
+[21:08:25] self-test projection: 0.00e+00
+[21:08:25] kinematic inversion check: {'max_px_turned_vs_orbited': 8.484805812258855e-05, 'max_px_generic_pinhole_vs_CameraModel': 6.50335903173982e-05, 'camera': 'kiosk_h2.0_p25_f90_d2.5'}
+[21:08:25] 18 exercises; N 200, N variants 200, bootstrap 2000; variants ['sig_nominal', 'noise2x_told1x', 'noise1x_told2x', 't3x2_told1x', 'silent_occl', 'zrel_comp', 'zrel_flip20', 'scale_err10', 'seed2', 'kitchen_sink']
+[21:11:05] plan disagreement over 78 cameras: 160 s
+[21:11:11] main model, all rules (oracle heading, all poses)
+[21:17:21]   main: 382400 observations so far
+[21:17:21] variant sig_nominal: true noise as main (x3 hidden); matcher told nominal SD everywhere (N = 200)
+[21:18:55]   sig_nominal: 488000 observations so far
+[21:18:55] variant noise2x_told1x: true SD 1.4 %, reported 0.7 % (N = 200)
+[21:20:39]   noise2x_told1x: 593600 observations so far
+[21:20:39] variant noise1x_told2x: true SD 0.7 % (x3 hidden), reported 1.4 % everywhere (N = 200)
+[21:22:41]   noise1x_told2x: 699200 observations so far
+[21:22:41] variant t3x2_told1x: Student-t(3) SD 1.4 %, reported 0.7 % (N = 200)
+[21:25:01]   t3x2_told1x: 804800 observations so far
+[21:25:01] variant silent_occl: hidden landmarks keep conf 0.95, x3 noise, nominal SD reported (N = 200)
+[21:27:48]   silent_occl: 910400 observations so far
+[21:27:48] variant zrel_comp: depth cue compressed x0.5 (+ N(0, 0.10 m)) (N = 200)
+[21:30:53]   zrel_comp: 1016000 observations so far
+[21:30:53] variant zrel_flip20: 20 % of landmarks with reversed depth sign (N = 200)
+[21:34:11]   zrel_flip20: 1121600 observations so far
+[21:34:11] variant scale_err10: matcher body scale +-10 % (alternating) (N = 200)
+[21:36:59]   scale_err10: 1227200 observations so far
+[21:36:59] variant seed2: main model, new seed 20261115 for visitors, poses and noise (N = 200)
+[21:40:11]   seed2: 1332800 observations so far
+[21:40:11] variant kitchen_sink: t3 SD 1.4 % told 0.7 %, 5 % outliers, silent occlusion, depth x0.5 and 20 % flipped, scale +-10 %, heading SD 15 deg (N = 200)
+[21:42:52]   kitchen_sink: 1438400 observations so far
+[21:42:52] 1438400 scored observations; analysing (bootstrap 2000, variants 1000)
+<repo>\research\bench\experiments\E1_grading.py:478: RuntimeWarning: Mean of empty slice
+  agg[mt] = np.nanmean(np.stack(vals), axis=0)
+[21:51:44] done in 2600 s -> <repo>\research\results\experiments\E1\final_4f5ab85\verification\runs

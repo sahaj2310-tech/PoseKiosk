@@ -1,0 +1,7 @@
+comparison,mean_over_exercises,sd_over_exercises,t_ci95_lo,t_ci95_hi,n_pos_gt0.005,n_neg_lt-0.005,sign_test_p,wilcoxon_p,n_sig_pos_holm,n_sig_neg_holm
+rec-front,0.1027,0.1831,0.0117,0.1937,6,0,0.0312,0.0312,6,0
+rec-plane_a,0.0374,0.1083,-0.0165,0.0913,5,2,0.4531,0.2061,5,2
+rec-axis_a,0.034,0.1061,-0.0187,0.0868,7,1,0.0703,0.0537,5,1
+rec-levelrec,0.0002,0.0039,-0.0017,0.0022,2,1,1.0,1.0,1,0
+rec_leg-plane_a,0.0318,0.1202,-0.028,0.0916,5,2,0.4531,0.3311,5,1
+rec_leg-axis_a,0.0284,0.1175,-0.03,0.0869,7,1,0.0703,0.1294,5,1

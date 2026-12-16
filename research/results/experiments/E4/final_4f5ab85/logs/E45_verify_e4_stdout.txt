@@ -1,0 +1,12 @@
+# 2026-11-15 22:19:40 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E4E5_verify.py --part e4 --run final_4f5ab85
+    main P20_20: 33 s, 1896 rows
+  E4 reproduction: 1896 of 1896 rows identical to the saved CSV
+    main P18_15: 36 s, 2100 rows
+    main P22_28: 36 s, 4200 rows
+    main L19_20: 36 s, 6300 rows
+    stature_p8 P20_20: 43 s, 2640 rows
+    stature_m8 P20_20: 44 s, 2640 rows
+    depth_far20 P20_20: 44 s, 2640 rows
+    depth_near20 P20_20: 44 s, 2640 rows
+    combo P20_20: 44 s, 2640 rows
+  E4 verification done in 373 s

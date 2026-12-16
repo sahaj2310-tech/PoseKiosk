@@ -1,0 +1,62 @@
+[
+ {
+  "label": "(a) sign decided by depth cue 3 cm minus product",
+  "d": 0.0005698005698005698,
+  "lo": 0.00014245014245014244,
+  "hi": 0.0011396011396011395
+ },
+ {
+  "label": "(a) sign decided by depth cue 6 cm minus product",
+  "d": 0.019088319088319088,
+  "lo": 0.01581196581196581,
+  "hi": 0.022222222222222223
+ },
+ {
+  "label": "(a) sign decided by depth cue 10 cm minus product",
+  "d": 0.05683760683760684,
+  "lo": 0.051563390313390314,
+  "hi": 0.062108262108262105
+ },
+ {
+  "label": "(a) sign decided by exact depth (oracle) minus product",
+  "d": 0.0,
+  "lo": 0.0,
+  "hi": 0.0
+ },
+ {
+  "label": "(b) no noise attenuation minus product",
+  "d": 0.09586894586894587,
+  "lo": 0.08888888888888889,
+  "hi": 0.101994301994302
+ },
+ {
+  "label": "(c) = (a) cue 6 cm + (b) minus product",
+  "d": 0.11666666666666667,
+  "lo": 0.10954415954415954,
+  "hi": 0.12393162393162394
+ },
+ {
+  "label": "product + learned depth cue 6 cm (soft, shipped) minus product",
+  "d": 0.0002849002849002849,
+  "lo": 0.0,
+  "hi": 0.0008547008547008547
+ },
+ {
+  "label": "twin accepted: (a) sign decided by depth cue 6 cm minus product",
+  "d": -0.642022792022792,
+  "lo": -0.6475854700854701,
+  "hi": -0.6360363247863248
+ },
+ {
+  "label": "twin accepted: (a) sign decided by exact depth (oracle) minus product",
+  "d": -0.6612535612535613,
+  "lo": -0.6668126780626781,
+  "hi": -0.6558404558404558
+ },
+ {
+  "label": "twin accepted: product + learned depth cue 6 cm (soft, shipped) minus product",
+  "d": -0.5455840455840456,
+  "lo": -0.5527065527065527,
+  "hi": -0.539170227920228
+ }
+]

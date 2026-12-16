@@ -1,0 +1,710 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "compile_s": 6.1,
+ "seconds": 20.0,
+ "people": 2,
+ "roi_sizes": [
+  549,
+  562
+ ],
+ "phases": {
+  "alone": {
+   "load": {
+    "cpu_percent_1s": 99.8,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "posekiosk.engine",
+     "posekiosk.engine",
+     "pytest",
+     "pytest",
+     "pytest",
+     "pytest",
+     "pytest",
+     "pytest",
+     "pytest",
+     "pytest",
+     "pytest",
+     "pytest",
+     "pytest",
+     "pytest",
+     "python",
+     "python",
+     "python",
+     "python",
+     "python",
+     "python",
+     "python",
+     "python",
+     "python",
+     "python",
+     "python"
+    ],
+    "mem_used_pct": 64.8
+   },
+   "configs": {
+    "gpu_fused": {
+     "frames": 594,
+     "fps": 29.7,
+     "late_frames": 22,
+     "track_ms": {
+      "n": 554,
+      "mean": 13.092034,
+      "max": 59.1759,
+      "p50": 12.67125,
+      "p95": 17.9205,
+      "p99": 43.929156
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 27.53,
+      "max": 65.0648,
+      "p50": 26.0459,
+      "p95": 40.842165,
+      "p99": 59.593919
+     },
+     "cpu_ms_per_frame": 7.81,
+     "engine_util": {
+      "GPU/neural": 54.3,
+      "own:GPU/neural": 26.4
+     },
+     "mem": {
+      "rss_mb": 536.5,
+      "private_mb": 910.0
+     }
+    },
+    "det_npu_cpucrop": {
+     "frames": 595,
+     "fps": 29.7,
+     "late_frames": 23,
+     "track_ms": {
+      "n": 555,
+      "mean": 14.301748,
+      "max": 60.2946,
+      "p50": 13.5422,
+      "p95": 23.61193,
+      "p99": 37.480256
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 30.766968,
+      "max": 47.1558,
+      "p50": 29.4224,
+      "p95": 45.167925,
+      "p99": 46.451109
+     },
+     "cpu_ms_per_frame": 8.25,
+     "engine_util": {
+      "GPU/neural": 58.4,
+      "NPU/neural": 0.6,
+      "own:GPU/neural": 27.0,
+      "own:NPU/neural": 0.6
+     },
+     "mem": {
+      "rss_mb": 609.5,
+      "private_mb": 905.5
+     }
+    },
+    "det_npu_numpy": {
+     "frames": 582,
+     "fps": 29.1,
+     "late_frames": 43,
+     "track_ms": {
+      "n": 543,
+      "mean": 15.607936,
+      "max": 99.0361,
+      "p50": 13.5225,
+      "p95": 31.33885,
+      "p99": 64.117146
+     },
+     "detect_ms": {
+      "n": 39,
+      "mean": 33.940028,
+      "max": 50.7012,
+      "p50": 33.0565,
+      "p95": 42.63943,
+      "p99": 50.599892
+     },
+     "cpu_ms_per_frame": 8.43,
+     "engine_util": {
+      "GPU/copy": 0.1,
+      "GPU/neural": 45438351990032.5,
+      "NPU/neural": 0.6,
+      "own:GPU/neural": 31.0,
+      "own:NPU/neural": 0.6
+     },
+     "mem": {
+      "rss_mb": 612.9,
+      "private_mb": 908.8
+     }
+    },
+    "det_npu_overlap": {
+     "frames": 585,
+     "fps": 29.2,
+     "late_frames": 26,
+     "track_ms": {
+      "n": 546,
+      "mean": 12.672605,
+      "max": 94.4239,
+      "p50": 9.8238,
+      "p95": 21.404325,
+      "p99": 53.867065
+     },
+     "detect_ms": {
+      "n": 39,
+      "mean": 29.003213,
+      "max": 66.5444,
+      "p50": 24.4104,
+      "p95": 56.99177,
+      "p99": 63.215942
+     },
+     "cpu_ms_per_frame": 8.73,
+     "engine_util": {
+      "GPU/3d": 0.0,
+      "GPU/copy": 0.3,
+      "GPU/neural": 64.7,
+      "NPU/neural": 0.7,
+      "own:GPU/neural": 26.9,
+      "own:NPU/neural": 0.7
+     },
+     "mem": {
+      "rss_mb": 612.9,
+      "private_mb": 908.8
+     }
+    },
+    "lm_npu_cpucrop": {
+     "frames": 572,
+     "fps": 28.6,
+     "late_frames": 75,
+     "track_ms": {
+      "n": 533,
+      "mean": 21.523553,
+      "max": 174.5396,
+      "p50": 19.072,
+      "p95": 39.5202,
+      "p99": 62.175696
+     },
+     "detect_ms": {
+      "n": 39,
+      "mean": 37.203295,
+      "max": 63.242,
+      "p50": 36.1101,
+      "p95": 53.43717,
+      "p99": 59.62687
+     },
+     "cpu_ms_per_frame": 21.96,
+     "engine_util": {
+      "GPU/3d": 0.0,
+      "GPU/neural": 77.8,
+      "NPU/neural": 10.4,
+      "own:GPU/neural": 1.9,
+      "own:NPU/neural": 10.4
+     },
+     "mem": {
+      "rss_mb": 688.0,
+      "private_mb": 905.9
+     }
+    },
+    "lm_npu_gpucrop": {
+     "frames": 599,
+     "fps": 29.9,
+     "late_frames": 11,
+     "track_ms": {
+      "n": 559,
+      "mean": 13.814574,
+      "max": 25.1919,
+      "p50": 13.5637,
+      "p95": 18.44116,
+      "p99": 20.30676
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 31.245995,
+      "max": 48.9069,
+      "p50": 30.6181,
+      "p95": 42.358765,
+      "p99": 46.915287
+     },
+     "cpu_ms_per_frame": 11.14,
+     "engine_util": {
+      "GPU/neural": 69.0,
+      "NPU/neural": 11.1,
+      "own:GPU/neural": 20.1,
+      "own:NPU/neural": 11.1
+     },
+     "mem": {
+      "rss_mb": 692.5,
+      "private_mb": 911.9
+     }
+    },
+    "lm_npu_numpy": {
+     "frames": 598,
+     "fps": 29.9,
+     "late_frames": 15,
+     "track_ms": {
+      "n": 558,
+      "mean": 20.189614,
+      "max": 30.998,
+      "p50": 20.1654,
+      "p95": 25.36722,
+      "p99": 28.644495
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 33.365537,
+      "max": 51.9395,
+      "p50": 32.30625,
+      "p95": 44.34577,
+      "p99": 49.225958
+     },
+     "cpu_ms_per_frame": 19.86,
+     "engine_util": {
+      "GPU/copy": 0.2,
+      "GPU/neural": 37.7,
+      "NPU/neural": 10.0,
+      "own:GPU/neural": 2.1,
+      "own:NPU/neural": 10.0
+     },
+     "mem": {
+      "rss_mb": 694.6,
+      "private_mb": 914.0
+     }
+    },
+    "all_npu_cpucrop": {
+     "frames": 597,
+     "fps": 29.8,
+     "late_frames": 15,
+     "track_ms": {
+      "n": 557,
+      "mean": 16.016745,
+      "max": 44.9734,
+      "p50": 14.6896,
+      "p95": 25.48034,
+      "p99": 37.320012
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 27.279467,
+      "max": 50.2445,
+      "p50": 25.70245,
+      "p95": 46.84973,
+      "p99": 49.313492
+     },
+     "cpu_ms_per_frame": 21.85,
+     "engine_util": {
+      "GPU/neural": 52.2,
+      "NPU/neural": 10.5,
+      "own:NPU/neural": 10.5
+     },
+     "mem": {
+      "rss_mb": 696.1,
+      "private_mb": 914.0
+     }
+    },
+    "split": {
+     "frames": 599,
+     "fps": 29.9,
+     "late_frames": 10,
+     "track_ms": {
+      "n": 559,
+      "mean": 13.541797,
+      "max": 51.5193,
+      "p50": 12.0512,
+      "p95": 21.88846,
+      "p99": 32.635396
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 28.707847,
+      "max": 43.3631,
+      "p50": 28.0631,
+      "p95": 33.809185,
+      "p99": 40.678808
+     },
+     "cpu_ms_per_frame": 15.99,
+     "engine_util": {
+      "GPU/copy": 0.2,
+      "GPU/neural": 40.5,
+      "NPU/neural": 5.0,
+      "own:GPU/neural": 14.1,
+      "own:NPU/neural": 5.0
+     },
+     "mem": {
+      "rss_mb": 696.1,
+      "private_mb": 914.0
+     }
+    }
+   }
+  },
+  "with_app": {
+   "load": {
+    "cpu_percent_1s": 74.6,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "posekiosk.app",
+     "posekiosk.app",
+     "posekiosk.engine",
+     "posekiosk.engine",
+     "pytest",
+     "pytest",
+     "python",
+     "python",
+     "python",
+     "python",
+     "python",
+     "python",
+     "python"
+    ],
+    "mem_used_pct": 70.8
+   },
+   "configs": {
+    "gpu_fused": {
+     "frames": 600,
+     "fps": 30.0,
+     "late_frames": 5,
+     "track_ms": {
+      "n": 560,
+      "mean": 12.004485,
+      "max": 33.7404,
+      "p50": 11.3656,
+      "p95": 14.92593,
+      "p99": 19.023708
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 23.667537,
+      "max": 35.0686,
+      "p50": 22.72435,
+      "p95": 33.68385,
+      "p99": 34.625989
+     },
+     "cpu_ms_per_frame": 13.41,
+     "engine_util": {
+      "GPU/3d": 2.8,
+      "GPU/neural": 51.1,
+      "own:GPU/neural": 26.4
+     },
+     "mem": {
+      "rss_mb": 696.3,
+      "private_mb": 914.0
+     }
+    },
+    "det_npu_cpucrop": {
+     "frames": 600,
+     "fps": 30.0,
+     "late_frames": 1,
+     "track_ms": {
+      "n": 560,
+      "mean": 11.894798,
+      "max": 54.8659,
+      "p50": 11.49385,
+      "p95": 14.703,
+      "p99": 19.188235
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 22.635237,
+      "max": 32.1421,
+      "p50": 21.87035,
+      "p95": 28.406155,
+      "p99": 32.128216
+     },
+     "cpu_ms_per_frame": 13.75,
+     "engine_util": {
+      "GPU/3d": 3.0,
+      "GPU/copy": 0.2,
+      "GPU/neural": 51.8,
+      "NPU/neural": 0.6,
+      "own:GPU/neural": 25.9,
+      "own:NPU/neural": 0.6
+     },
+     "mem": {
+      "rss_mb": 696.3,
+      "private_mb": 914.0
+     }
+    },
+    "det_npu_numpy": {
+     "frames": 597,
+     "fps": 29.8,
+     "late_frames": 27,
+     "track_ms": {
+      "n": 557,
+      "mean": 11.153249,
+      "max": 40.7766,
+      "p50": 10.1031,
+      "p95": 16.76008,
+      "p99": 18.678388
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 34.153898,
+      "max": 42.5193,
+      "p50": 33.7769,
+      "p95": 40.650745,
+      "p99": 42.087297
+     },
+     "cpu_ms_per_frame": 12.96,
+     "engine_util": {
+      "GPU/3d": 3.1,
+      "GPU/copy": 0.4,
+      "GPU/neural": 52.4,
+      "NPU/neural": 0.6,
+      "own:GPU/neural": 26.6,
+      "own:NPU/neural": 0.6
+     },
+     "mem": {
+      "rss_mb": 693.8,
+      "private_mb": 911.5
+     }
+    },
+    "det_npu_overlap": {
+     "frames": 600,
+     "fps": 30.0,
+     "late_frames": 1,
+     "track_ms": {
+      "n": 560,
+      "mean": 10.093029,
+      "max": 23.9859,
+      "p50": 9.56685,
+      "p95": 13.284435,
+      "p99": 15.990217
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 19.721213,
+      "max": 43.4667,
+      "p50": 17.83945,
+      "p95": 25.520715,
+      "p99": 36.479733
+     },
+     "cpu_ms_per_frame": 10.83,
+     "engine_util": {
+      "GPU/3d": 2.7,
+      "GPU/copy": 0.2,
+      "GPU/neural": 52.2,
+      "NPU/neural": 0.6,
+      "own:GPU/neural": 25.3,
+      "own:NPU/neural": 0.6
+     },
+     "mem": {
+      "rss_mb": 693.8,
+      "private_mb": 911.5
+     }
+    },
+    "lm_npu_cpucrop": {
+     "frames": 596,
+     "fps": 29.8,
+     "late_frames": 18,
+     "track_ms": {
+      "n": 556,
+      "mean": 14.809853,
+      "max": 91.6169,
+      "p50": 13.2925,
+      "p95": 23.25975,
+      "p99": 38.16291
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 31.50774,
+      "max": 52.0788,
+      "p50": 31.7241,
+      "p95": 39.284645,
+      "p99": 48.423954
+     },
+     "cpu_ms_per_frame": 22.78,
+     "engine_util": {
+      "GPU/3d": 2.3,
+      "GPU/copy": 0.3,
+      "GPU/neural": 31.5,
+      "NPU/neural": 9.6,
+      "own:GPU/neural": 2.1,
+      "own:NPU/neural": 9.6
+     },
+     "mem": {
+      "rss_mb": 694.0,
+      "private_mb": 911.6
+     }
+    },
+    "lm_npu_gpucrop": {
+     "frames": 600,
+     "fps": 30.0,
+     "late_frames": 2,
+     "track_ms": {
+      "n": 560,
+      "mean": 15.275649,
+      "max": 21.8508,
+      "p50": 15.13725,
+      "p95": 17.53743,
+      "p99": 18.629076
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 27.358097,
+      "max": 38.6545,
+      "p50": 26.79045,
+      "p95": 31.71778,
+      "p99": 36.594442
+     },
+     "cpu_ms_per_frame": 12.71,
+     "engine_util": {
+      "GPU/3d": 2.6,
+      "GPU/neural": 48.0,
+      "NPU/neural": 11.0,
+      "own:GPU/neural": 19.2,
+      "own:NPU/neural": 11.0
+     },
+     "mem": {
+      "rss_mb": 692.5,
+      "private_mb": 911.6
+     }
+    },
+    "lm_npu_numpy": {
+     "frames": 598,
+     "fps": 29.9,
+     "late_frames": 26,
+     "track_ms": {
+      "n": 558,
+      "mean": 21.601362,
+      "max": 39.9957,
+      "p50": 21.75005,
+      "p95": 24.36556,
+      "p99": 25.861203
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 34.482305,
+      "max": 48.6193,
+      "p50": 33.4126,
+      "p95": 40.65427,
+      "p99": 45.759469
+     },
+     "cpu_ms_per_frame": 20.93,
+     "engine_util": {
+      "GPU/3d": 3.2,
+      "GPU/neural": 32.8,
+      "NPU/neural": 10.4,
+      "own:GPU/neural": 2.0,
+      "own:NPU/neural": 10.4
+     },
+     "mem": {
+      "rss_mb": 695.3,
+      "private_mb": 914.4
+     }
+    },
+    "all_npu_cpucrop": {
+     "frames": 600,
+     "fps": 30.0,
+     "late_frames": 3,
+     "track_ms": {
+      "n": 560,
+      "mean": 15.76005,
+      "max": 27.8897,
+      "p50": 15.82045,
+      "p95": 20.37484,
+      "p99": 23.854434
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 25.97442,
+      "max": 42.7751,
+      "p50": 25.242,
+      "p95": 33.82388,
+      "p99": 39.293609
+     },
+     "cpu_ms_per_frame": 26.46,
+     "engine_util": {
+      "GPU/3d": 3.2,
+      "GPU/neural": 31.8,
+      "NPU/neural": 10.7,
+      "own:NPU/neural": 10.7
+     },
+     "mem": {
+      "rss_mb": 694.8,
+      "private_mb": 912.4
+     }
+    },
+    "split": {
+     "frames": 599,
+     "fps": 29.9,
+     "late_frames": 9,
+     "track_ms": {
+      "n": 559,
+      "mean": 14.780766,
+      "max": 51.847,
+      "p50": 14.0414,
+      "p95": 21.4507,
+      "p99": 28.705198
+     },
+     "detect_ms": {
+      "n": 40,
+      "mean": 29.050212,
+      "max": 40.9186,
+      "p50": 28.9027,
+      "p95": 39.09185,
+      "p99": 40.757101
+     },
+     "cpu_ms_per_frame": 19.72,
+     "engine_util": {
+      "GPU/3d": 3.1,
+      "GPU/neural": 43.0,
+      "NPU/neural": 5.0,
+      "own:GPU/neural": 16.8,
+      "own:NPU/neural": 5.0
+     },
+     "mem": {
+      "rss_mb": 694.8,
+      "private_mb": 912.4
+     }
+    }
+   }
+  }
+ },
+ "app_running": true,
+ "app_stopped": true
+}

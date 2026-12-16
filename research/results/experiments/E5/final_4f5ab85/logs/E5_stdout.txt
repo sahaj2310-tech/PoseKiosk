@@ -1,0 +1,9 @@
+# 2026-11-15 21:33:09 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E5_coverage_gate.py --no-wait --out final_4f5ab85
+E5: 18 exercises, cameras ('P18_15', 'P20_20', 'P22_28', 'L19_20'); self-check {'posekiosk_rest': 0.0, 'cos2d_rest': 0.9840371079109931, 'oks17_rest': 0.7284135528311142, 'movemirror_rest': 0.9972119014631048, 'posekiosk_goal': 1.0, 'cos2d_goal': 1.0, 'oks17_goal': 1.0, 'movemirror_goal': 0.9999999999999997, 'grade_unpatched_after_ablation': 1.0}
+  S0_clean: 77 s, 1980 rows, 360 instruction rows
+  S1_turned: 434 s, 9108 rows, 5204 instruction rows
+  S2_dropout: 825 s, 13860 rows, 21244 instruction rows
+  S3_truncation: 131 s, 15840 rows, 24092 instruction rows
+  S4_lowconf: 46 s, 17028 rows, 25004 instruction rows
+  S1h_honest_sigma: 105 s, 19404 rows, 26708 instruction rows
+E5 done in 1648 s -> <repo>\research\results\experiments\E5\final_4f5ab85

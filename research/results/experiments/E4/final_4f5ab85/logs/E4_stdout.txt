@@ -1,0 +1,17 @@
+# 2026-11-15 21:42:50 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E4_baseline_correction.py --no-wait --out final_4f5ab85
+E4: 19 exercises (incl. probe), cameras ('P18_15', 'P20_20', 'P22_28', 'L19_20'), statures (1.45, 1.6, 1.75, 1.9); self-check {'posekiosk_rest': 0.0, 'cos2d_rest': 0.9840371079109931, 'oks17_rest': 0.7284135528311142, 'movemirror_rest': 0.9972119014631048, 'posekiosk_goal': 1.0, 'cos2d_goal': 1.0, 'oks17_goal': 1.0, 'movemirror_goal': 0.9999999999999997, 'grade_unpatched_after_ablation': 1.0}
+  camera P18_15: 211 s, 10588 rows
+  camera P20_20: 177 s, 21176 rows
+  camera P22_28: 181 s, 31764 rows
+  camera L19_20: 207 s, 42352 rows
+  sensitivity ref: 57 s, 3168 rows
+  sensitivity noise_light: 110 s, 6336 rows
+  sensitivity noise_heavy: 164 s, 9504 rows
+  sensitivity t3: 220 s, 12672 rows
+  sensitivity outliers: 275 s, 15840 rows
+  sensitivity bias: 331 s, 19008 rows
+  sensitivity underclaim: 386 s, 22176 rows
+  sensitivity scale_misest: 441 s, 25344 rows
+  sensitivity root_err: 496 s, 28512 rows
+  sensitivity nonuniform: 580 s, 33792 rows
+E4 done in 1434 s -> <repo>\research\results\experiments\E4\final_4f5ab85

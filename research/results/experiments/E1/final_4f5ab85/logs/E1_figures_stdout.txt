@@ -1,0 +1,2 @@
+# 2026-11-15 22:44:06 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E1_figures.py
+figures written to <repo>\research\results\experiments\E1\final_4f5ab85

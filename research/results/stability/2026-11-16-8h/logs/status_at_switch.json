@@ -1,0 +1,216 @@
+{
+ "schema": "posekiosk.supervisor.status/1",
+ "pid": 19252,
+ "created": 134392708365606496,
+ "state": "stopped",
+ "started_utc": "2026-11-16T02:47:16.672Z",
+ "updated_utc": "2026-11-16T10:07:18.452Z",
+ "uptime_s": 26401.78,
+ "data_root": "<repo>\\var\\stability3",
+ "python": "<repo>\\.venv\\Scripts\\python.exe",
+ "kiosk_state": "idle",
+ "stop_requested": "stop requested (event)",
+ "children": {
+  "engine": {
+   "state": "stopped",
+   "attempts": 2,
+   "crashes": 1,
+   "hangs": 0,
+   "consecutive_failures": 0,
+   "recent_failures": 0,
+   "last_exit": {
+    "code": 0,
+    "uptime_s": 23400.599,
+    "utc": "2026-11-16T10:07:18.451Z",
+    "killed": false,
+    "attempt": 2,
+    "reason": "stopped: stop requested (event)"
+   },
+   "next_start_in_s": null,
+   "waiting_for_engine": false
+  },
+  "app": {
+   "state": "stopped",
+   "attempts": 3,
+   "crashes": 1,
+   "hangs": 0,
+   "consecutive_failures": 0,
+   "recent_failures": 0,
+   "last_exit": {
+    "code": 0,
+    "uptime_s": 23398.089,
+    "utc": "2026-11-16T10:07:17.260Z",
+    "killed": false,
+    "attempt": 3,
+    "reason": "stopped: stop requested (event)"
+   },
+   "next_start_in_s": null,
+   "waiting_for_engine": false
+  }
+ },
+ "maintenance": {
+  "active": false,
+  "entries": 0,
+  "since_utc": null,
+  "trigger": null,
+  "retrying": false,
+  "retries": 0,
+  "next_retry_in_s": null
+ },
+ "nightly_restart": {
+  "time": "04:00",
+  "next_local": "2026-11-17T04:00",
+  "last_local": null
+ },
+ "events": [
+  {
+   "utc": "2026-11-16T02:47:20.095Z",
+   "role": "app",
+   "event": "spawn",
+   "pid": 9248,
+   "created": 134392708400657408,
+   "attempt": 1,
+   "reason": "start",
+   "ipc": 1
+  },
+  {
+   "utc": "2026-11-16T03:12:16.733Z",
+   "role": "app",
+   "event": "exit",
+   "code": 1,
+   "reason": "crash"
+  },
+  {
+   "utc": "2026-11-16T03:12:16.733Z",
+   "role": "app",
+   "event": "failure",
+   "reason": "crash",
+   "detail": "exit code 1",
+   "code": 1
+  },
+  {
+   "utc": "2026-11-16T03:12:16.733Z",
+   "role": "app",
+   "event": "backoff",
+   "delay_s": 1.0
+  },
+  {
+   "utc": "2026-11-16T03:12:17.772Z",
+   "role": "app",
+   "event": "spawn",
+   "pid": 19460,
+   "created": 134392723377489611,
+   "attempt": 2,
+   "reason": "restart after crash",
+   "ipc": 1
+  },
+  {
+   "utc": "2026-11-16T03:17:18.868Z",
+   "role": "app",
+   "event": "backoff_reset"
+  },
+  {
+   "utc": "2026-11-16T03:37:16.787Z",
+   "role": "engine",
+   "event": "exit",
+   "code": 1,
+   "reason": "crash"
+  },
+  {
+   "utc": "2026-11-16T03:37:16.787Z",
+   "role": "engine",
+   "event": "failure",
+   "reason": "crash",
+   "detail": "exit code 1",
+   "code": 1
+  },
+  {
+   "utc": "2026-11-16T03:37:16.787Z",
+   "role": "engine",
+   "event": "backoff",
+   "delay_s": 1.0
+  },
+  {
+   "utc": "2026-11-16T03:37:16.788Z",
+   "role": "app",
+   "event": "stop_request",
+   "reason": "engine restart",
+   "then": "start"
+  },
+  {
+   "utc": "2026-11-16T03:37:17.307Z",
+   "role": "app",
+   "event": "exit",
+   "code": 0,
+   "reason": "stopped",
+   "killed": false
+  },
+  {
+   "utc": "2026-11-16T03:37:17.852Z",
+   "role": "engine",
+   "event": "spawn",
+   "pid": 29820,
+   "created": 134392738378309358,
+   "attempt": 2,
+   "reason": "restart after crash",
+   "ipc": 2
+  },
+  {
+   "utc": "2026-11-16T03:37:19.171Z",
+   "role": "app",
+   "event": "spawn",
+   "pid": 26472,
+   "created": 134392738391376563,
+   "attempt": 3,
+   "reason": "engine restart",
+   "ipc": 2
+  },
+  {
+   "utc": "2026-11-16T03:42:19.306Z",
+   "role": "engine",
+   "event": "backoff_reset"
+  },
+  {
+   "utc": "2026-11-16T10:07:16.823Z",
+   "role": "supervisor",
+   "event": "stopping",
+   "reason": "stop requested (event)"
+  },
+  {
+   "utc": "2026-11-16T10:07:16.824Z",
+   "role": "app",
+   "event": "stop_request",
+   "reason": "stop requested (event)",
+   "then": "hold"
+  },
+  {
+   "utc": "2026-11-16T10:07:17.260Z",
+   "role": "app",
+   "event": "exit",
+   "code": 0,
+   "reason": "stopped",
+   "killed": false
+  },
+  {
+   "utc": "2026-11-16T10:07:17.261Z",
+   "role": "engine",
+   "event": "stop_request",
+   "reason": "stop requested (event)",
+   "then": "hold"
+  },
+  {
+   "utc": "2026-11-16T10:07:18.451Z",
+   "role": "engine",
+   "event": "exit",
+   "code": 0,
+   "reason": "stopped",
+   "killed": false
+  },
+  {
+   "utc": "2026-11-16T10:07:18.451Z",
+   "role": "supervisor",
+   "event": "stopped",
+   "reason": "stop requested (event)"
+  }
+ ]
+}

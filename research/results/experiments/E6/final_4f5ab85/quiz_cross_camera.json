@@ -1,0 +1,392 @@
+{
+ "cameras": [
+  "kiosk",
+  "steep",
+  "level"
+ ],
+ "rows": [
+  {
+   "measured": "kiosk",
+   "predictor": "kiosk",
+   "rank_error": [
+    -0.42555698753738924,
+    -0.4527501233271194,
+    -0.38802184969942166
+   ],
+   "confusion": [
+    -0.4207586421699975,
+    -0.4407903176384124,
+    -0.38714329575103
+   ],
+   "margin": [
+    0.5145929490785216,
+    0.5084181500631346,
+    0.5225390423514062
+   ]
+  },
+  {
+   "measured": "kiosk",
+   "predictor": "steep",
+   "rank_error": [
+    -0.42602287082508933,
+    -0.4476326911105748,
+    -0.38778823073408475
+   ],
+   "confusion": [
+    -0.41926373000811157,
+    -0.43957115847112394,
+    -0.38402298213121533
+   ],
+   "margin": [
+    0.5031935774318432,
+    0.49738430236386266,
+    0.511516415251948
+   ]
+  },
+  {
+   "measured": "kiosk",
+   "predictor": "level",
+   "rank_error": [
+    -0.3843897107446956,
+    -0.4188234999228405,
+    -0.34765840186761954
+   ],
+   "confusion": [
+    -0.3828188233413039,
+    -0.4063135137917688,
+    -0.35113568330016703
+   ],
+   "margin": [
+    0.5159657655994344,
+    0.5093467020779624,
+    0.5237841558228947
+   ]
+  },
+  {
+   "measured": "kiosk",
+   "predictor": "view-independent D_3d",
+   "rank_error": [
+    0.0036830872370477094,
+    -0.015154344489142582,
+    0.05682533659046727
+   ],
+   "confusion": [
+    0.06411362751715216,
+    0.04565701167812077,
+    0.10346994950400196
+   ],
+   "margin": [
+    0.1179825239312334,
+    0.11183658847863019,
+    0.12508365284867226
+   ]
+  },
+  {
+   "measured": "steep",
+   "predictor": "kiosk",
+   "rank_error": [
+    -0.42764878388698374,
+    -0.45309609462760836,
+    -0.38212787979843565
+   ],
+   "confusion": [
+    -0.4576104259683678,
+    -0.46463965217585934,
+    -0.3986605844245386
+   ],
+   "margin": [
+    0.5054679317021212,
+    0.492377809801663,
+    0.5143756257909149
+   ]
+  },
+  {
+   "measured": "steep",
+   "predictor": "steep",
+   "rank_error": [
+    -0.41908279314312047,
+    -0.4523293478392568,
+    -0.37136422479351155
+   ],
+   "confusion": [
+    -0.457205818719604,
+    -0.46243878388866955,
+    -0.39622124502458256
+   ],
+   "margin": [
+    0.4943022686418774,
+    0.48155902510090126,
+    0.5031916984200973
+   ]
+  },
+  {
+   "measured": "steep",
+   "predictor": "level",
+   "rank_error": [
+    -0.3970999619038569,
+    -0.4184893194566219,
+    -0.3501810204090294
+   ],
+   "confusion": [
+    -0.4119088269919863,
+    -0.42792893799583187,
+    -0.3593163377518141
+   ],
+   "margin": [
+    0.4987702511000925,
+    0.48485119115670205,
+    0.5073699135827757
+   ]
+  },
+  {
+   "measured": "steep",
+   "predictor": "view-independent D_3d",
+   "rank_error": [
+    0.06746580445818975,
+    0.04194653947640147,
+    0.10688273048546884
+   ],
+   "confusion": [
+    0.1267087815724883,
+    0.09912929339104302,
+    0.15157586793906852
+   ],
+   "margin": [
+    0.11068727213370412,
+    0.09877638005302243,
+    0.12265541700510581
+   ]
+  },
+  {
+   "measured": "level",
+   "predictor": "kiosk",
+   "rank_error": [
+    -0.4363224331540256,
+    -0.44303601806010745,
+    -0.3828031688494632
+   ],
+   "confusion": [
+    -0.36303178995712115,
+    -0.3830412785956149,
+    -0.3341378605481842
+   ],
+   "margin": [
+    0.5010682417800568,
+    0.49498336451908576,
+    0.5069839072567798
+   ]
+  },
+  {
+   "measured": "level",
+   "predictor": "steep",
+   "rank_error": [
+    -0.43407098356727,
+    -0.43881676302226397,
+    -0.38204324002424966
+   ],
+   "confusion": [
+    -0.36450126550945117,
+    -0.3864174559652261,
+    -0.33710243011528324
+   ],
+   "margin": [
+    0.4935588791576491,
+    0.48749412403914316,
+    0.49941535674860515
+   ]
+  },
+  {
+   "measured": "level",
+   "predictor": "level",
+   "rank_error": [
+    -0.4304311686113508,
+    -0.43533930452423714,
+    -0.3730485415421279
+   ],
+   "confusion": [
+    -0.3460698725257915,
+    -0.36455388326540283,
+    -0.31029840298192557
+   ],
+   "margin": [
+    0.5196341257120389,
+    0.5133379991861377,
+    0.5252751011603654
+   ]
+  },
+  {
+   "measured": "level",
+   "predictor": "view-independent D_3d",
+   "rank_error": [
+    -0.03782222565311924,
+    -0.05583803567922195,
+    0.028602580708389388
+   ],
+   "confusion": [
+    0.04404260310890349,
+    0.01949710367475709,
+    0.09140356736757713
+   ],
+   "margin": [
+    0.12589356440745778,
+    0.11965849865625007,
+    0.1321306489946686
+   ]
+  }
+ ],
+ "measure_agreement": [
+  {
+   "a": "kiosk",
+   "b": "steep",
+   "spearman": 0.9829645015130691,
+   "pairs_flagged_a_only": 0,
+   "pairs_flagged_b_only": 8
+  },
+  {
+   "a": "kiosk",
+   "b": "level",
+   "spearman": 0.906867312139587,
+   "pairs_flagged_a_only": 8,
+   "pairs_flagged_b_only": 3
+  },
+  {
+   "a": "steep",
+   "b": "level",
+   "spearman": 0.8567428685554291,
+   "pairs_flagged_a_only": 15,
+   "pairs_flagged_b_only": 2
+  }
+ ],
+ "discordant_pairs": [
+  {
+   "flagged_only_for": "kiosk",
+   "not_for": "level",
+   "n_pairs": 8,
+   "rank_err_difference": [
+    0.0925,
+    0.07687500000000001,
+    0.10751562499999999
+   ],
+   "rank_err_difference_concordant_pairs": [
+    0.002707006369426751,
+    -0.0004303343949044611,
+    0.0060509554140127375
+   ],
+   "difference_in_differences": [
+    0.08979299363057325,
+    0.07523666401273885,
+    0.10394655652866244
+   ],
+   "rank_err_measured_with_flagging_camera": 0.09375,
+   "rank_err_measured_with_other_camera": 0.00125,
+   "confusion_with_flagging_camera": 0.020625,
+   "confusion_with_other_camera": 0.000625,
+   "pairs_more_rank_errors_with_flagging_camera": 7,
+   "pairs_fewer": 0
+  },
+  {
+   "flagged_only_for": "steep",
+   "not_for": "kiosk",
+   "n_pairs": 8,
+   "rank_err_difference": [
+    0.01312499999999999,
+    -0.00875,
+    0.035625000000000004
+   ],
+   "rank_err_difference_concordant_pairs": [
+    0.0021766561514195495,
+    -0.0025094637223974764,
+    0.006925867507886433
+   ],
+   "difference_in_differences": [
+    0.010948343848580441,
+    -0.00934458793375394,
+    0.031326744873817036
+   ],
+   "rank_err_measured_with_flagging_camera": 0.07125,
+   "rank_err_measured_with_other_camera": 0.058125,
+   "confusion_with_flagging_camera": 0.0225,
+   "confusion_with_other_camera": 0.009375,
+   "pairs_more_rank_errors_with_flagging_camera": 5,
+   "pairs_fewer": 1
+  },
+  {
+   "flagged_only_for": "steep",
+   "not_for": "level",
+   "n_pairs": 15,
+   "rank_err_difference": [
+    0.101,
+    0.08566666666666668,
+    0.11667500000000001
+   ],
+   "rank_err_difference_concordant_pairs": [
+    0.002775974025974015,
+    -0.0018206168831168806,
+    0.007614448051948052
+   ],
+   "difference_in_differences": [
+    0.09822402597402599,
+    0.084822591991342,
+    0.11144540043290042
+   ],
+   "rank_err_measured_with_flagging_camera": 0.12066666666666667,
+   "rank_err_measured_with_other_camera": 0.01966666666666667,
+   "confusion_with_flagging_camera": 0.018000000000000002,
+   "confusion_with_other_camera": 0.0036666666666666666,
+   "pairs_more_rank_errors_with_flagging_camera": 9,
+   "pairs_fewer": 2
+  },
+  {
+   "flagged_only_for": "level",
+   "not_for": "kiosk",
+   "n_pairs": 3,
+   "rank_err_difference": [
+    0.0049999999999999975,
+    -0.011708333333333333,
+    0.020000000000000004
+   ],
+   "rank_err_difference_concordant_pairs": [
+    -0.002707006369426751,
+    -0.00587699044585987,
+    0.0003821656050955401
+   ],
+   "difference_in_differences": [
+    0.0077070063694267485,
+    -0.009872876857749463,
+    0.023811571125265385
+   ],
+   "rank_err_measured_with_flagging_camera": 0.024999999999999998,
+   "rank_err_measured_with_other_camera": 0.02,
+   "confusion_with_flagging_camera": 0.01,
+   "confusion_with_other_camera": 0.01,
+   "pairs_more_rank_errors_with_flagging_camera": 1,
+   "pairs_fewer": 0
+  },
+  {
+   "flagged_only_for": "level",
+   "not_for": "steep",
+   "n_pairs": 2,
+   "rank_err_difference": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank_err_difference_concordant_pairs": [
+    -0.002775974025974015,
+    -0.007062094155844154,
+    0.0016887175324675405
+   ],
+   "difference_in_differences": [
+    0.002775974025974015,
+    -0.001688717532467541,
+    0.007062094155844154
+   ],
+   "rank_err_measured_with_flagging_camera": 0.0,
+   "rank_err_measured_with_other_camera": 0.0,
+   "confusion_with_flagging_camera": 0.0,
+   "confusion_with_other_camera": 0.0,
+   "pairs_more_rank_errors_with_flagging_camera": 0,
+   "pairs_fewer": 0
+  }
+ ]
+}

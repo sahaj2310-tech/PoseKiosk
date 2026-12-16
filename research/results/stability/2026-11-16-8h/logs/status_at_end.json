@@ -1,0 +1,139 @@
+{
+ "schema": "posekiosk.supervisor.status/1",
+ "pid": 36708,
+ "created": 134392972436973509,
+ "state": "running",
+ "started_utc": "2026-11-16T10:07:23.790Z",
+ "updated_utc": "2026-11-16T10:52:16.033Z",
+ "uptime_s": 2692.243,
+ "data_root": "<repo>\\var\\stability3",
+ "python": "<repo>\\.venv\\Scripts\\python.exe",
+ "kiosk_state": "idle",
+ "stop_requested": null,
+ "children": {
+  "engine": {
+   "state": "running",
+   "attempts": 1,
+   "crashes": 0,
+   "hangs": 0,
+   "consecutive_failures": 0,
+   "recent_failures": 0,
+   "last_exit": null,
+   "next_start_in_s": null,
+   "waiting_for_engine": false,
+   "pid": 32408,
+   "processes": [
+    32408,
+    16248,
+    19288
+   ],
+   "attempt": 1,
+   "started_utc": "2026-11-16T10:07:23.838Z",
+   "uptime_s": 2692.196,
+   "start_reason": "start",
+   "heartbeat": {
+    "beating": true,
+    "age_s": 0.0,
+    "state": "idle",
+    "fps": 30.1,
+    "pids": [
+     19288
+    ],
+    "components": {
+     "engine": {
+      "beats": 10080,
+      "silent_s": 0.0,
+      "fps": 30.1,
+      "state": "idle",
+      "retired": false,
+      "extra": null
+     }
+    }
+   }
+  },
+  "app": {
+   "state": "running",
+   "attempts": 1,
+   "crashes": 0,
+   "hangs": 0,
+   "consecutive_failures": 0,
+   "recent_failures": 0,
+   "last_exit": null,
+   "next_start_in_s": null,
+   "waiting_for_engine": false,
+   "pid": 34972,
+   "processes": [
+    34972,
+    35592,
+    37088
+   ],
+   "attempt": 1,
+   "started_utc": "2026-11-16T10:07:24.882Z",
+   "uptime_s": 2691.152,
+   "start_reason": "start",
+   "heartbeat": {
+    "beating": true,
+    "age_s": 0.0,
+    "state": "idle",
+    "fps": null,
+    "pids": [
+     37088
+    ],
+    "components": {
+     "app": {
+      "beats": 10762,
+      "silent_s": 0.0,
+      "fps": null,
+      "state": "idle",
+      "retired": false,
+      "extra": {
+       "mode": "attract"
+      }
+     }
+    }
+   }
+  }
+ },
+ "maintenance": {
+  "active": false,
+  "entries": 0,
+  "since_utc": null,
+  "trigger": null,
+  "retrying": false,
+  "retries": 0,
+  "next_retry_in_s": null
+ },
+ "nightly_restart": {
+  "time": "04:00",
+  "next_local": "2026-11-17T04:00",
+  "last_local": null
+ },
+ "events": [
+  {
+   "utc": "2026-11-16T10:07:23.813Z",
+   "role": "supervisor",
+   "event": "start",
+   "pid": 36708
+  },
+  {
+   "utc": "2026-11-16T10:07:23.838Z",
+   "role": "engine",
+   "event": "spawn",
+   "pid": 32408,
+   "created": 134392972438147792,
+   "attempt": 1,
+   "reason": "start",
+   "ipc": 1
+  },
+  {
+   "utc": "2026-11-16T10:07:24.882Z",
+   "role": "app",
+   "event": "spawn",
+   "pid": 34972,
+   "created": 134392972448540473,
+   "attempt": 1,
+   "reason": "start",
+   "ipc": 1
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+# 2026-11-15 22:58:26 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E6_verify_quiz.py --part sim --variant halluc --visitors 100 --workers 1
+E6 verify quiz [halluc]: visitors 0-99; library quiet 136.0 min
+# E6 verification quiz run `halluc` (kiosk camera, visitors 0-99)
+
+**this run**: 47 confusable pairs at 1 %, base rate 85.5 %, D_cam >= 3 precision 92.9 % (283 pairs); per performance: correct 82.9 %, confused 1.73 %, rejected 15.3 %
+
+| measure | Spearman vs confusion | vs rank error | vs margin | AUC | precision top-n | two-way 95 % Spearman | two-way 95 % AUC |
+|---|---|---|---|---|---|---|---|
+| D_cam | -0.468 | -0.426 | +0.553 | 0.881 | 92.9 % | [-0.653, -0.181] | [0.667, 0.956] |
+| D_3d | -0.002 | +0.020 | +0.113 | 0.471 | 86.6 % | [-0.191, +0.230] | [0.317, 0.669] |
+| joint | +0.012 | +0.032 | +0.068 | 0.476 | 85.5 % | - | - |
+| n2d_mean | -0.280 | -0.311 | +0.364 | 0.742 | 88.7 % | - | - |
+| n2d_max | -0.153 | -0.175 | +0.259 | 0.606 | 88.0 % | [-0.319, +0.065] | [0.436, 0.793] |
+| n2d_vis_max | -0.473 | -0.452 | +0.542 | 0.886 | 92.6 % | [-0.651, -0.162] | [0.637, 0.950] |
+| a2d_max | +0.021 | +0.022 | +0.055 | 0.507 | 85.9 % | - | - |
+| pose_omega0 | -0.383 | -0.404 | +0.480 | 0.778 | 92.2 % | - | - |
+| pose_dist0 | -0.234 | -0.300 | +0.412 | 0.717 | 89.4 % | [-0.507, +0.153] | [0.345, 0.872] |
+
+**E6 run, same visitors**: 36 confusable pairs at 1 %, base rate 88.9 %, D_cam >= 3 precision 94.7 % (283 pairs); per performance: correct 87.4 %, confused 0.82 %, rejected 11.7 %
+
+| measure | Spearman vs confusion | vs rank error | vs margin | AUC | precision top-n | two-way 95 % Spearman | two-way 95 % AUC |
+|---|---|---|---|---|---|---|---|
+| D_cam | -0.433 | -0.436 | +0.515 | 0.862 | 94.7 % | [-0.607, -0.165] | [0.672, 0.964] |
+| D_3d | +0.078 | +0.027 | +0.116 | 0.402 | 89.0 % | [-0.145, +0.286] | [0.243, 0.669] |
+| joint | +0.079 | +0.046 | +0.048 | 0.423 | 88.7 % | - | - |
+| n2d_mean | -0.293 | -0.381 | +0.406 | 0.756 | 91.2 % | - | - |
+| n2d_max | -0.124 | -0.213 | +0.279 | 0.591 | 89.8 % | [-0.306, +0.065] | [0.420, 0.826] |
+| n2d_vis_max | -0.452 | -0.472 | +0.521 | 0.895 | 95.4 % | [-0.612, -0.205] | [0.717, 0.965] |
+| a2d_max | +0.036 | -0.043 | +0.060 | 0.478 | 88.7 % | - | - |
+| pose_omega0 | -0.317 | -0.262 | +0.391 | 0.795 | 94.0 % | - | - |
+| pose_dist0 | -0.238 | -0.229 | +0.315 | 0.734 | 91.9 % | [-0.500, +0.138] | [0.352, 0.909] |
+
+done in 283 s -> <repo>\research\results\experiments\E6\final_4f5ab85\verify\quiz_halluc

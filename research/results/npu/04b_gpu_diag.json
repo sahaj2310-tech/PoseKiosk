@@ -1,0 +1,210 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "load": {
+  "cpu_percent_1s": 100.0,
+  "other_python": [
+   "keep_awake",
+   "keep_awake",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python"
+  ],
+  "mem_used_pct": 62.5
+ },
+ "cases": {
+  "only_gpu/1_sync": {
+   "n": 150,
+   "mean": 31.214295,
+   "max": 77.3643,
+   "p50": 25.35495,
+   "p95": 69.47225,
+   "p99": 74.802914
+  },
+  "only_gpu/2_sync": {
+   "n": 150,
+   "mean": 20.536651,
+   "max": 69.0213,
+   "p50": 16.66765,
+   "p95": 42.314475,
+   "p99": 64.01891
+  },
+  "only_gpu/2_async": {
+   "n": 150,
+   "mean": 14.682982,
+   "max": 49.2102,
+   "p50": 12.4512,
+   "p95": 28.053545,
+   "p99": 41.239598
+  },
+  "only_gpu/2_async_fresh_grid": {
+   "n": 150,
+   "mean": 13.992483,
+   "max": 41.478,
+   "p50": 11.75465,
+   "p95": 26.17259,
+   "p99": 39.54726
+  },
+  "only_gpu/2_async_paced30": {
+   "n": 150,
+   "mean": 34.083038,
+   "max": 110.7894,
+   "p50": 28.3049,
+   "p95": 85.184225,
+   "p99": 100.203368
+  },
+  "only_gpu/1_sync_paced30": {
+   "n": 150,
+   "mean": 31.038961,
+   "max": 93.2539,
+   "p50": 29.50405,
+   "p95": 66.93194,
+   "p99": 76.586269
+  },
+  "with_npu_models/2_async": {
+   "n": 150,
+   "mean": 33.99481,
+   "max": 104.5831,
+   "p50": 28.36945,
+   "p95": 72.632445,
+   "p99": 88.931069
+  },
+  "with_cpu_crop_models/2_async": {
+   "n": 150,
+   "mean": 23.530121,
+   "max": 79.1362,
+   "p50": 18.15615,
+   "p95": 52.82554,
+   "p99": 73.806984
+  },
+  "after_cpu_crop_ran/2_async": {
+   "n": 150,
+   "mean": 17.182439,
+   "max": 67.3048,
+   "p50": 12.41685,
+   "p95": 42.181985,
+   "p99": 55.466779
+  },
+  "after_cpu_crop_ran/2_async_paced30": {
+   "n": 150,
+   "mean": 25.436816,
+   "max": 90.9336,
+   "p50": 19.293,
+   "p95": 60.353755,
+   "p99": 82.655213
+  },
+  "with_fused_det/2_async": {
+   "n": 150,
+   "mean": 25.248603,
+   "max": 86.8753,
+   "p50": 19.47965,
+   "p95": 62.006695,
+   "p99": 77.11857
+  },
+  "with_fused_det/2_async_paced30": {
+   "n": 150,
+   "mean": 35.018137,
+   "max": 113.0248,
+   "p50": 31.3955,
+   "p95": 76.7636,
+   "p99": 86.081484
+  }
+ },
+ "load_after": {
+  "cpu_percent_1s": 100.0,
+  "other_python": [
+   "keep_awake",
+   "keep_awake",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "pytest",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python"
+  ],
+  "mem_used_pct": 62.3
+ }
+}

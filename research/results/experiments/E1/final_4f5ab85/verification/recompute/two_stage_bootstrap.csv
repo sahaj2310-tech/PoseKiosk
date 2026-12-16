@@ -1,0 +1,7 @@
+comparison,d_pooled,two_stage_ci95_lo,two_stage_ci95_hi,p_two_stage
+rec-front,0.1027,0.0276,0.1895,0.001
+rec-plane_a,0.0374,0.0005,0.0954,0.0415
+rec-axis_a,0.034,0.0007,0.0907,0.037
+rec-levelrec,0.0002,-0.0038,0.0048,0.966
+rec_leg-plane_a,0.0318,-0.0129,0.092,0.212
+rec_leg-axis_a,0.0284,-0.017,0.0887,0.286

@@ -1,0 +1,1910 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "seconds": 30.0,
+ "warm_s": 10.0,
+ "rounds": 2,
+ "runs": [
+  {
+   "config": "gpu_old",
+   "phase": "alone",
+   "round": 1,
+   "env": {
+    "POSEKIOSK_CFG__PERCEPTION__DEVICES__DETECTOR": "[\"GPU\",\"CPU\"]",
+    "POSEKIOSK_CFG__PERCEPTION__DEVICES__POSE": "[\"GPU\",\"CPU\"]"
+   },
+   "load_before": {
+    "cpu_percent_1s": 25.2,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "posekiosk.engine",
+     "posekiosk.engine",
+     "pytest",
+     "pytest",
+     "python",
+     "python",
+     "python"
+    ],
+    "mem_used_pct": 73.0
+   },
+   "connect_s": 2.3,
+   "seconds": 30.0,
+   "engine_rss_mb": 477.4,
+   "cpu_pct_of_core": 40.2,
+   "cpu_ms_per_frame": 13.39,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "GPU/neural": 26.25
+     },
+     "GPU": 26.25,
+     "NPU": 0
+    },
+    "all_processes": {
+     "GPU/3d": 0.04,
+     "GPU/copy": 0.01,
+     "GPU/neural": 29.83
+    }
+   },
+   "status": {
+    "n_status": 30,
+    "fps_pipeline": {
+     "n": 30,
+     "mean": 30.027667,
+     "max": 30.15,
+     "p50": 30.0
+    },
+    "ms_pose": {
+     "n": 30,
+     "mean": 10.714,
+     "max": 11.31,
+     "p50": 10.565,
+     "p95": 11.2555
+    },
+    "ms_landmarks": {
+     "n": 30,
+     "mean": 9.005667,
+     "max": 9.31,
+     "p50": 8.99,
+     "p95": 9.114
+    },
+    "ms_detect": {
+     "n": 30,
+     "mean": 11.605333,
+     "max": 14.59,
+     "p50": 9.67,
+     "p95": 14.59
+    },
+    "ms_runners": {
+     "n": 30,
+     "mean": 0.000667,
+     "max": 0.01,
+     "p50": 0.0,
+     "p95": 0.0055
+    },
+    "ms_publish": {
+     "n": 30,
+     "mean": 0.394,
+     "max": 0.51,
+     "p50": 0.37,
+     "p95": 0.4955
+    },
+    "ms_total": {
+     "n": 30,
+     "mean": 11.126667,
+     "max": 11.79,
+     "p50": 10.97,
+     "p95": 11.7555
+    },
+    "ms_p95_total": {
+     "n": 30,
+     "mean": 20.732,
+     "max": 25.52,
+     "p50": 20.295
+    },
+    "devices": {
+     "detector": "GPU (fused)",
+     "pose": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": "unused",
+     "inferences": 0,
+     "timeouts": 0,
+     "wait_ms_p50": null,
+     "wait_ms_p99": null
+    },
+    "memory_mb": [
+     477.2,
+     477.4
+    ]
+   },
+   "frame_latency_ms": {
+    "n": 901,
+    "mean": 11.527577,
+    "max": 27.1219,
+    "p50": 10.7615,
+    "p95": 20.0035,
+    "p99": 25.1235
+   },
+   "people_per_frame": {
+    "2": 901
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 23.6,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 68.8
+   },
+   "log_notable": [
+    "2026-11-15 17:56:48.710 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'GPU (fused)', 'pose': 'GPU (fused)', 'degraded': []}"
+   ]
+  },
+  {
+   "config": "npu_default",
+   "phase": "alone",
+   "round": 1,
+   "env": {},
+   "load_before": {
+    "cpu_percent_1s": 32.8,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 68.7
+   },
+   "connect_s": 3.3,
+   "seconds": 30.0,
+   "engine_rss_mb": 596.0,
+   "cpu_pct_of_core": 28.9,
+   "cpu_ms_per_frame": 9.64,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "GPU/neural": 18.0,
+      "NPU/neural": 11.13
+     },
+     "GPU": 18.0,
+     "NPU": 11.13
+    },
+    "all_processes": {
+     "GPU/3d": 0.1,
+     "GPU/copy": 0.03,
+     "GPU/neural": 18.07,
+     "NPU/neural": 11.14
+    }
+   },
+   "status": {
+    "n_status": 30,
+    "fps_pipeline": {
+     "n": 30,
+     "mean": 30.002667,
+     "max": 30.09,
+     "p50": 30.0
+    },
+    "ms_pose": {
+     "n": 30,
+     "mean": 9.781667,
+     "max": 10.21,
+     "p50": 9.745,
+     "p95": 10.044
+    },
+    "ms_landmarks": {
+     "n": 30,
+     "mean": 8.297,
+     "max": 8.41,
+     "p50": 8.285,
+     "p95": 8.38
+    },
+    "ms_detect": {
+     "n": 30,
+     "mean": 8.123,
+     "max": 8.27,
+     "p50": 8.115,
+     "p95": 8.27
+    },
+    "ms_runners": {
+     "n": 30,
+     "mean": 0.0,
+     "max": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "ms_publish": {
+     "n": 30,
+     "mean": 0.366,
+     "max": 0.43,
+     "p50": 0.355,
+     "p95": 0.411
+    },
+    "ms_total": {
+     "n": 30,
+     "mean": 10.16,
+     "max": 10.67,
+     "p50": 10.115,
+     "p95": 10.4685
+    },
+    "ms_p95_total": {
+     "n": 30,
+     "mean": 16.844333,
+     "max": 18.49,
+     "p50": 17.045
+    },
+    "devices": {
+     "detector": "NPU",
+     "pose": "NPU",
+     "crop": "GPU",
+     "standby": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": "active",
+     "inferences": 2637,
+     "timeouts": 0,
+     "wait_ms_p50": 3.0,
+     "wait_ms_p99": 3.92
+    },
+    "memory_mb": [
+     595.8,
+     596.0
+    ]
+   },
+   "frame_latency_ms": {
+    "n": 900,
+    "mean": 10.495114,
+    "max": 19.797,
+    "p50": 9.95615,
+    "p95": 17.376585,
+    "p99": 18.985307
+   },
+   "people_per_frame": {
+    "2": 900
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 31.5,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python",
+     "python",
+     "python"
+    ],
+    "mem_used_pct": 70.5
+   },
+   "log_notable": [
+    "2026-11-15 17:57:35.236 INFO     engine posekiosk.perception.blazepose: pose 1920x1080: plain network on NPU (loaded from cache: False), crops on GPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'px_p95_frac': 0.002439, 'world_p",
+    "2026-11-15 17:57:35.639 INFO     engine posekiosk.perception.blazepose: detector 1920x1080: plain network on NPU (loaded from cache: False), crops on GPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'raw_rel_err': 0.001965}, 'vs",
+    "2026-11-15 17:57:35.651 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'NPU', 'pose': 'NPU', 'crop': 'GPU', 'standby': 'GPU (fused)', 'degraded': []}"
+   ]
+  },
+  {
+   "config": "npu_cpucrop",
+   "phase": "alone",
+   "round": 1,
+   "env": {
+    "POSEKIOSK_CFG__PERCEPTION__NPU_CROP_DEVICE": "CPU"
+   },
+   "load_before": {
+    "cpu_percent_1s": 36.2,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python",
+     "python",
+     "python"
+    ],
+    "mem_used_pct": 70.5
+   },
+   "connect_s": 3.3,
+   "seconds": 30.0,
+   "engine_rss_mb": 584.8,
+   "cpu_pct_of_core": 29.0,
+   "cpu_ms_per_frame": 9.68,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "NPU/neural": 9.67
+     },
+     "GPU": 0,
+     "NPU": 9.67
+    },
+    "all_processes": {
+     "GPU/3d": 0.14,
+     "GPU/copy": 0.03,
+     "NPU/neural": 9.67
+    }
+   },
+   "status": {
+    "n_status": 29,
+    "fps_pipeline": {
+     "n": 29,
+     "mean": 29.994483,
+     "max": 30.11,
+     "p50": 30.0
+    },
+    "ms_pose": {
+     "n": 29,
+     "mean": 7.089655,
+     "max": 7.47,
+     "p50": 7.07,
+     "p95": 7.352
+    },
+    "ms_landmarks": {
+     "n": 29,
+     "mean": 5.606897,
+     "max": 5.78,
+     "p50": 5.61,
+     "p95": 5.72
+    },
+    "ms_detect": {
+     "n": 29,
+     "mean": 5.302759,
+     "max": 5.35,
+     "p50": 5.31,
+     "p95": 5.32
+    },
+    "ms_runners": {
+     "n": 29,
+     "mean": 0.0,
+     "max": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "ms_publish": {
+     "n": 29,
+     "mean": 0.385172,
+     "max": 0.41,
+     "p50": 0.38,
+     "p95": 0.406
+    },
+    "ms_total": {
+     "n": 29,
+     "mean": 7.493793,
+     "max": 7.89,
+     "p50": 7.47,
+     "p95": 7.786
+    },
+    "ms_p95_total": {
+     "n": 29,
+     "mean": 12.598966,
+     "max": 17.01,
+     "p50": 12.33
+    },
+    "devices": {
+     "detector": "NPU",
+     "pose": "NPU",
+     "crop": "CPU",
+     "standby": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": "active",
+     "inferences": 2575,
+     "timeouts": 0,
+     "wait_ms_p50": 2.02,
+     "wait_ms_p99": 2.69
+    },
+    "memory_mb": [
+     584.6,
+     584.8
+    ]
+   },
+   "frame_latency_ms": {
+    "n": 901,
+    "mean": 7.842176,
+    "max": 43.5932,
+    "p50": 7.256,
+    "p95": 12.4255,
+    "p99": 14.2554
+   },
+   "people_per_frame": {
+    "2": 901
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 27.5,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 70.5
+   },
+   "log_notable": [
+    "2026-11-15 17:58:15.898 WARNING  engine posekiosk.core.config: protected setting perception.npu_crop_device is not at its default: 'CPU' (source: environment)",
+    "2026-11-15 17:58:20.966 INFO     engine posekiosk.perception.blazepose: pose 1920x1080: plain network on NPU (loaded from cache: False), crops on CPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'px_p95_frac': 0.003109, 'world_p",
+    "2026-11-15 17:58:21.353 INFO     engine posekiosk.perception.blazepose: detector 1920x1080: plain network on NPU (loaded from cache: False), crops on CPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'raw_rel_err': 0.00186}, 'vs_",
+    "2026-11-15 17:58:21.366 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'NPU', 'pose': 'NPU', 'crop': 'CPU', 'standby': 'GPU (fused)', 'degraded': []}"
+   ]
+  },
+  {
+   "config": "gpu_old",
+   "phase": "with_app",
+   "round": 1,
+   "env": {
+    "POSEKIOSK_CFG__PERCEPTION__DEVICES__DETECTOR": "[\"GPU\",\"CPU\"]",
+    "POSEKIOSK_CFG__PERCEPTION__DEVICES__POSE": "[\"GPU\",\"CPU\"]"
+   },
+   "load_before": {
+    "cpu_percent_1s": 45.6,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 70.6
+   },
+   "app_running": true,
+   "app_cpu_pct_of_core": 42.6,
+   "app_rss_mb": 247.9,
+   "perf_rows": 6,
+   "seconds": 30.0,
+   "engine_rss_mb": 478.1,
+   "cpu_pct_of_core": 42.0,
+   "cpu_ms_per_frame": 13.99,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "GPU/neural": 26.87
+     },
+     "GPU": 26.87,
+     "NPU": 0
+    },
+    "app": {
+     "by_engine": {
+      "GPU/3d": 3.46
+     },
+     "GPU": 3.46,
+     "NPU": 0
+    },
+    "all_processes": {
+     "GPU/3d": 3.47,
+     "GPU/copy": 0.01,
+     "GPU/neural": 26.87
+    }
+   },
+   "status": {
+    "n_status": 6,
+    "fps_pipeline": {
+     "n": 6,
+     "mean": 29.9875,
+     "max": 30.002,
+     "p50": 29.9975
+    },
+    "ms_pose": {
+     "n": 6,
+     "mean": 11.215,
+     "max": 11.26,
+     "p50": 11.245,
+     "p95": 11.26
+    },
+    "ms_landmarks": {
+     "n": 6,
+     "mean": 9.420833,
+     "max": 9.46,
+     "p50": 9.4275,
+     "p95": 9.455
+    },
+    "ms_detect": {
+     "n": 6,
+     "mean": 10.495,
+     "max": 10.54,
+     "p50": 10.5,
+     "p95": 10.5325
+    },
+    "ms_runners": {
+     "n": 6,
+     "mean": 0.0,
+     "max": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "ms_publish": {
+     "n": 6,
+     "mean": 0.395833,
+     "max": 0.405,
+     "p50": 0.4,
+     "p95": 0.40375
+    },
+    "ms_total": {
+     "n": 6,
+     "mean": 11.6375,
+     "max": 11.72,
+     "p50": 11.6675,
+     "p95": 11.71
+    },
+    "ms_p95_total": {
+     "n": 6,
+     "mean": 21.905,
+     "max": 22.13,
+     "p50": 21.975
+    },
+    "devices": {
+     "detector": "GPU (fused)",
+     "pose": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": null,
+     "inferences": null,
+     "timeouts": null,
+     "wait_ms_p50": null,
+     "wait_ms_p99": null
+    },
+    "memory_mb": [
+     477.9,
+     478.1
+    ]
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 17.9,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 71.5
+   },
+   "log_notable": [
+    "2026-11-15 17:59:04.434 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'GPU (fused)', 'pose': 'GPU (fused)', 'degraded': []}"
+   ]
+  },
+  {
+   "config": "npu_default",
+   "phase": "with_app",
+   "round": 1,
+   "env": {},
+   "load_before": {
+    "cpu_percent_1s": 56.1,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 71.8
+   },
+   "app_running": true,
+   "app_cpu_pct_of_core": 41.8,
+   "app_rss_mb": 251.6,
+   "perf_rows": 6,
+   "seconds": 30.0,
+   "engine_rss_mb": 591.6,
+   "cpu_pct_of_core": 33.1,
+   "cpu_ms_per_frame": 11.02,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "GPU/neural": 6475135650997.41,
+      "NPU/neural": 11.23
+     },
+     "GPU": 6475135650997.41,
+     "NPU": 11.23
+    },
+    "app": {
+     "by_engine": {
+      "GPU/3d": 3.73
+     },
+     "GPU": 3.73,
+     "NPU": 0
+    },
+    "all_processes": {
+     "GPU/3d": 3.73,
+     "GPU/copy": 0.01,
+     "GPU/neural": 6475135650997.41,
+     "NPU/neural": 11.23
+    }
+   },
+   "status": {
+    "n_status": 6,
+    "fps_pipeline": {
+     "n": 6,
+     "mean": 29.999333,
+     "max": 30.018,
+     "p50": 30.003
+    },
+    "ms_pose": {
+     "n": 6,
+     "mean": 10.091667,
+     "max": 10.21,
+     "p50": 10.085,
+     "p95": 10.1975
+    },
+    "ms_landmarks": {
+     "n": 6,
+     "mean": 8.371667,
+     "max": 8.51,
+     "p50": 8.36,
+     "p95": 8.5
+    },
+    "ms_detect": {
+     "n": 6,
+     "mean": 8.621667,
+     "max": 8.75,
+     "p50": 8.61,
+     "p95": 8.74
+    },
+    "ms_runners": {
+     "n": 6,
+     "mean": 0.0,
+     "max": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "ms_publish": {
+     "n": 6,
+     "mean": 0.386667,
+     "max": 0.41,
+     "p50": 0.385,
+     "p95": 0.405
+    },
+    "ms_total": {
+     "n": 6,
+     "mean": 10.51,
+     "max": 10.62,
+     "p50": 10.49,
+     "p95": 10.6175
+    },
+    "ms_p95_total": {
+     "n": 6,
+     "mean": 18.581667,
+     "max": 19.48,
+     "p50": 18.885
+    },
+    "devices": {
+     "detector": "NPU",
+     "pose": "NPU",
+     "crop": "GPU",
+     "standby": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": null,
+     "inferences": null,
+     "timeouts": null,
+     "wait_ms_p50": null,
+     "wait_ms_p99": null
+    },
+    "memory_mb": [
+     591.4,
+     591.6
+    ]
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 25.4,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 72.7
+   },
+   "log_notable": [
+    "2026-11-15 18:00:00.483 INFO     engine posekiosk.perception.blazepose: pose 1920x1080: plain network on NPU (loaded from cache: False), crops on GPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'px_p95_frac': 0.002439, 'world_p",
+    "2026-11-15 18:00:00.988 INFO     engine posekiosk.perception.blazepose: detector 1920x1080: plain network on NPU (loaded from cache: False), crops on GPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'raw_rel_err': 0.001965}, 'vs",
+    "2026-11-15 18:00:01.000 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'NPU', 'pose': 'NPU', 'crop': 'GPU', 'standby': 'GPU (fused)', 'degraded': []}"
+   ]
+  },
+  {
+   "config": "npu_cpucrop",
+   "phase": "with_app",
+   "round": 1,
+   "env": {
+    "POSEKIOSK_CFG__PERCEPTION__NPU_CROP_DEVICE": "CPU"
+   },
+   "load_before": {
+    "cpu_percent_1s": 14.6,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 72.7
+   },
+   "app_running": true,
+   "app_cpu_pct_of_core": 39.7,
+   "app_rss_mb": 247.5,
+   "perf_rows": 6,
+   "seconds": 30.0,
+   "engine_rss_mb": 592.4,
+   "cpu_pct_of_core": 31.8,
+   "cpu_ms_per_frame": 10.61,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "NPU/neural": 9.64
+     },
+     "GPU": 0,
+     "NPU": 9.64
+    },
+    "app": {
+     "by_engine": {
+      "GPU/3d": 5.94
+     },
+     "GPU": 5.94,
+     "NPU": 0
+    },
+    "all_processes": {
+     "GPU/3d": 5.95,
+     "GPU/copy": 0.02,
+     "NPU/neural": 9.64
+    }
+   },
+   "status": {
+    "n_status": 6,
+    "fps_pipeline": {
+     "n": 6,
+     "mean": 30.000333,
+     "max": 30.014,
+     "p50": 30.0
+    },
+    "ms_pose": {
+     "n": 6,
+     "mean": 7.055,
+     "max": 7.08,
+     "p50": 7.055,
+     "p95": 7.0775
+    },
+    "ms_landmarks": {
+     "n": 6,
+     "mean": 5.516667,
+     "max": 5.54,
+     "p50": 5.515,
+     "p95": 5.54
+    },
+    "ms_detect": {
+     "n": 6,
+     "mean": 5.21,
+     "max": 5.28,
+     "p50": 5.22,
+     "p95": 5.2675
+    },
+    "ms_runners": {
+     "n": 6,
+     "mean": 0.0,
+     "max": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "ms_publish": {
+     "n": 6,
+     "mean": 0.381667,
+     "max": 0.39,
+     "p50": 0.38,
+     "p95": 0.3875
+    },
+    "ms_total": {
+     "n": 6,
+     "mean": 7.46,
+     "max": 7.5,
+     "p50": 7.46,
+     "p95": 7.4975
+    },
+    "ms_p95_total": {
+     "n": 6,
+     "mean": 12.238333,
+     "max": 12.77,
+     "p50": 12.465
+    },
+    "devices": {
+     "detector": "NPU",
+     "pose": "NPU",
+     "crop": "CPU",
+     "standby": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": null,
+     "inferences": null,
+     "timeouts": null,
+     "wait_ms_p50": null,
+     "wait_ms_p99": null
+    },
+    "memory_mb": [
+     592.3,
+     592.4
+    ]
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 15.1,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 72.2
+   },
+   "log_notable": [
+    "2026-11-15 18:00:47.141 WARNING  engine posekiosk.core.config: protected setting perception.npu_crop_device is not at its default: 'CPU' (source: environment)",
+    "2026-11-15 18:00:52.734 INFO     engine posekiosk.perception.blazepose: pose 1920x1080: plain network on NPU (loaded from cache: False), crops on CPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'px_p95_frac': 0.003109, 'world_p",
+    "2026-11-15 18:00:53.170 INFO     engine posekiosk.perception.blazepose: detector 1920x1080: plain network on NPU (loaded from cache: False), crops on CPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'raw_rel_err': 0.00186}, 'vs_",
+    "2026-11-15 18:00:53.183 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'NPU', 'pose': 'NPU', 'crop': 'CPU', 'standby': 'GPU (fused)', 'degraded': []}"
+   ]
+  },
+  {
+   "config": "npu_cpucrop",
+   "phase": "alone",
+   "round": 2,
+   "env": {
+    "POSEKIOSK_CFG__PERCEPTION__NPU_CROP_DEVICE": "CPU"
+   },
+   "load_before": {
+    "cpu_percent_1s": 14.0,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 72.2
+   },
+   "connect_s": 3.3,
+   "seconds": 30.0,
+   "engine_rss_mb": 590.3,
+   "cpu_pct_of_core": 28.9,
+   "cpu_ms_per_frame": 9.64,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "NPU/neural": 9.6
+     },
+     "GPU": 0,
+     "NPU": 9.6
+    },
+    "all_processes": {
+     "GPU/3d": 0.04,
+     "NPU/neural": 9.6
+    }
+   },
+   "status": {
+    "n_status": 29,
+    "fps_pipeline": {
+     "n": 29,
+     "mean": 29.997586,
+     "max": 30.05,
+     "p50": 30.0
+    },
+    "ms_pose": {
+     "n": 29,
+     "mean": 6.924828,
+     "max": 7.0,
+     "p50": 6.92,
+     "p95": 6.976
+    },
+    "ms_landmarks": {
+     "n": 29,
+     "mean": 5.63069,
+     "max": 5.68,
+     "p50": 5.63,
+     "p95": 5.67
+    },
+    "ms_detect": {
+     "n": 29,
+     "mean": 5.300345,
+     "max": 5.34,
+     "p50": 5.3,
+     "p95": 5.328
+    },
+    "ms_runners": {
+     "n": 29,
+     "mean": 0.0,
+     "max": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "ms_publish": {
+     "n": 29,
+     "mean": 0.37,
+     "max": 0.37,
+     "p50": 0.37,
+     "p95": 0.37
+    },
+    "ms_total": {
+     "n": 29,
+     "mean": 7.31,
+     "max": 7.38,
+     "p50": 7.31,
+     "p95": 7.366
+    },
+    "ms_p95_total": {
+     "n": 29,
+     "mean": 11.936897,
+     "max": 12.62,
+     "p50": 12.31
+    },
+    "devices": {
+     "detector": "NPU",
+     "pose": "NPU",
+     "crop": "CPU",
+     "standby": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": "active",
+     "inferences": 2575,
+     "timeouts": 0,
+     "wait_ms_p50": 2.02,
+     "wait_ms_p99": 2.43
+    },
+    "memory_mb": [
+     590.2,
+     590.3
+    ]
+   },
+   "frame_latency_ms": {
+    "n": 900,
+    "mean": 7.441455,
+    "max": 12.981,
+    "p50": 7.11595,
+    "p95": 12.223625,
+    "p99": 12.79752
+   },
+   "people_per_frame": {
+    "2": 900
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 16.4,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 72.0
+   },
+   "log_notable": [
+    "2026-11-15 18:01:39.957 WARNING  engine posekiosk.core.config: protected setting perception.npu_crop_device is not at its default: 'CPU' (source: environment)",
+    "2026-11-15 18:01:44.901 INFO     engine posekiosk.perception.blazepose: pose 1920x1080: plain network on NPU (loaded from cache: False), crops on CPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'px_p95_frac': 0.003109, 'world_p",
+    "2026-11-15 18:01:45.284 INFO     engine posekiosk.perception.blazepose: detector 1920x1080: plain network on NPU (loaded from cache: False), crops on CPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'raw_rel_err': 0.00186}, 'vs_",
+    "2026-11-15 18:01:45.296 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'NPU', 'pose': 'NPU', 'crop': 'CPU', 'standby': 'GPU (fused)', 'degraded': []}"
+   ]
+  },
+  {
+   "config": "npu_default",
+   "phase": "alone",
+   "round": 2,
+   "env": {},
+   "load_before": {
+    "cpu_percent_1s": 18.3,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 72.0
+   },
+   "connect_s": 3.0,
+   "seconds": 30.0,
+   "engine_rss_mb": 601.0,
+   "cpu_pct_of_core": 27.3,
+   "cpu_ms_per_frame": 9.09,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "GPU/neural": 18.16,
+      "NPU/neural": 11.11
+     },
+     "GPU": 18.16,
+     "NPU": 11.11
+    },
+    "all_processes": {
+     "GPU/3d": 0.05,
+     "GPU/copy": 0.01,
+     "GPU/neural": 18.16,
+     "NPU/neural": 11.11
+    }
+   },
+   "status": {
+    "n_status": 29,
+    "fps_pipeline": {
+     "n": 29,
+     "mean": 29.998276,
+     "max": 30.08,
+     "p50": 30.0
+    },
+    "ms_pose": {
+     "n": 29,
+     "mean": 9.71,
+     "max": 9.89,
+     "p50": 9.71,
+     "p95": 9.846
+    },
+    "ms_landmarks": {
+     "n": 29,
+     "mean": 8.296897,
+     "max": 8.38,
+     "p50": 8.31,
+     "p95": 8.37
+    },
+    "ms_detect": {
+     "n": 29,
+     "mean": 7.905862,
+     "max": 8.07,
+     "p50": 7.9,
+     "p95": 8.03
+    },
+    "ms_runners": {
+     "n": 29,
+     "mean": 0.0,
+     "max": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "ms_publish": {
+     "n": 29,
+     "mean": 0.352759,
+     "max": 0.39,
+     "p50": 0.35,
+     "p95": 0.366
+    },
+    "ms_total": {
+     "n": 29,
+     "mean": 10.077241,
+     "max": 10.27,
+     "p50": 10.07,
+     "p95": 10.216
+    },
+    "ms_p95_total": {
+     "n": 29,
+     "mean": 16.707931,
+     "max": 18.37,
+     "p50": 17.18
+    },
+    "devices": {
+     "detector": "NPU",
+     "pose": "NPU",
+     "crop": "GPU",
+     "standby": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": "active",
+     "inferences": 2571,
+     "timeouts": 0,
+     "wait_ms_p50": 3.11,
+     "wait_ms_p99": 4.19
+    },
+    "memory_mb": [
+     600.7,
+     601.0
+    ]
+   },
+   "frame_latency_ms": {
+    "n": 901,
+    "mean": 10.393937,
+    "max": 19.8878,
+    "p50": 9.9023,
+    "p95": 17.2183,
+    "p99": 18.5792
+   },
+   "people_per_frame": {
+    "2": 901
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 41.4,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 71.4
+   },
+   "log_notable": [
+    "2026-11-15 18:02:30.392 INFO     engine posekiosk.perception.blazepose: pose 1920x1080: plain network on NPU (loaded from cache: False), crops on GPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'px_p95_frac': 0.002439, 'world_p",
+    "2026-11-15 18:02:30.788 INFO     engine posekiosk.perception.blazepose: detector 1920x1080: plain network on NPU (loaded from cache: False), crops on GPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'raw_rel_err': 0.001965}, 'vs",
+    "2026-11-15 18:02:30.801 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'NPU', 'pose': 'NPU', 'crop': 'GPU', 'standby': 'GPU (fused)', 'degraded': []}"
+   ]
+  },
+  {
+   "config": "gpu_old",
+   "phase": "alone",
+   "round": 2,
+   "env": {
+    "POSEKIOSK_CFG__PERCEPTION__DEVICES__DETECTOR": "[\"GPU\",\"CPU\"]",
+    "POSEKIOSK_CFG__PERCEPTION__DEVICES__POSE": "[\"GPU\",\"CPU\"]"
+   },
+   "load_before": {
+    "cpu_percent_1s": 20.6,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 71.4
+   },
+   "connect_s": 2.0,
+   "seconds": 30.0,
+   "engine_rss_mb": 479.9,
+   "cpu_pct_of_core": 37.2,
+   "cpu_ms_per_frame": 12.4,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "GPU/neural": 26.41
+     },
+     "GPU": 26.41,
+     "NPU": 0
+    },
+    "all_processes": {
+     "GPU/3d": 0.03,
+     "GPU/copy": 0.01,
+     "GPU/neural": 26.41
+    }
+   },
+   "status": {
+    "n_status": 30,
+    "fps_pipeline": {
+     "n": 30,
+     "mean": 29.994667,
+     "max": 30.09,
+     "p50": 30.0
+    },
+    "ms_pose": {
+     "n": 30,
+     "mean": 10.47,
+     "max": 10.73,
+     "p50": 10.44,
+     "p95": 10.6275
+    },
+    "ms_landmarks": {
+     "n": 30,
+     "mean": 8.976667,
+     "max": 9.04,
+     "p50": 8.98,
+     "p95": 9.03
+    },
+    "ms_detect": {
+     "n": 30,
+     "mean": 9.504667,
+     "max": 9.54,
+     "p50": 9.51,
+     "p95": 9.5355
+    },
+    "ms_runners": {
+     "n": 30,
+     "mean": 0.0,
+     "max": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "ms_publish": {
+     "n": 30,
+     "mean": 0.355333,
+     "max": 0.37,
+     "p50": 0.35,
+     "p95": 0.37
+    },
+    "ms_total": {
+     "n": 30,
+     "mean": 10.841333,
+     "max": 11.12,
+     "p50": 10.815,
+     "p95": 11.0165
+    },
+    "ms_p95_total": {
+     "n": 30,
+     "mean": 19.502333,
+     "max": 20.41,
+     "p50": 20.08
+    },
+    "devices": {
+     "detector": "GPU (fused)",
+     "pose": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": "unused",
+     "inferences": 0,
+     "timeouts": 0,
+     "wait_ms_p50": null,
+     "wait_ms_p99": null
+    },
+    "memory_mb": [
+     479.8,
+     479.9
+    ]
+   },
+   "frame_latency_ms": {
+    "n": 901,
+    "mean": 11.26437,
+    "max": 22.0508,
+    "p50": 10.6218,
+    "p95": 19.8793,
+    "p99": 20.4853
+   },
+   "people_per_frame": {
+    "2": 901
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 16.5,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 71.6
+   },
+   "log_notable": [
+    "2026-11-15 18:03:13.444 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'GPU (fused)', 'pose': 'GPU (fused)', 'degraded': []}"
+   ]
+  },
+  {
+   "config": "npu_cpucrop",
+   "phase": "with_app",
+   "round": 2,
+   "env": {
+    "POSEKIOSK_CFG__PERCEPTION__NPU_CROP_DEVICE": "CPU"
+   },
+   "load_before": {
+    "cpu_percent_1s": 17.4,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 71.5
+   },
+   "app_running": true,
+   "app_cpu_pct_of_core": 39.9,
+   "app_rss_mb": 248.3,
+   "perf_rows": 6,
+   "seconds": 30.0,
+   "engine_rss_mb": 589.7,
+   "cpu_pct_of_core": 32.9,
+   "cpu_ms_per_frame": 10.97,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "NPU/neural": 9.62
+     },
+     "GPU": 0,
+     "NPU": 9.62
+    },
+    "app": {
+     "by_engine": {
+      "GPU/3d": 5.93
+     },
+     "GPU": 5.93,
+     "NPU": 0
+    },
+    "all_processes": {
+     "GPU/3d": 5.93,
+     "GPU/copy": 0.01,
+     "NPU/neural": 9.62
+    }
+   },
+   "status": {
+    "n_status": 6,
+    "fps_pipeline": {
+     "n": 6,
+     "mean": 30.001333,
+     "max": 30.012,
+     "p50": 30.001
+    },
+    "ms_pose": {
+     "n": 6,
+     "mean": 7.0725,
+     "max": 7.11,
+     "p50": 7.0725,
+     "p95": 7.1025
+    },
+    "ms_landmarks": {
+     "n": 6,
+     "mean": 5.556667,
+     "max": 5.64,
+     "p50": 5.555,
+     "p95": 5.6225
+    },
+    "ms_detect": {
+     "n": 6,
+     "mean": 5.149167,
+     "max": 5.21,
+     "p50": 5.1375,
+     "p95": 5.2
+    },
+    "ms_runners": {
+     "n": 6,
+     "mean": 0.0,
+     "max": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "ms_publish": {
+     "n": 6,
+     "mean": 0.38,
+     "max": 0.38,
+     "p50": 0.38,
+     "p95": 0.38
+    },
+    "ms_total": {
+     "n": 6,
+     "mean": 7.474167,
+     "max": 7.54,
+     "p50": 7.4675,
+     "p95": 7.5275
+    },
+    "ms_p95_total": {
+     "n": 6,
+     "mean": 12.553333,
+     "max": 12.82,
+     "p50": 12.555
+    },
+    "devices": {
+     "detector": "NPU",
+     "pose": "NPU",
+     "crop": "CPU",
+     "standby": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": null,
+     "inferences": null,
+     "timeouts": null,
+     "wait_ms_p50": null,
+     "wait_ms_p99": null
+    },
+    "memory_mb": [
+     589.6,
+     589.7
+    ]
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 14.1,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 71.7
+   },
+   "log_notable": [
+    "2026-11-15 18:03:55.095 WARNING  engine posekiosk.core.config: protected setting perception.npu_crop_device is not at its default: 'CPU' (source: environment)",
+    "2026-11-15 18:04:00.324 INFO     engine posekiosk.perception.blazepose: pose 1920x1080: plain network on NPU (loaded from cache: False), crops on CPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'px_p95_frac': 0.003109, 'world_p",
+    "2026-11-15 18:04:00.731 INFO     engine posekiosk.perception.blazepose: detector 1920x1080: plain network on NPU (loaded from cache: False), crops on CPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'raw_rel_err': 0.00186}, 'vs_",
+    "2026-11-15 18:04:00.745 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'NPU', 'pose': 'NPU', 'crop': 'CPU', 'standby': 'GPU (fused)', 'degraded': []}"
+   ]
+  },
+  {
+   "config": "npu_default",
+   "phase": "with_app",
+   "round": 2,
+   "env": {},
+   "load_before": {
+    "cpu_percent_1s": 14.3,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 71.7
+   },
+   "app_running": true,
+   "app_cpu_pct_of_core": 40.9,
+   "app_rss_mb": 243.3,
+   "perf_rows": 6,
+   "seconds": 30.0,
+   "engine_rss_mb": 601.9,
+   "cpu_pct_of_core": 30.1,
+   "cpu_ms_per_frame": 10.03,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "GPU/neural": 17.3,
+      "NPU/neural": 11.26
+     },
+     "GPU": 17.3,
+     "NPU": 11.26
+    },
+    "app": {
+     "by_engine": {
+      "GPU/3d": 3.75
+     },
+     "GPU": 3.75,
+     "NPU": 0
+    },
+    "all_processes": {
+     "GPU/3d": 3.76,
+     "GPU/copy": 0.02,
+     "GPU/neural": 17.3,
+     "NPU/neural": 11.26
+    }
+   },
+   "status": {
+    "n_status": 6,
+    "fps_pipeline": {
+     "n": 6,
+     "mean": 29.992667,
+     "max": 30.014,
+     "p50": 30.001
+    },
+    "ms_pose": {
+     "n": 6,
+     "mean": 9.9475,
+     "max": 10.05,
+     "p50": 9.945,
+     "p95": 10.04
+    },
+    "ms_landmarks": {
+     "n": 6,
+     "mean": 8.381667,
+     "max": 8.44,
+     "p50": 8.37,
+     "p95": 8.4375
+    },
+    "ms_detect": {
+     "n": 6,
+     "mean": 8.298333,
+     "max": 8.39,
+     "p50": 8.31,
+     "p95": 8.3775
+    },
+    "ms_runners": {
+     "n": 6,
+     "mean": 0.0,
+     "max": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "ms_publish": {
+     "n": 6,
+     "mean": 0.37,
+     "max": 0.37,
+     "p50": 0.37,
+     "p95": 0.37
+    },
+    "ms_total": {
+     "n": 6,
+     "mean": 10.355,
+     "max": 10.43,
+     "p50": 10.375,
+     "p95": 10.425
+    },
+    "ms_p95_total": {
+     "n": 6,
+     "mean": 18.188333,
+     "max": 18.5,
+     "p50": 18.205
+    },
+    "devices": {
+     "detector": "NPU",
+     "pose": "NPU",
+     "crop": "GPU",
+     "standby": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": null,
+     "inferences": null,
+     "timeouts": null,
+     "wait_ms_p50": null,
+     "wait_ms_p99": null
+    },
+    "memory_mb": [
+     601.7,
+     601.9
+    ]
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 17.0,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 71.7
+   },
+   "log_notable": [
+    "2026-11-15 18:04:53.203 INFO     engine posekiosk.perception.blazepose: pose 1920x1080: plain network on NPU (loaded from cache: False), crops on GPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'px_p95_frac': 0.002439, 'world_p",
+    "2026-11-15 18:04:53.635 INFO     engine posekiosk.perception.blazepose: detector 1920x1080: plain network on NPU (loaded from cache: False), crops on GPU f32 (max error 0.000/255), standby GPU (fused); parity self-test ok: {'vs_cpu': {'raw_rel_err': 0.001965}, 'vs",
+    "2026-11-15 18:04:53.649 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'NPU', 'pose': 'NPU', 'crop': 'GPU', 'standby': 'GPU (fused)', 'degraded': []}"
+   ]
+  },
+  {
+   "config": "gpu_old",
+   "phase": "with_app",
+   "round": 2,
+   "env": {
+    "POSEKIOSK_CFG__PERCEPTION__DEVICES__DETECTOR": "[\"GPU\",\"CPU\"]",
+    "POSEKIOSK_CFG__PERCEPTION__DEVICES__POSE": "[\"GPU\",\"CPU\"]"
+   },
+   "load_before": {
+    "cpu_percent_1s": 12.8,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 71.7
+   },
+   "app_running": true,
+   "app_cpu_pct_of_core": 44.1,
+   "app_rss_mb": 247.8,
+   "perf_rows": 6,
+   "seconds": 30.0,
+   "engine_rss_mb": 479.5,
+   "cpu_pct_of_core": 41.4,
+   "cpu_ms_per_frame": 13.79,
+   "busy": {
+    "engine": {
+     "by_engine": {
+      "GPU/neural": 26.82
+     },
+     "GPU": 26.82,
+     "NPU": 0
+    },
+    "app": {
+     "by_engine": {
+      "GPU/3d": 3.54
+     },
+     "GPU": 3.54,
+     "NPU": 0
+    },
+    "all_processes": {
+     "GPU/3d": 3.55,
+     "GPU/copy": 0.01,
+     "GPU/neural": 26.82
+    }
+   },
+   "status": {
+    "n_status": 6,
+    "fps_pipeline": {
+     "n": 6,
+     "mean": 29.994833,
+     "max": 30.0,
+     "p50": 29.9965
+    },
+    "ms_pose": {
+     "n": 6,
+     "mean": 11.208333,
+     "max": 11.23,
+     "p50": 11.225,
+     "p95": 11.23
+    },
+    "ms_landmarks": {
+     "n": 6,
+     "mean": 9.465833,
+     "max": 9.5,
+     "p50": 9.465,
+     "p95": 9.49375
+    },
+    "ms_detect": {
+     "n": 6,
+     "mean": 10.221667,
+     "max": 10.34,
+     "p50": 10.2,
+     "p95": 10.3225
+    },
+    "ms_runners": {
+     "n": 6,
+     "mean": 0.0,
+     "max": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "ms_publish": {
+     "n": 6,
+     "mean": 0.378333,
+     "max": 0.39,
+     "p50": 0.38,
+     "p95": 0.3875
+    },
+    "ms_total": {
+     "n": 6,
+     "mean": 11.6175,
+     "max": 11.67,
+     "p50": 11.61,
+     "p95": 11.65875
+    },
+    "ms_p95_total": {
+     "n": 6,
+     "mean": 21.036667,
+     "max": 21.9,
+     "p50": 21.595
+    },
+    "devices": {
+     "detector": "GPU (fused)",
+     "pose": "GPU (fused)",
+     "degraded": []
+    },
+    "npu": {
+     "state": null,
+     "inferences": null,
+     "timeouts": null,
+     "wait_ms_p50": null,
+     "wait_ms_p99": null
+    },
+    "memory_mb": [
+     479.3,
+     479.5
+    ]
+   },
+   "engine_exit": 0,
+   "load_after": {
+    "cpu_percent_1s": 15.0,
+    "other_python": [
+     "keep_awake",
+     "keep_awake",
+     "pytest",
+     "pytest",
+     "python"
+    ],
+    "mem_used_pct": 71.7
+   },
+   "log_notable": [
+    "2026-11-15 18:05:43.618 INFO     engine posekiosk.perception.blazepose: 1920x1080 frames: {'detector': 'GPU (fused)', 'pose': 'GPU (fused)', 'degraded': []}"
+   ]
+  }
+ ],
+ "summary": {
+  "alone/gpu_old": {
+   "runs": 2,
+   "fps": 30.0,
+   "landmarks_ms": 8.98,
+   "detect_ms": 9.59,
+   "pose_ms": 10.5,
+   "total_ms": 10.89,
+   "p95_total_ms": 20.19,
+   "frame_latency_p50_p95_p99": [
+    10.69,
+    19.94,
+    22.8
+   ],
+   "cpu_ms_per_frame": 12.89,
+   "engine_gpu_pct": 26.33,
+   "engine_npu_pct": 0.0,
+   "app_gpu_pct": null,
+   "engine_rss_mb": 478.65,
+   "system_cpu_pct": 22.9,
+   "devices": {
+    "detector": "GPU (fused)",
+    "pose": "GPU (fused)",
+    "degraded": []
+   },
+   "exit_codes": [
+    0,
+    0
+   ]
+  },
+  "alone/npu_default": {
+   "runs": 2,
+   "fps": 30.0,
+   "landmarks_ms": 8.3,
+   "detect_ms": 8.01,
+   "pose_ms": 9.73,
+   "total_ms": 10.09,
+   "p95_total_ms": 17.11,
+   "frame_latency_p50_p95_p99": [
+    9.93,
+    17.3,
+    18.78
+   ],
+   "cpu_ms_per_frame": 9.37,
+   "engine_gpu_pct": 18.08,
+   "engine_npu_pct": 11.12,
+   "app_gpu_pct": null,
+   "engine_rss_mb": 598.5,
+   "system_cpu_pct": 25.55,
+   "devices": {
+    "detector": "NPU",
+    "pose": "NPU",
+    "crop": "GPU",
+    "standby": "GPU (fused)",
+    "degraded": []
+   },
+   "exit_codes": [
+    0,
+    0
+   ]
+  },
+  "alone/npu_cpucrop": {
+   "runs": 2,
+   "fps": 30.0,
+   "landmarks_ms": 5.62,
+   "detect_ms": 5.3,
+   "pose_ms": 7.0,
+   "total_ms": 7.39,
+   "p95_total_ms": 12.32,
+   "frame_latency_p50_p95_p99": [
+    7.19,
+    12.32,
+    13.53
+   ],
+   "cpu_ms_per_frame": 9.66,
+   "engine_gpu_pct": 0.0,
+   "engine_npu_pct": 9.63,
+   "app_gpu_pct": null,
+   "engine_rss_mb": 587.55,
+   "system_cpu_pct": 25.1,
+   "devices": {
+    "detector": "NPU",
+    "pose": "NPU",
+    "crop": "CPU",
+    "standby": "GPU (fused)",
+    "degraded": []
+   },
+   "exit_codes": [
+    0,
+    0
+   ]
+  },
+  "with_app/gpu_old": {
+   "runs": 2,
+   "fps": 30.0,
+   "landmarks_ms": 9.45,
+   "detect_ms": 10.35,
+   "pose_ms": 11.23,
+   "total_ms": 11.64,
+   "p95_total_ms": 21.79,
+   "frame_latency_p50_p95_p99": null,
+   "cpu_ms_per_frame": 13.89,
+   "engine_gpu_pct": 26.84,
+   "engine_npu_pct": 0.0,
+   "app_gpu_pct": 3.5,
+   "engine_rss_mb": 478.8,
+   "system_cpu_pct": 29.2,
+   "devices": {
+    "detector": "GPU (fused)",
+    "pose": "GPU (fused)",
+    "degraded": []
+   },
+   "exit_codes": [
+    0,
+    0
+   ]
+  },
+  "with_app/npu_default": {
+   "runs": 2,
+   "fps": 30.0,
+   "landmarks_ms": 8.36,
+   "detect_ms": 8.46,
+   "pose_ms": 10.02,
+   "total_ms": 10.43,
+   "p95_total_ms": 18.55,
+   "frame_latency_p50_p95_p99": null,
+   "cpu_ms_per_frame": 10.52,
+   "engine_gpu_pct": 17.3,
+   "engine_npu_pct": 11.25,
+   "app_gpu_pct": 3.74,
+   "engine_rss_mb": 596.75,
+   "system_cpu_pct": 35.2,
+   "devices": {
+    "detector": "NPU",
+    "pose": "NPU",
+    "crop": "GPU",
+    "standby": "GPU (fused)",
+    "degraded": []
+   },
+   "exit_codes": [
+    0,
+    0
+   ]
+  },
+  "with_app/npu_cpucrop": {
+   "runs": 2,
+   "fps": 30.0,
+   "landmarks_ms": 5.54,
+   "detect_ms": 5.18,
+   "pose_ms": 7.06,
+   "total_ms": 7.46,
+   "p95_total_ms": 12.51,
+   "frame_latency_p50_p95_p99": null,
+   "cpu_ms_per_frame": 10.79,
+   "engine_gpu_pct": 0.0,
+   "engine_npu_pct": 9.63,
+   "app_gpu_pct": 5.94,
+   "engine_rss_mb": 591.05,
+   "system_cpu_pct": 16.0,
+   "devices": {
+    "detector": "NPU",
+    "pose": "NPU",
+    "crop": "CPU",
+    "standby": "GPU (fused)",
+    "degraded": []
+   },
+   "exit_codes": [
+    0,
+    0
+   ]
+  }
+ }
+}

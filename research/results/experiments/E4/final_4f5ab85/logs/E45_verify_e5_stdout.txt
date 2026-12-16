@@ -1,0 +1,8 @@
+# 2026-11-15 22:25:25 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E4E5_verify.py --part e5 --run final_4f5ab85
+    repro S0_clean: 16 s, 396 rows, 0 instruction rows
+    repro S1_turned: 168 s, 2772 rows, 2304 instruction rows
+    repro S2_dropout: 65 s, 4356 rows, 2304 instruction rows
+    repro S3_truncation: 40 s, 4752 rows, 3132 instruction rows
+    repro S4_lowconf: 15 s, 5148 rows, 3132 instruction rows
+  E5 reproduction: 5148 of 5148 rows identical; instructions 2088 of 2088
+  E5 verification (e5) done in 314 s

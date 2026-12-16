@@ -1,0 +1,398 @@
+{
+ "variant": "halluc",
+ "visitors": [
+  0,
+  99
+ ],
+ "n_ref": 283,
+ "this run": {
+  "stats": {
+   "D_cam": {
+    "spearman_conf": -0.4682210714643098,
+    "spearman_rank": -0.42635972085899926,
+    "spearman_margin": 0.5531961161623794,
+    "auc": 0.880720955150773,
+    "precision_top_nref": 0.9293286219081273
+   },
+   "D_3d": {
+    "spearman_conf": -0.0016968340762891806,
+    "spearman_rank": 0.02000074735302925,
+    "spearman_margin": 0.11311337115734518,
+    "auc": 0.471490892392469,
+    "precision_top_nref": 0.8657243816254417
+   },
+   "joint": {
+    "spearman_conf": 0.01245748231613912,
+    "spearman_rank": 0.03182442545763688,
+    "spearman_margin": 0.06846275231997113,
+    "auc": 0.47550895453849684,
+    "precision_top_nref": 0.8551236749116607
+   },
+   "n2d_mean": {
+    "spearman_conf": -0.2795638040913652,
+    "spearman_rank": -0.31088215738194447,
+    "spearman_margin": 0.3638882771398109,
+    "auc": 0.7421552120006123,
+    "precision_top_nref": 0.8869257950530035
+   },
+   "n2d_max": {
+    "spearman_conf": -0.15287645317333698,
+    "spearman_rank": -0.17452166836398406,
+    "spearman_margin": 0.2592901588155877,
+    "auc": 0.6057324353283331,
+    "precision_top_nref": 0.8798586572438163
+   },
+   "n2d_vis_max": {
+    "spearman_conf": -0.4730992482341003,
+    "spearman_rank": -0.4515142375914932,
+    "spearman_margin": 0.5416827915812777,
+    "auc": 0.8857339660186744,
+    "precision_top_nref": 0.9257950530035336
+   },
+   "a2d_max": {
+    "spearman_conf": 0.020913208938600675,
+    "spearman_rank": 0.021548055031664137,
+    "spearman_margin": 0.054832015761613784,
+    "auc": 0.5067733047604469,
+    "precision_top_nref": 0.8586572438162544
+   },
+   "pose_omega0": {
+    "spearman_conf": -0.3830872343331641,
+    "spearman_rank": -0.4043235967128588,
+    "spearman_margin": 0.47986559955871366,
+    "auc": 0.7775524261441911,
+    "precision_top_nref": 0.9222614840989399
+   },
+   "pose_dist0": {
+    "spearman_conf": -0.23404024159827674,
+    "spearman_rank": -0.30003497381293487,
+    "spearman_margin": 0.4123580757559937,
+    "auc": 0.716630950558702,
+    "precision_top_nref": 0.8939929328621908
+   }
+  },
+  "n_confusable": 47,
+  "base_rate": 0.8553846153846154,
+  "precision_dcam3": 0.9293286219081273,
+  "two_way": {
+   "D_cam": {
+    "spearman_95": [
+     -0.6534554544215505,
+     -0.18067218975083452
+    ],
+    "auc_95": [
+     0.6674392132314181,
+     0.9559276782595079
+    ]
+   },
+   "D_3d": {
+    "spearman_95": [
+     -0.19069318391350293,
+     0.22974218205805305
+    ],
+    "auc_95": [
+     0.31662818571120926,
+     0.6689252223203467
+    ],
+    "ref_minus_this_spearman_95": [
+     -0.8347420202022672,
+     -0.07898506167238988
+    ],
+    "ref_minus_this_auc_95": [
+     0.06563994056372108,
+     0.6125908849760302
+    ]
+   },
+   "n2d_max": {
+    "spearman_95": [
+     -0.31948570582396524,
+     0.06459276847135732
+    ],
+    "auc_95": [
+     0.43628387559138476,
+     0.7929794837515426
+    ],
+    "ref_minus_this_spearman_95": [
+     -0.650566913946702,
+     0.021321171169335195
+    ],
+    "ref_minus_this_auc_95": [
+     -0.025485167162619154,
+     0.4548773493642897
+    ]
+   },
+   "n2d_vis_max": {
+    "spearman_95": [
+     -0.650620045127949,
+     -0.16245472156673121
+    ],
+    "auc_95": [
+     0.6373871771859222,
+     0.9502986085375602
+    ],
+    "ref_minus_this_spearman_95": [
+     -0.1032868328112403,
+     0.10649457008373335
+    ],
+    "ref_minus_this_auc_95": [
+     -0.08357756236586207,
+     0.08385802172383473
+    ]
+   },
+   "pose_dist0": {
+    "spearman_95": [
+     -0.5070248267861445,
+     0.15300886235748914
+    ],
+    "auc_95": [
+     0.34490158489958206,
+     0.8720674480359397
+    ],
+    "ref_minus_this_spearman_95": [
+     -0.49160228291518315,
+     -0.03859492698542933
+    ],
+    "ref_minus_this_auc_95": [
+     0.02248521552596,
+     0.4066632051510539
+    ]
+   }
+  },
+  "correct_rate": 0.8291846153846154,
+  "confusion_rate": 0.017323076923076924,
+  "reject_rate": 0.1534923076923077
+ },
+ "E6 run, same visitors": {
+  "stats": {
+   "D_cam": {
+    "spearman_conf": -0.43312624853875376,
+    "spearman_rank": -0.435627490714857,
+    "spearman_margin": 0.5148088172225663,
+    "auc": 0.8622164552095348,
+    "precision_top_nref": 0.9469964664310954
+   },
+   "D_3d": {
+    "spearman_conf": 0.07770968264543968,
+    "spearman_rank": 0.026568525952352352,
+    "spearman_margin": 0.1157673976396914,
+    "auc": 0.4022491349480969,
+    "precision_top_nref": 0.8904593639575972
+   },
+   "joint": {
+    "spearman_conf": 0.07865611365459022,
+    "spearman_rank": 0.04580014830821929,
+    "spearman_margin": 0.04809761078947086,
+    "auc": 0.42267397154940406,
+    "precision_top_nref": 0.8869257950530035
+   },
+   "n2d_mean": {
+    "spearman_conf": -0.29263257190659375,
+    "spearman_rank": -0.38056903658658137,
+    "spearman_margin": 0.4057077936832538,
+    "auc": 0.755767012687428,
+    "precision_top_nref": 0.911660777385159
+   },
+   "n2d_max": {
+    "spearman_conf": -0.12352427257431646,
+    "spearman_rank": -0.21341862898936345,
+    "spearman_margin": 0.2789628395698822,
+    "auc": 0.5913590926566705,
+    "precision_top_nref": 0.8975265017667845
+   },
+   "n2d_vis_max": {
+    "spearman_conf": -0.45227105241122284,
+    "spearman_rank": -0.4722333377016377,
+    "spearman_margin": 0.5208689256780636,
+    "auc": 0.8954728950403691,
+    "precision_top_nref": 0.9540636042402827
+   },
+   "a2d_max": {
+    "spearman_conf": 0.03642802385960856,
+    "spearman_rank": -0.04313223198734973,
+    "spearman_margin": 0.0604360270882124,
+    "auc": 0.47808535178777395,
+    "precision_top_nref": 0.8869257950530035
+   },
+   "pose_omega0": {
+    "spearman_conf": -0.3171803565805335,
+    "spearman_rank": -0.26190140496673087,
+    "spearman_margin": 0.3905498237930484,
+    "auc": 0.7950788158400616,
+    "precision_top_nref": 0.9399293286219081
+   },
+   "pose_dist0": {
+    "spearman_conf": -0.2383341554482912,
+    "spearman_rank": -0.22917197990470112,
+    "spearman_margin": 0.31526004857892514,
+    "auc": 0.7338523644752019,
+    "precision_top_nref": 0.9187279151943463
+   }
+  },
+  "n_confusable": 36,
+  "base_rate": 0.8892307692307693,
+  "precision_dcam3": 0.9469964664310954,
+  "two_way": {
+   "D_cam": {
+    "spearman_95": [
+     -0.6073119635790735,
+     -0.16456662735075245
+    ],
+    "auc_95": [
+     0.6722687484975193,
+     0.9639197669434375
+    ]
+   },
+   "D_3d": {
+    "spearman_95": [
+     -0.14476189443992668,
+     0.2856956925798371
+    ],
+    "auc_95": [
+     0.24309708161681848,
+     0.6694784319302237
+    ],
+    "ref_minus_this_spearman_95": [
+     -0.8411445105498504,
+     -0.09465094508669569
+    ],
+    "ref_minus_this_auc_95": [
+     0.14077150431508387,
+     0.683114856695029
+    ]
+   },
+   "n2d_max": {
+    "spearman_95": [
+     -0.30579773093639784,
+     0.06482986999722817
+    ],
+    "auc_95": [
+     0.42043268307584886,
+     0.825773960121683
+    ],
+    "ref_minus_this_spearman_95": [
+     -0.6272662881011483,
+     0.04540496923292545
+    ],
+    "ref_minus_this_auc_95": [
+     -0.07968886571752044,
+     0.509402750547803
+    ]
+   },
+   "n2d_vis_max": {
+    "spearman_95": [
+     -0.6117712150420325,
+     -0.20465857752509406
+    ],
+    "auc_95": [
+     0.717128630339206,
+     0.9646311023360954
+    ],
+    "ref_minus_this_spearman_95": [
+     -0.05469659014481424,
+     0.11383893201629182
+    ],
+    "ref_minus_this_auc_95": [
+     -0.12832849399922575,
+     0.045993859263287695
+    ]
+   },
+   "pose_dist0": {
+    "spearman_95": [
+     -0.4999299516872618,
+     0.1375776946321453
+    ],
+    "auc_95": [
+     0.35152042402042405,
+     0.9094563883407545
+    ],
+    "ref_minus_this_spearman_95": [
+     -0.467373128216764,
+     -0.0011029672235925738
+    ],
+    "ref_minus_this_auc_95": [
+     -0.006725296045322609,
+     0.4137351831960854
+    ]
+   }
+  },
+  "correct_rate": 0.8742769230769231,
+  "confusion_rate": 0.008246153846153846,
+  "reject_rate": 0.11747692307692308
+ },
+ "timing_s": 283.0,
+ "library_quiet_minutes_at_start": 136.0,
+ "posekiosk_sha256": {
+  "posekiosk/__init__.py": "fdc7acd0bada49266fb30c0f187cce67521f4ab359436899244e8ec67ca3136b",
+  "posekiosk/core/__init__.py": "84f6b1ad9fc39d463cb477a3c60b74eea3b43fef39a43f66923d38e3992ae565",
+  "posekiosk/core/camera.py": "a29f17a771f938c0a34783adf3461361a388d77f05810b278019bffd1d1d7197",
+  "posekiosk/core/paths.py": "ca71fccbd1a7aac21ff931effd302b0d9158a16ed281e9c573d7e59209f60efc",
+  "posekiosk/core/rot.py": "7fcdafa10948460a4f66746721bc907cea819ff1276418c822171515dcf81a2e",
+  "posekiosk/core/skeleton_def.py": "33a1d35333b5b33751a77aa5dea9a53eea411a45b2cdd5830754fa3c064f5d2b",
+  "posekiosk/core/types.py": "7619a0243e1549c3fdc9ea62eb9798bdd95e93d1e6fa76db7127db577d9e9679",
+  "posekiosk/engine/__init__.py": "c6e5344711bc23ce82a2668f2a18a04c25d26b501a821c4455634b2ac6f08d98",
+  "posekiosk/engine/body.py": "cb2d7c8fbc0ddab5509413096caa8f911725374a586c8cff7195b47e78e0023e",
+  "posekiosk/geometry/__init__.py": "0621faa50d3ad3ac5f5dc9fa9ac51ad6f6c5526d32ea1efa9ca8ce7748dde14f",
+  "posekiosk/geometry/filters.py": "05f292af9f5b02917da6dd5efebd7390589dce9cc72bbe51c9d434dedd7da281",
+  "posekiosk/geometry/floor.py": "532677d6268cea75126e5010d87d987d8634fca5beb9d7223f6aea588559546a",
+  "posekiosk/kinematics/__init__.py": "a29f4f77619b68dc430174e2396e708a576b97ba69e10915aa3b8d434f637b4e",
+  "posekiosk/kinematics/anatomy.py": "479eebbca4daa1268f2af9348685354836598e54a51527d0095cff649deba5e9",
+  "posekiosk/kinematics/body_volume.py": "5dea7318bccd8e58e0918efbfe8ca5f43b0f8482f96c349a1eefe99cbabe4537",
+  "posekiosk/kinematics/fk.py": "fe94449d140fd5980ed08a2b06aee7564e1750864188990ab80d7f4d8494cbd4",
+  "posekiosk/kinematics/limits.py": "8a1a09e3aaf943461b3eed5e3d30cefb2152c355bbcf15d9c1614664f56474fd",
+  "posekiosk/kinematics/poseops.py": "92fd7c2ce5b52dcd23b65b50cf9950b9f1b2bb7d5435966841e113cfcebee8d2",
+  "posekiosk/posekit/__init__.py": "24ee98ff2bb0949fca9655ef94dade9cfd2e55d766e24464b0ab699695f5c62c",
+  "posekiosk/posekit/compiler.py": "13a15ceec52e61e463669bff989e6a8d9e0036560bfb1625fb18d9fcfbdce4dd",
+  "posekiosk/posekit/io.py": "40897b7f3666d8d874e7e751942f3001286544962e9771b9fde0017cce9e77f7",
+  "posekiosk/posekit/schema.py": "04ae788a6a1385b88c0f03146f4b384d2e367321db21e67c2956e1d2dc0e382c",
+  "posekiosk/posekit/viewplan.py": "3c0c8bd7b64b3770de4d0d768b3d88e9215259f05586dea921c133dd5d205aa8",
+  "posekiosk/scoring/__init__.py": "b25832e1a143c298cdf0ba75450c8026693ec34c705f03b934f5570462389189",
+  "posekiosk/scoring/grade.py": "92f541f22cb0de7b937275ccf1b1782967909b2a3608b3c571df969ad7fa7e76",
+  "posekiosk/scoring/identify.py": "381fd6f461552dc6312cf77a8776ca55af5ca79eaee72530a257c89df48ab540",
+  "posekiosk/scoring/matcher.py": "22b9c6a04dbf7c1115a5edd5b5cfc6094d785ab2b655c62d7500e88d4055ea54"
+ },
+ "provenance": {
+  "posekiosk_sha256_at_start": {
+   "posekiosk/__init__.py": "fdc7acd0bada49266fb30c0f187cce67521f4ab359436899244e8ec67ca3136b",
+   "posekiosk/core/__init__.py": "84f6b1ad9fc39d463cb477a3c60b74eea3b43fef39a43f66923d38e3992ae565",
+   "posekiosk/core/camera.py": "a29f17a771f938c0a34783adf3461361a388d77f05810b278019bffd1d1d7197",
+   "posekiosk/core/paths.py": "ca71fccbd1a7aac21ff931effd302b0d9158a16ed281e9c573d7e59209f60efc",
+   "posekiosk/core/rot.py": "7fcdafa10948460a4f66746721bc907cea819ff1276418c822171515dcf81a2e",
+   "posekiosk/core/skeleton_def.py": "33a1d35333b5b33751a77aa5dea9a53eea411a45b2cdd5830754fa3c064f5d2b",
+   "posekiosk/core/types.py": "7619a0243e1549c3fdc9ea62eb9798bdd95e93d1e6fa76db7127db577d9e9679",
+   "posekiosk/engine/__init__.py": "c6e5344711bc23ce82a2668f2a18a04c25d26b501a821c4455634b2ac6f08d98",
+   "posekiosk/engine/body.py": "cb2d7c8fbc0ddab5509413096caa8f911725374a586c8cff7195b47e78e0023e",
+   "posekiosk/geometry/__init__.py": "0621faa50d3ad3ac5f5dc9fa9ac51ad6f6c5526d32ea1efa9ca8ce7748dde14f",
+   "posekiosk/geometry/filters.py": "05f292af9f5b02917da6dd5efebd7390589dce9cc72bbe51c9d434dedd7da281",
+   "posekiosk/geometry/floor.py": "532677d6268cea75126e5010d87d987d8634fca5beb9d7223f6aea588559546a",
+   "posekiosk/kinematics/__init__.py": "a29f4f77619b68dc430174e2396e708a576b97ba69e10915aa3b8d434f637b4e",
+   "posekiosk/kinematics/anatomy.py": "479eebbca4daa1268f2af9348685354836598e54a51527d0095cff649deba5e9",
+   "posekiosk/kinematics/body_volume.py": "5dea7318bccd8e58e0918efbfe8ca5f43b0f8482f96c349a1eefe99cbabe4537",
+   "posekiosk/kinematics/fk.py": "fe94449d140fd5980ed08a2b06aee7564e1750864188990ab80d7f4d8494cbd4",
+   "posekiosk/kinematics/limits.py": "8a1a09e3aaf943461b3eed5e3d30cefb2152c355bbcf15d9c1614664f56474fd",
+   "posekiosk/kinematics/poseops.py": "92fd7c2ce5b52dcd23b65b50cf9950b9f1b2bb7d5435966841e113cfcebee8d2",
+   "posekiosk/posekit/__init__.py": "24ee98ff2bb0949fca9655ef94dade9cfd2e55d766e24464b0ab699695f5c62c",
+   "posekiosk/posekit/compiler.py": "13a15ceec52e61e463669bff989e6a8d9e0036560bfb1625fb18d9fcfbdce4dd",
+   "posekiosk/posekit/io.py": "40897b7f3666d8d874e7e751942f3001286544962e9771b9fde0017cce9e77f7",
+   "posekiosk/posekit/schema.py": "04ae788a6a1385b88c0f03146f4b384d2e367321db21e67c2956e1d2dc0e382c",
+   "posekiosk/posekit/viewplan.py": "3c0c8bd7b64b3770de4d0d768b3d88e9215259f05586dea921c133dd5d205aa8",
+   "posekiosk/scoring/__init__.py": "b25832e1a143c298cdf0ba75450c8026693ec34c705f03b934f5570462389189",
+   "posekiosk/scoring/grade.py": "92f541f22cb0de7b937275ccf1b1782967909b2a3608b3c571df969ad7fa7e76",
+   "posekiosk/scoring/identify.py": "381fd6f461552dc6312cf77a8776ca55af5ca79eaee72530a257c89df48ab540",
+   "posekiosk/scoring/matcher.py": "22b9c6a04dbf7c1115a5edd5b5cfc6094d785ab2b655c62d7500e88d4055ea54"
+  },
+  "posekiosk_changed_during_run": [],
+  "library_changed_during_run": [],
+  "run_started": "2026-11-15 22:58:27",
+  "run_ended": "2026-11-15 23:03:10"
+ },
+ "environment": {
+  "python": "3.13.17",
+  "implementation": "CPython",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1",
+  "openvino": "2026.4.1 (installed, not used by E6)",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+  "executable": "<repo>\\.venv\\Scripts\\python.exe"
+ }
+}

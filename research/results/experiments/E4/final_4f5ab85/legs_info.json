@@ -1,0 +1,4510 @@
+{
+  "P18_15": {
+    "clasp_push_forward": {
+      "pull>push": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 85.8960952758789,
+        "weighted_active_excursion_deg": 58.524478912353516,
+        "omega_leg_at_facing": 0.7150580883026123,
+        "distinguishability_ratio": 4.692317485809326,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "push>pull": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 85.8960952758789,
+        "weighted_active_excursion_deg": 58.524478912353516,
+        "omega_leg_at_facing": 0.8169370293617249,
+        "distinguishability_ratio": 6.508237361907959,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "cross_body_shoulder": {
+      "neutral>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.3927230834961,
+        "omega_leg_at_facing": 0.568301796913147,
+        "distinguishability_ratio": 12.35290813446045,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.3927230834961,
+        "omega_leg_at_facing": 0.6725512146949768,
+        "distinguishability_ratio": 14.382342338562012,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.39271545410156,
+        "omega_leg_at_facing": 0.5683016180992126,
+        "distinguishability_ratio": 12.352907180786133,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.39271545410156,
+        "omega_leg_at_facing": 0.672551155090332,
+        "distinguishability_ratio": 14.382339477539062,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "crossed_leg_fold": {
+      "neutral>fold": {
+        "n_active_segments": 3,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.5305270552635193,
+        "distinguishability_ratio": 10.290814399719238,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "fold>neutral": {
+        "n_active_segments": 3,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.8072154521942139,
+        "distinguishability_ratio": 12.807416915893555,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "neutral>fold~m": {
+        "n_active_segments": 3,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.7127216458320618,
+        "distinguishability_ratio": 10.290814399719238,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "fold~m>neutral": {
+        "n_active_segments": 3,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.8072154521942139,
+        "distinguishability_ratio": 12.807416915893555,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      }
+    },
+    "forward_lunge_hold": {
+      "neutral>left": {
+        "n_active_segments": 10,
+        "n_active_relations": 3,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.50429153442383,
+        "omega_leg_at_facing": 0.5402596592903137,
+        "distinguishability_ratio": 7.438030242919922,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "r_thigh",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.50429153442383,
+        "omega_leg_at_facing": 0.7074611783027649,
+        "distinguishability_ratio": 6.5357794761657715,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "r_thigh",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 10,
+        "n_active_relations": 3,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.504295349121094,
+        "omega_leg_at_facing": 0.5197062492370605,
+        "distinguishability_ratio": 7.384119987487793,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "l_foot",
+          "l_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.504295349121094,
+        "omega_leg_at_facing": 0.5406568050384521,
+        "distinguishability_ratio": 6.528099536895752,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "l_foot",
+          "l_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "goalpost_chest_opener": {
+      "neutral>open": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 180.0,
+        "weighted_active_excursion_deg": 141.07936096191406,
+        "omega_leg_at_facing": 0.8510306477546692,
+        "distinguishability_ratio": 14.661273002624512,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "open>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 180.0,
+        "weighted_active_excursion_deg": 141.07936096191406,
+        "omega_leg_at_facing": 0.8567048907279968,
+        "distinguishability_ratio": 14.986499786376953,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "hands_behind_back_opener": {
+      "neutral>open": {
+        "n_active_segments": 7,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 34.57123947143555,
+        "weighted_active_excursion_deg": 33.11356735229492,
+        "omega_leg_at_facing": 0.5942667722702026,
+        "distinguishability_ratio": 3.1634087562561035,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "open>bow": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.00005340576172,
+        "weighted_active_excursion_deg": 42.75432586669922,
+        "omega_leg_at_facing": 0.5564772486686707,
+        "distinguishability_ratio": 4.720123291015625,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "bow>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 53.65312576293945,
+        "weighted_active_excursion_deg": 43.01953125,
+        "omega_leg_at_facing": 0.5440646409988403,
+        "distinguishability_ratio": 4.8887505531311035,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "knee_lift_march": {
+      "neutral>left": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7553550004959106,
+        "distinguishability_ratio": 6.165163040161133,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_thigh"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.8231593370437622,
+        "distinguishability_ratio": 6.673696041107178,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_thigh"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7326899170875549,
+        "distinguishability_ratio": 5.995174884796143,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "r_thigh"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7983795404434204,
+        "distinguishability_ratio": 6.487847328186035,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "r_thigh"
+        ]
+      }
+    },
+    "neck_extension_flexion": {
+      "hands>up": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 45.000003814697266,
+        "weighted_active_excursion_deg": 42.33415985107422,
+        "omega_leg_at_facing": 0.7096065282821655,
+        "distinguishability_ratio": 3.374870777130127,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      },
+      "up>down": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 86.99999237060547,
+        "weighted_active_excursion_deg": 82.15654754638672,
+        "omega_leg_at_facing": 0.7138364911079407,
+        "distinguishability_ratio": 6.168064117431641,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      },
+      "down>hands": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 42.000003814697266,
+        "weighted_active_excursion_deg": 39.96946334838867,
+        "omega_leg_at_facing": 0.718132734298706,
+        "distinguishability_ratio": 3.2118282318115234,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      }
+    },
+    "neck_side_tilt": {
+      "neutral>left": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.876854419708252,
+        "distinguishability_ratio": 2.9863107204437256,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.889212429523468,
+        "distinguishability_ratio": 2.9856314659118652,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.876854419708252,
+        "distinguishability_ratio": 2.9863107204437256,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.889212429523468,
+        "distinguishability_ratio": 2.9856314659118652,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      }
+    },
+    "overhead_reach": {
+      "neutral>up": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 163.9152374267578,
+        "weighted_active_excursion_deg": 163.91522216796875,
+        "omega_leg_at_facing": 0.792160153388977,
+        "distinguishability_ratio": 13.844574928283691,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "up>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 163.9152374267578,
+        "weighted_active_excursion_deg": 163.91522216796875,
+        "omega_leg_at_facing": 0.903287410736084,
+        "distinguishability_ratio": 15.413995742797852,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "overhead_triceps": {
+      "neutral>left": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.627501904964447,
+        "distinguishability_ratio": 15.053424835205078,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.7781635522842407,
+        "distinguishability_ratio": 15.983574867248535,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.6275018453598022,
+        "distinguishability_ratio": 15.053422927856445,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.778163492679596,
+        "distinguishability_ratio": 15.983574867248535,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "side_lunge": {
+      "wide>left": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.6316432356834412,
+        "distinguishability_ratio": 3.3659396171569824,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_thigh",
+          "l_shin"
+        ]
+      },
+      "left>wide": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.6595855951309204,
+        "distinguishability_ratio": 3.8304951190948486,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_thigh",
+          "l_shin"
+        ]
+      },
+      "wide>left~m": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.6316432356834412,
+        "distinguishability_ratio": 3.3659396171569824,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "r_thigh",
+          "r_shin"
+        ]
+      },
+      "left~m>wide": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.6595855951309204,
+        "distinguishability_ratio": 3.830496311187744,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "r_thigh",
+          "r_shin"
+        ]
+      }
+    },
+    "standing_knee_hug": {
+      "neutral>left": {
+        "n_active_segments": 7,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.4378010630607605,
+        "distinguishability_ratio": 8.325392723083496,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.5250265002250671,
+        "distinguishability_ratio": 8.974869728088379,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 7,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.436543732881546,
+        "distinguishability_ratio": 8.110445976257324,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.47476840019226074,
+        "distinguishability_ratio": 8.770572662353516,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "standing_quad_stretch": {
+      "neutral>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.3239649832248688,
+        "distinguishability_ratio": 9.012937545776367,
+        "distinguishability_element": "l_instep",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_shin",
+          "l_foot",
+          "l_instep",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.3586115837097168,
+        "distinguishability_ratio": 13.522594451904297,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_shin",
+          "l_foot",
+          "l_instep",
+          "r_hand"
+        ]
+      },
+      "neutral~m>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.845005214214325,
+        "distinguishability_ratio": 13.384209632873535,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand"
+        ]
+      },
+      "left~m>neutral~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.8191807270050049,
+        "distinguishability_ratio": 13.54448413848877,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand"
+        ]
+      }
+    },
+    "standing_side_bend": {
+      "hips>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.8725039958953857,
+        "distinguishability_ratio": 13.321403503417969,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>hips": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.9007418155670166,
+        "distinguishability_ratio": 13.993803024291992,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "hips>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.872503936290741,
+        "distinguishability_ratio": 13.321403503417969,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>hips": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.9007418155670166,
+        "distinguishability_ratio": 13.993803024291992,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "star_stretch": {
+      "neutral>star": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 134.99996948242188,
+        "weighted_active_excursion_deg": 134.99996948242188,
+        "omega_leg_at_facing": 0.8746771812438965,
+        "distinguishability_ratio": 12.578438758850098,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "star>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 134.99996948242188,
+        "weighted_active_excursion_deg": 134.99996948242188,
+        "omega_leg_at_facing": 0.9142279624938965,
+        "distinguishability_ratio": 12.7946138381958,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "wide_fold_clasp": {
+      "neutral>clasp": {
+        "n_active_segments": 10,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 32.781822204589844,
+        "weighted_active_excursion_deg": 27.537633895874023,
+        "omega_leg_at_facing": 0.6780565977096558,
+        "distinguishability_ratio": 3.088064432144165,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "r_shin",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "clasp>fold": {
+        "n_active_segments": 9,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 100.41231536865234,
+        "weighted_active_excursion_deg": 94.92115020751953,
+        "omega_leg_at_facing": 0.7793881893157959,
+        "distinguishability_ratio": 9.712220191955566,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "trunk",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "fold>clasp": {
+        "n_active_segments": 9,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 100.41231536865234,
+        "weighted_active_excursion_deg": 94.92115020751953,
+        "omega_leg_at_facing": 0.6717787384986877,
+        "distinguishability_ratio": 11.885479927062988,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "trunk",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "clasp>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 32.781822204589844,
+        "weighted_active_excursion_deg": 27.537633895874023,
+        "omega_leg_at_facing": 0.7375537753105164,
+        "distinguishability_ratio": 3.021517753601074,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "r_shin",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "wide_squat_shoulder_twist": {
+      "squat>press_left": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.3842311203479767,
+        "distinguishability_ratio": 4.916562080383301,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "press_left>squat": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.7613162398338318,
+        "distinguishability_ratio": 5.1955060958862305,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "squat>press_left~m": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.3842310607433319,
+        "distinguishability_ratio": 4.916562080383301,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "press_left~m>squat": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.7613162994384766,
+        "distinguishability_ratio": 5.1955060958862305,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      }
+    },
+    "probe_wrist_flexion": {
+      "reach>flex": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.7458174824714661,
+        "distinguishability_ratio": 3.616044521331787,
+        "distinguishability_element": "l_hand",
+        "active_segments": [
+          "l_hand"
+        ]
+      },
+      "flex>reach": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.8677113652229309,
+        "distinguishability_ratio": 4.119872570037842,
+        "distinguishability_element": "l_hand",
+        "active_segments": [
+          "l_hand"
+        ]
+      },
+      "reach~m>flex~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.7458164691925049,
+        "distinguishability_ratio": 3.6160404682159424,
+        "distinguishability_element": "r_hand",
+        "active_segments": [
+          "r_hand"
+        ]
+      },
+      "flex~m>reach~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.8677105903625488,
+        "distinguishability_ratio": 4.119869232177734,
+        "distinguishability_element": "r_hand",
+        "active_segments": [
+          "r_hand"
+        ]
+      }
+    }
+  },
+  "P20_20": {
+    "clasp_push_forward": {
+      "pull>push": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 85.8960952758789,
+        "weighted_active_excursion_deg": 58.524478912353516,
+        "omega_leg_at_facing": 0.7212527394294739,
+        "distinguishability_ratio": 4.863316535949707,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "push>pull": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 85.8960952758789,
+        "weighted_active_excursion_deg": 58.524478912353516,
+        "omega_leg_at_facing": 0.806315004825592,
+        "distinguishability_ratio": 6.348011493682861,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "cross_body_shoulder": {
+      "neutral>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.3927230834961,
+        "omega_leg_at_facing": 0.5369877815246582,
+        "distinguishability_ratio": 11.655587196350098,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.3927230834961,
+        "omega_leg_at_facing": 0.6385674476623535,
+        "distinguishability_ratio": 13.98153305053711,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.39271545410156,
+        "omega_leg_at_facing": 0.5369877815246582,
+        "distinguishability_ratio": 11.655591011047363,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.39271545410156,
+        "omega_leg_at_facing": 0.6385674476623535,
+        "distinguishability_ratio": 13.981531143188477,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "crossed_leg_fold": {
+      "neutral>fold": {
+        "n_active_segments": 3,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.5553810000419617,
+        "distinguishability_ratio": 10.442947387695312,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "fold>neutral": {
+        "n_active_segments": 3,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.6732044219970703,
+        "distinguishability_ratio": 13.18750286102295,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "neutral>fold~m": {
+        "n_active_segments": 3,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.5553810000419617,
+        "distinguishability_ratio": 10.442947387695312,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "fold~m>neutral": {
+        "n_active_segments": 3,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.6732044219970703,
+        "distinguishability_ratio": 13.18750286102295,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      }
+    },
+    "forward_lunge_hold": {
+      "neutral>left": {
+        "n_active_segments": 10,
+        "n_active_relations": 3,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.50429153442383,
+        "omega_leg_at_facing": 0.530859112739563,
+        "distinguishability_ratio": 7.157021999359131,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "r_thigh",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.50429153442383,
+        "omega_leg_at_facing": 0.6919761300086975,
+        "distinguishability_ratio": 6.410433769226074,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "r_thigh",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 10,
+        "n_active_relations": 3,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.504295349121094,
+        "omega_leg_at_facing": 0.5054493546485901,
+        "distinguishability_ratio": 7.12034273147583,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "l_foot",
+          "l_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.504295349121094,
+        "omega_leg_at_facing": 0.5309299230575562,
+        "distinguishability_ratio": 6.408932209014893,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "l_foot",
+          "l_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "goalpost_chest_opener": {
+      "neutral>open": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 180.0,
+        "weighted_active_excursion_deg": 141.07936096191406,
+        "omega_leg_at_facing": 0.8203610181808472,
+        "distinguishability_ratio": 13.788005828857422,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "open>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 180.0,
+        "weighted_active_excursion_deg": 141.07936096191406,
+        "omega_leg_at_facing": 0.844717264175415,
+        "distinguishability_ratio": 14.555305480957031,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "hands_behind_back_opener": {
+      "neutral>open": {
+        "n_active_segments": 7,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 34.57123947143555,
+        "weighted_active_excursion_deg": 33.11356735229492,
+        "omega_leg_at_facing": 0.5863733887672424,
+        "distinguishability_ratio": 3.439365863800049,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "open>bow": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.00005340576172,
+        "weighted_active_excursion_deg": 42.75432586669922,
+        "omega_leg_at_facing": 0.5033377408981323,
+        "distinguishability_ratio": 4.508429050445557,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "bow>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 53.65312576293945,
+        "weighted_active_excursion_deg": 43.01953125,
+        "omega_leg_at_facing": 0.6483196020126343,
+        "distinguishability_ratio": 4.7468061447143555,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "knee_lift_march": {
+      "neutral>left": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7342309951782227,
+        "distinguishability_ratio": 6.006732940673828,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_thigh"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.800671398639679,
+        "distinguishability_ratio": 6.505036354064941,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_thigh"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7105355262756348,
+        "distinguishability_ratio": 5.82901668548584,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "r_thigh"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7831515073776245,
+        "distinguishability_ratio": 6.3736371994018555,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "r_thigh"
+        ]
+      }
+    },
+    "neck_extension_flexion": {
+      "hands>up": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 45.000003814697266,
+        "weighted_active_excursion_deg": 42.33415985107422,
+        "omega_leg_at_facing": 0.7646836042404175,
+        "distinguishability_ratio": 3.6864397525787354,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      },
+      "up>down": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 86.99999237060547,
+        "weighted_active_excursion_deg": 82.15654754638672,
+        "omega_leg_at_facing": 0.7030264735221863,
+        "distinguishability_ratio": 5.9224324226379395,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      },
+      "down>hands": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 42.000003814697266,
+        "weighted_active_excursion_deg": 39.96946334838867,
+        "omega_leg_at_facing": 0.6821314692497253,
+        "distinguishability_ratio": 3.0803771018981934,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      }
+    },
+    "neck_side_tilt": {
+      "neutral>left": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.8484405875205994,
+        "distinguishability_ratio": 2.9663467407226562,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.8781193494796753,
+        "distinguishability_ratio": 2.9619460105895996,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.848440408706665,
+        "distinguishability_ratio": 2.96634578704834,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.8781191110610962,
+        "distinguishability_ratio": 2.961945056915283,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      }
+    },
+    "overhead_reach": {
+      "neutral>up": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 163.9152374267578,
+        "weighted_active_excursion_deg": 163.91522216796875,
+        "omega_leg_at_facing": 0.7505102753639221,
+        "distinguishability_ratio": 13.039152145385742,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "up>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 163.9152374267578,
+        "weighted_active_excursion_deg": 163.91522216796875,
+        "omega_leg_at_facing": 0.8802970051765442,
+        "distinguishability_ratio": 15.05363655090332,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "overhead_triceps": {
+      "neutral>left": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.6012225151062012,
+        "distinguishability_ratio": 15.084884643554688,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.7552750706672668,
+        "distinguishability_ratio": 15.582222938537598,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.6012225151062012,
+        "distinguishability_ratio": 15.084884643554688,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.7552750110626221,
+        "distinguishability_ratio": 15.582222938537598,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "side_lunge": {
+      "wide>left": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.672537088394165,
+        "distinguishability_ratio": 3.386892557144165,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_thigh",
+          "l_shin"
+        ]
+      },
+      "left>wide": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.7033395171165466,
+        "distinguishability_ratio": 3.780139207839966,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_thigh",
+          "l_shin"
+        ]
+      },
+      "wide>left~m": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.6725371479988098,
+        "distinguishability_ratio": 3.3868935108184814,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "r_thigh",
+          "r_shin"
+        ]
+      },
+      "left~m>wide": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.7033394575119019,
+        "distinguishability_ratio": 3.780139684677124,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "r_thigh",
+          "r_shin"
+        ]
+      }
+    },
+    "standing_knee_hug": {
+      "neutral>left": {
+        "n_active_segments": 7,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.41948941349983215,
+        "distinguishability_ratio": 7.905013084411621,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.5124640464782715,
+        "distinguishability_ratio": 8.580224990844727,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 7,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.423575758934021,
+        "distinguishability_ratio": 7.654205322265625,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.463113009929657,
+        "distinguishability_ratio": 8.330406188964844,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "standing_quad_stretch": {
+      "neutral>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.26963725686073303,
+        "distinguishability_ratio": 8.625435829162598,
+        "distinguishability_element": "l_instep",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_shin",
+          "l_foot",
+          "l_instep",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.35531577467918396,
+        "distinguishability_ratio": 13.141763687133789,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_shin",
+          "l_foot",
+          "l_instep",
+          "r_hand"
+        ]
+      },
+      "neutral~m>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.8114591240882874,
+        "distinguishability_ratio": 12.706583976745605,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand"
+        ]
+      },
+      "left~m>neutral~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.814905047416687,
+        "distinguishability_ratio": 13.136310577392578,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand"
+        ]
+      }
+    },
+    "standing_side_bend": {
+      "hips>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.8515194058418274,
+        "distinguishability_ratio": 12.964539527893066,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>hips": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.9061139822006226,
+        "distinguishability_ratio": 13.680608749389648,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "hips>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.8515194058418274,
+        "distinguishability_ratio": 12.96453857421875,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>hips": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.9061139225959778,
+        "distinguishability_ratio": 13.6806058883667,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "star_stretch": {
+      "neutral>star": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 134.99996948242188,
+        "weighted_active_excursion_deg": 134.99996948242188,
+        "omega_leg_at_facing": 0.8518004417419434,
+        "distinguishability_ratio": 12.360067367553711,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "star>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 134.99996948242188,
+        "weighted_active_excursion_deg": 134.99996948242188,
+        "omega_leg_at_facing": 0.9015414118766785,
+        "distinguishability_ratio": 12.638870239257812,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "wide_fold_clasp": {
+      "neutral>clasp": {
+        "n_active_segments": 10,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 32.781822204589844,
+        "weighted_active_excursion_deg": 27.537633895874023,
+        "omega_leg_at_facing": 0.6747117638587952,
+        "distinguishability_ratio": 3.1548399925231934,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "r_shin",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "clasp>fold": {
+        "n_active_segments": 9,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 100.41231536865234,
+        "weighted_active_excursion_deg": 94.92115020751953,
+        "omega_leg_at_facing": 0.7945044040679932,
+        "distinguishability_ratio": 9.746814727783203,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "trunk",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "fold>clasp": {
+        "n_active_segments": 9,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 100.41231536865234,
+        "weighted_active_excursion_deg": 94.92115020751953,
+        "omega_leg_at_facing": 0.6625571250915527,
+        "distinguishability_ratio": 11.554814338684082,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "trunk",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "clasp>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 32.781822204589844,
+        "weighted_active_excursion_deg": 27.537633895874023,
+        "omega_leg_at_facing": 0.7247649431228638,
+        "distinguishability_ratio": 3.01747989654541,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "r_shin",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "wide_squat_shoulder_twist": {
+      "squat>press_left": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.4105309247970581,
+        "distinguishability_ratio": 4.940191268920898,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "press_left>squat": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.7885766625404358,
+        "distinguishability_ratio": 5.2023515701293945,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "squat>press_left~m": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.4105307161808014,
+        "distinguishability_ratio": 4.940191268920898,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "press_left~m>squat": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.7885762453079224,
+        "distinguishability_ratio": 5.2023515701293945,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      }
+    },
+    "probe_wrist_flexion": {
+      "reach>flex": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.7483392953872681,
+        "distinguishability_ratio": 3.6264681816101074,
+        "distinguishability_element": "l_hand",
+        "active_segments": [
+          "l_hand"
+        ]
+      },
+      "flex>reach": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.8642839193344116,
+        "distinguishability_ratio": 4.105705738067627,
+        "distinguishability_element": "l_hand",
+        "active_segments": [
+          "l_hand"
+        ]
+      },
+      "reach~m>flex~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.7483405470848083,
+        "distinguishability_ratio": 3.6264734268188477,
+        "distinguishability_element": "r_hand",
+        "active_segments": [
+          "r_hand"
+        ]
+      },
+      "flex~m>reach~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.8642851710319519,
+        "distinguishability_ratio": 4.105710983276367,
+        "distinguishability_element": "r_hand",
+        "active_segments": [
+          "r_hand"
+        ]
+      }
+    }
+  },
+  "P22_28": {
+    "clasp_push_forward": {
+      "pull>push": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 85.8960952758789,
+        "weighted_active_excursion_deg": 58.524478912353516,
+        "omega_leg_at_facing": 0.7300108075141907,
+        "distinguishability_ratio": 5.077214241027832,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "push>pull": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 85.8960952758789,
+        "weighted_active_excursion_deg": 58.524478912353516,
+        "omega_leg_at_facing": 0.7993396520614624,
+        "distinguishability_ratio": 6.267727851867676,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "cross_body_shoulder": {
+      "neutral>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.3927230834961,
+        "omega_leg_at_facing": 0.5101170539855957,
+        "distinguishability_ratio": 11.016169548034668,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.3927230834961,
+        "omega_leg_at_facing": 0.6116153597831726,
+        "distinguishability_ratio": 13.575599670410156,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.39271545410156,
+        "omega_leg_at_facing": 0.5101169943809509,
+        "distinguishability_ratio": 11.016169548034668,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.39271545410156,
+        "omega_leg_at_facing": 0.6116152405738831,
+        "distinguishability_ratio": 13.575599670410156,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "crossed_leg_fold": {
+      "neutral>fold": {
+        "n_active_segments": 3,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.5755115151405334,
+        "distinguishability_ratio": 11.152442932128906,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "fold>neutral": {
+        "n_active_segments": 3,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.6652936935424805,
+        "distinguishability_ratio": 13.04036808013916,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "neutral>fold~m": {
+        "n_active_segments": 3,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.5755115151405334,
+        "distinguishability_ratio": 11.152442932128906,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "fold~m>neutral": {
+        "n_active_segments": 3,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.6652936935424805,
+        "distinguishability_ratio": 13.04036808013916,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      }
+    },
+    "forward_lunge_hold": {
+      "neutral>left": {
+        "n_active_segments": 10,
+        "n_active_relations": 3,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.50429153442383,
+        "omega_leg_at_facing": 0.5173397660255432,
+        "distinguishability_ratio": 6.871354103088379,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "r_thigh",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.50429153442383,
+        "omega_leg_at_facing": 0.6734426021575928,
+        "distinguishability_ratio": 6.269516944885254,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "r_thigh",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 10,
+        "n_active_relations": 3,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.504295349121094,
+        "omega_leg_at_facing": 0.4913950562477112,
+        "distinguishability_ratio": 6.850414752960205,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "l_foot",
+          "l_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.504295349121094,
+        "omega_leg_at_facing": 0.5109903812408447,
+        "distinguishability_ratio": 6.272984504699707,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "l_foot",
+          "l_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "goalpost_chest_opener": {
+      "neutral>open": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 180.0,
+        "weighted_active_excursion_deg": 141.07936096191406,
+        "omega_leg_at_facing": 0.7951849102973938,
+        "distinguishability_ratio": 13.039786338806152,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "open>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 180.0,
+        "weighted_active_excursion_deg": 141.07936096191406,
+        "omega_leg_at_facing": 0.8380763530731201,
+        "distinguishability_ratio": 14.17553997039795,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "hands_behind_back_opener": {
+      "neutral>open": {
+        "n_active_segments": 7,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 34.57123947143555,
+        "weighted_active_excursion_deg": 33.11356735229492,
+        "omega_leg_at_facing": 0.5534932017326355,
+        "distinguishability_ratio": 3.218062162399292,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "open>bow": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.00005340576172,
+        "weighted_active_excursion_deg": 42.75432586669922,
+        "omega_leg_at_facing": 0.5072095394134521,
+        "distinguishability_ratio": 4.477035999298096,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "bow>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 53.65312576293945,
+        "weighted_active_excursion_deg": 43.01953125,
+        "omega_leg_at_facing": 0.6529105305671692,
+        "distinguishability_ratio": 4.793124198913574,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "knee_lift_march": {
+      "neutral>left": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7158777117729187,
+        "distinguishability_ratio": 5.869083404541016,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_thigh"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7803244590759277,
+        "distinguishability_ratio": 6.352434158325195,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_thigh"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.6920301914215088,
+        "distinguishability_ratio": 5.6902265548706055,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "r_thigh"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7604693174362183,
+        "distinguishability_ratio": 6.20352029800415,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "r_thigh"
+        ]
+      }
+    },
+    "neck_extension_flexion": {
+      "hands>up": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 45.000003814697266,
+        "weighted_active_excursion_deg": 42.33415985107422,
+        "omega_leg_at_facing": 0.8010790348052979,
+        "distinguishability_ratio": 4.003081321716309,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      },
+      "up>down": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 86.99999237060547,
+        "weighted_active_excursion_deg": 82.15654754638672,
+        "omega_leg_at_facing": 0.7006809711456299,
+        "distinguishability_ratio": 5.822304725646973,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      },
+      "down>hands": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 42.000003814697266,
+        "weighted_active_excursion_deg": 39.96946334838867,
+        "omega_leg_at_facing": 0.6518971920013428,
+        "distinguishability_ratio": 2.9781405925750732,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      }
+    },
+    "neck_side_tilt": {
+      "neutral>left": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.7961101531982422,
+        "distinguishability_ratio": 2.966099977493286,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.8784743547439575,
+        "distinguishability_ratio": 2.959487199783325,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.7961101531982422,
+        "distinguishability_ratio": 2.966099977493286,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.8784743547439575,
+        "distinguishability_ratio": 2.959487199783325,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      }
+    },
+    "overhead_reach": {
+      "neutral>up": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 163.9152374267578,
+        "weighted_active_excursion_deg": 163.91522216796875,
+        "omega_leg_at_facing": 0.7081954479217529,
+        "distinguishability_ratio": 12.405721664428711,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "up>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 163.9152374267578,
+        "weighted_active_excursion_deg": 163.91522216796875,
+        "omega_leg_at_facing": 0.8608837723731995,
+        "distinguishability_ratio": 14.759984970092773,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "overhead_triceps": {
+      "neutral>left": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.56827712059021,
+        "distinguishability_ratio": 14.587029457092285,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.7385543584823608,
+        "distinguishability_ratio": 15.29092788696289,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.5682771801948547,
+        "distinguishability_ratio": 14.587029457092285,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.7385542988777161,
+        "distinguishability_ratio": 15.29092788696289,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "side_lunge": {
+      "wide>left": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.703858494758606,
+        "distinguishability_ratio": 3.357133388519287,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_thigh",
+          "l_shin"
+        ]
+      },
+      "left>wide": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.724399209022522,
+        "distinguishability_ratio": 3.671938419342041,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_thigh",
+          "l_shin"
+        ]
+      },
+      "wide>left~m": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.703858494758606,
+        "distinguishability_ratio": 3.3571343421936035,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "r_thigh",
+          "r_shin"
+        ]
+      },
+      "left~m>wide": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.7243991494178772,
+        "distinguishability_ratio": 3.6719391345977783,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "r_thigh",
+          "r_shin"
+        ]
+      }
+    },
+    "standing_knee_hug": {
+      "neutral>left": {
+        "n_active_segments": 7,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.3997190296649933,
+        "distinguishability_ratio": 7.49751615524292,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.4979340732097626,
+        "distinguishability_ratio": 8.231411933898926,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 7,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.40826544165611267,
+        "distinguishability_ratio": 7.204989910125732,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.45144593715667725,
+        "distinguishability_ratio": 7.928391456604004,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "standing_quad_stretch": {
+      "neutral>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.20690308511257172,
+        "distinguishability_ratio": 8.198542594909668,
+        "distinguishability_element": "l_instep",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_shin",
+          "l_foot",
+          "l_instep",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.3483847975730896,
+        "distinguishability_ratio": 12.702471733093262,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_shin",
+          "l_foot",
+          "l_instep",
+          "r_hand"
+        ]
+      },
+      "neutral~m>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.7638057470321655,
+        "distinguishability_ratio": 11.716285705566406,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand"
+        ]
+      },
+      "left~m>neutral~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.8082617521286011,
+        "distinguishability_ratio": 12.67001724243164,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand"
+        ]
+      }
+    },
+    "standing_side_bend": {
+      "hips>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.8283906579017639,
+        "distinguishability_ratio": 12.612442970275879,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>hips": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.9057905673980713,
+        "distinguishability_ratio": 13.40544605255127,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "hips>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.8283906579017639,
+        "distinguishability_ratio": 12.612442016601562,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>hips": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.9057905077934265,
+        "distinguishability_ratio": 13.405445098876953,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "star_stretch": {
+      "neutral>star": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 134.99996948242188,
+        "weighted_active_excursion_deg": 134.99996948242188,
+        "omega_leg_at_facing": 0.8282800316810608,
+        "distinguishability_ratio": 12.148104667663574,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "star>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 134.99996948242188,
+        "weighted_active_excursion_deg": 134.99996948242188,
+        "omega_leg_at_facing": 0.8911364674568176,
+        "distinguishability_ratio": 12.516180038452148,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "wide_fold_clasp": {
+      "neutral>clasp": {
+        "n_active_segments": 10,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 32.781822204589844,
+        "weighted_active_excursion_deg": 27.537633895874023,
+        "omega_leg_at_facing": 0.646316647529602,
+        "distinguishability_ratio": 3.0358142852783203,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "r_shin",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "clasp>fold": {
+        "n_active_segments": 9,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 100.41231536865234,
+        "weighted_active_excursion_deg": 94.92115020751953,
+        "omega_leg_at_facing": 0.7829840183258057,
+        "distinguishability_ratio": 9.71635627746582,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "trunk",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "fold>clasp": {
+        "n_active_segments": 9,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 100.41231536865234,
+        "weighted_active_excursion_deg": 94.92115020751953,
+        "omega_leg_at_facing": 0.6526169180870056,
+        "distinguishability_ratio": 11.229766845703125,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "trunk",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "clasp>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 32.781822204589844,
+        "weighted_active_excursion_deg": 27.537633895874023,
+        "omega_leg_at_facing": 0.7102590203285217,
+        "distinguishability_ratio": 3.0122568607330322,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "r_shin",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "wide_squat_shoulder_twist": {
+      "squat>press_left": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.4579274356365204,
+        "distinguishability_ratio": 4.964355945587158,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "press_left>squat": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.7777217030525208,
+        "distinguishability_ratio": 5.198596000671387,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "squat>press_left~m": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.45792731642723083,
+        "distinguishability_ratio": 4.964354515075684,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "press_left~m>squat": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.7777217626571655,
+        "distinguishability_ratio": 5.198594570159912,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      }
+    },
+    "probe_wrist_flexion": {
+      "reach>flex": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.748592734336853,
+        "distinguishability_ratio": 3.6275155544281006,
+        "distinguishability_element": "l_hand",
+        "active_segments": [
+          "l_hand"
+        ]
+      },
+      "flex>reach": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.8573572635650635,
+        "distinguishability_ratio": 4.077075481414795,
+        "distinguishability_element": "l_hand",
+        "active_segments": [
+          "l_hand"
+        ]
+      },
+      "reach~m>flex~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.7485930919647217,
+        "distinguishability_ratio": 3.6275172233581543,
+        "distinguishability_element": "r_hand",
+        "active_segments": [
+          "r_hand"
+        ]
+      },
+      "flex~m>reach~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.8573574423789978,
+        "distinguishability_ratio": 4.077076435089111,
+        "distinguishability_element": "r_hand",
+        "active_segments": [
+          "r_hand"
+        ]
+      }
+    }
+  },
+  "L19_20": {
+    "clasp_push_forward": {
+      "pull>push": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 85.8960952758789,
+        "weighted_active_excursion_deg": 58.524478912353516,
+        "omega_leg_at_facing": 0.7199274301528931,
+        "distinguishability_ratio": 4.780163764953613,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "push>pull": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 85.8960952758789,
+        "weighted_active_excursion_deg": 58.524478912353516,
+        "omega_leg_at_facing": 0.8132515549659729,
+        "distinguishability_ratio": 6.427908420562744,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "cross_body_shoulder": {
+      "neutral>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.3927230834961,
+        "omega_leg_at_facing": 0.5513578057289124,
+        "distinguishability_ratio": 12.020084381103516,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.3927230834961,
+        "omega_leg_at_facing": 0.6552597880363464,
+        "distinguishability_ratio": 14.17306900024414,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.39271545410156,
+        "omega_leg_at_facing": 0.5513578057289124,
+        "distinguishability_ratio": 12.020084381103516,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.38442993164062,
+        "weighted_active_excursion_deg": 84.39271545410156,
+        "omega_leg_at_facing": 0.6552597880363464,
+        "distinguishability_ratio": 14.17306900024414,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "ear_line",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "crossed_leg_fold": {
+      "neutral>fold": {
+        "n_active_segments": 3,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.5706536769866943,
+        "distinguishability_ratio": 11.1294584274292,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "fold>neutral": {
+        "n_active_segments": 3,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.8925437331199646,
+        "distinguishability_ratio": 11.262131690979004,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "neutral>fold~m": {
+        "n_active_segments": 3,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.6786063313484192,
+        "distinguishability_ratio": 11.1294584274292,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      },
+      "fold~m>neutral": {
+        "n_active_segments": 3,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00001525878906,
+        "weighted_active_excursion_deg": 101.22400665283203,
+        "omega_leg_at_facing": 0.8925437331199646,
+        "distinguishability_ratio": 11.262131690979004,
+        "distinguishability_element": "neck",
+        "active_segments": [
+          "trunk",
+          "neck",
+          "face"
+        ]
+      }
+    },
+    "forward_lunge_hold": {
+      "neutral>left": {
+        "n_active_segments": 10,
+        "n_active_relations": 3,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.50429153442383,
+        "omega_leg_at_facing": 0.5339806079864502,
+        "distinguishability_ratio": 7.173219203948975,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "r_thigh",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.50429153442383,
+        "omega_leg_at_facing": 0.694744348526001,
+        "distinguishability_ratio": 6.404415130615234,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "r_thigh",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 10,
+        "n_active_relations": 3,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.504295349121094,
+        "omega_leg_at_facing": 0.5100893378257751,
+        "distinguishability_ratio": 7.135761737823486,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "l_foot",
+          "l_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.00000762939453,
+        "weighted_active_excursion_deg": 57.504295349121094,
+        "omega_leg_at_facing": 0.5306270122528076,
+        "distinguishability_ratio": 6.4031476974487305,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "l_foot",
+          "l_instep",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "goalpost_chest_opener": {
+      "neutral>open": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 180.0,
+        "weighted_active_excursion_deg": 141.07936096191406,
+        "omega_leg_at_facing": 0.8340355157852173,
+        "distinguishability_ratio": 14.171050071716309,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "open>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 180.0,
+        "weighted_active_excursion_deg": 141.07936096191406,
+        "omega_leg_at_facing": 0.8539565801620483,
+        "distinguishability_ratio": 14.778409957885742,
+        "distinguishability_element": "l_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "hands_behind_back_opener": {
+      "neutral>open": {
+        "n_active_segments": 7,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 34.57123947143555,
+        "weighted_active_excursion_deg": 33.11356735229492,
+        "omega_leg_at_facing": 0.595454752445221,
+        "distinguishability_ratio": 3.3116185665130615,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "open>bow": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.00005340576172,
+        "weighted_active_excursion_deg": 42.75432586669922,
+        "omega_leg_at_facing": 0.5588284730911255,
+        "distinguishability_ratio": 4.740494728088379,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "bow>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 53.65312576293945,
+        "weighted_active_excursion_deg": 43.01953125,
+        "omega_leg_at_facing": 0.5463502407073975,
+        "distinguishability_ratio": 4.9058027267456055,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "knee_lift_march": {
+      "neutral>left": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7419639229774475,
+        "distinguishability_ratio": 6.064730167388916,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_thigh"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.8117491602897644,
+        "distinguishability_ratio": 6.588119029998779,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_thigh"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7180494666099548,
+        "distinguishability_ratio": 5.885371208190918,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "r_thigh"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 80.0,
+        "weighted_active_excursion_deg": 79.99999237060547,
+        "omega_leg_at_facing": 0.7944963574409485,
+        "distinguishability_ratio": 6.458723545074463,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "r_thigh"
+        ]
+      }
+    },
+    "neck_extension_flexion": {
+      "hands>up": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 45.000003814697266,
+        "weighted_active_excursion_deg": 42.33415985107422,
+        "omega_leg_at_facing": 0.7503710389137268,
+        "distinguishability_ratio": 3.5825583934783936,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      },
+      "up>down": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 86.99999237060547,
+        "weighted_active_excursion_deg": 82.15654754638672,
+        "omega_leg_at_facing": 0.7181926369667053,
+        "distinguishability_ratio": 6.150638103485107,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      },
+      "down>hands": {
+        "n_active_segments": 2,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 42.000003814697266,
+        "weighted_active_excursion_deg": 39.96946334838867,
+        "omega_leg_at_facing": 0.7104312777519226,
+        "distinguishability_ratio": 3.1878275871276855,
+        "distinguishability_element": "face",
+        "active_segments": [
+          "neck",
+          "face"
+        ]
+      }
+    },
+    "neck_side_tilt": {
+      "neutral>left": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.8663537502288818,
+        "distinguishability_ratio": 3.0053513050079346,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.8922311067581177,
+        "distinguishability_ratio": 3.0049092769622803,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.86635422706604,
+        "distinguishability_ratio": 3.0053539276123047,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 35.00001525878906,
+        "weighted_active_excursion_deg": 30.821088790893555,
+        "omega_leg_at_facing": 0.8922315239906311,
+        "distinguishability_ratio": 3.0049116611480713,
+        "distinguishability_element": "ear_line",
+        "active_segments": [
+          "neck",
+          "ear_line"
+        ]
+      }
+    },
+    "overhead_reach": {
+      "neutral>up": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 163.9152374267578,
+        "weighted_active_excursion_deg": 163.91522216796875,
+        "omega_leg_at_facing": 0.7660302519798279,
+        "distinguishability_ratio": 13.566201210021973,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "up>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 163.9152374267578,
+        "weighted_active_excursion_deg": 163.91522216796875,
+        "omega_leg_at_facing": 0.8952422142028809,
+        "distinguishability_ratio": 15.311698913574219,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "overhead_triceps": {
+      "neutral>left": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.6135497093200684,
+        "distinguishability_ratio": 15.321352005004883,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.7700437307357788,
+        "distinguishability_ratio": 15.872217178344727,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 6,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.6135497093200684,
+        "distinguishability_ratio": 15.321352005004883,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.99998474121094,
+        "weighted_active_excursion_deg": 112.2928695678711,
+        "omega_leg_at_facing": 0.7700437307357788,
+        "distinguishability_ratio": 15.872217178344727,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "side_lunge": {
+      "wide>left": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.6474587917327881,
+        "distinguishability_ratio": 3.324629783630371,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_thigh",
+          "l_shin"
+        ]
+      },
+      "left>wide": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.67756187915802,
+        "distinguishability_ratio": 3.724400520324707,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_thigh",
+          "l_shin"
+        ]
+      },
+      "wide>left~m": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.6474589705467224,
+        "distinguishability_ratio": 3.3246304988861084,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "r_thigh",
+          "r_shin"
+        ]
+      },
+      "left~m>wide": {
+        "n_active_segments": 2,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 37.92621994018555,
+        "weighted_active_excursion_deg": 37.92620849609375,
+        "omega_leg_at_facing": 0.67756187915802,
+        "distinguishability_ratio": 3.724400758743286,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "r_thigh",
+          "r_shin"
+        ]
+      }
+    },
+    "standing_knee_hug": {
+      "neutral>left": {
+        "n_active_segments": 7,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.42569491267204285,
+        "distinguishability_ratio": 8.075423240661621,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.5196042060852051,
+        "distinguishability_ratio": 8.777807235717773,
+        "distinguishability_element": "l_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "neutral>left~m": {
+        "n_active_segments": 7,
+        "n_active_relations": 2,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.4272609055042267,
+        "distinguishability_ratio": 7.827979564666748,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>neutral": {
+        "n_active_segments": 7,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 110.00000762939453,
+        "weighted_active_excursion_deg": 58.4887580871582,
+        "omega_leg_at_facing": 0.4666830599308014,
+        "distinguishability_ratio": 8.5330171585083,
+        "distinguishability_element": "r_thigh",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_thigh",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "standing_quad_stretch": {
+      "neutral>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.29130980372428894,
+        "distinguishability_ratio": 8.501620292663574,
+        "distinguishability_element": "l_instep",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_shin",
+          "l_foot",
+          "l_instep",
+          "r_hand"
+        ]
+      },
+      "left>neutral": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.35364750027656555,
+        "distinguishability_ratio": 13.234151840209961,
+        "distinguishability_element": "l_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_shin",
+          "l_foot",
+          "l_instep",
+          "r_hand"
+        ]
+      },
+      "neutral~m>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.8137009739875793,
+        "distinguishability_ratio": 12.827767372131348,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand"
+        ]
+      },
+      "left~m>neutral~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 162.97531127929688,
+        "weighted_active_excursion_deg": 97.51604461669922,
+        "omega_leg_at_facing": 0.8140031695365906,
+        "distinguishability_ratio": 13.232189178466797,
+        "distinguishability_element": "r_shin",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "r_shin",
+          "r_foot",
+          "r_instep",
+          "l_hand"
+        ]
+      }
+    },
+    "standing_side_bend": {
+      "hips>left": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.8643814921379089,
+        "distinguishability_ratio": 13.11015510559082,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left>hips": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.9069924354553223,
+        "distinguishability_ratio": 13.844653129577637,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "hips>left~m": {
+        "n_active_segments": 8,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.8643811941146851,
+        "distinguishability_ratio": 13.11015510559082,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "left~m>hips": {
+        "n_active_segments": 8,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 159.78536987304688,
+        "weighted_active_excursion_deg": 66.63587951660156,
+        "omega_leg_at_facing": 0.9069922566413879,
+        "distinguishability_ratio": 13.844653129577637,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_forearm",
+          "shoulder_line",
+          "neck",
+          "ear_line",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "star_stretch": {
+      "neutral>star": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 134.99996948242188,
+        "weighted_active_excursion_deg": 134.99996948242188,
+        "omega_leg_at_facing": 0.8617616891860962,
+        "distinguishability_ratio": 12.495113372802734,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "star>neutral": {
+        "n_active_segments": 6,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 134.99996948242188,
+        "weighted_active_excursion_deg": 134.99996948242188,
+        "omega_leg_at_facing": 0.9120504856109619,
+        "distinguishability_ratio": 12.775568962097168,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "wide_fold_clasp": {
+      "neutral>clasp": {
+        "n_active_segments": 10,
+        "n_active_relations": 1,
+        "max_active_excursion_deg": 32.781822204589844,
+        "weighted_active_excursion_deg": 27.537633895874023,
+        "omega_leg_at_facing": 0.6811485290527344,
+        "distinguishability_ratio": 3.2649104595184326,
+        "distinguishability_element": "r_forearm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "r_shin",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "clasp>fold": {
+        "n_active_segments": 9,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 100.41231536865234,
+        "weighted_active_excursion_deg": 94.92115020751953,
+        "omega_leg_at_facing": 0.791694164276123,
+        "distinguishability_ratio": 9.728711128234863,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "trunk",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "fold>clasp": {
+        "n_active_segments": 9,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 100.41231536865234,
+        "weighted_active_excursion_deg": 94.92115020751953,
+        "omega_leg_at_facing": 0.6672728061676025,
+        "distinguishability_ratio": 11.741720199584961,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "trunk",
+          "neck",
+          "face",
+          "l_hand",
+          "r_hand"
+        ]
+      },
+      "clasp>neutral": {
+        "n_active_segments": 10,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 32.781822204589844,
+        "weighted_active_excursion_deg": 27.537633895874023,
+        "omega_leg_at_facing": 0.7236986756324768,
+        "distinguishability_ratio": 3.0178518295288086,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "r_upper_arm",
+          "r_forearm",
+          "l_thigh",
+          "l_shin",
+          "r_thigh",
+          "r_shin",
+          "l_hand",
+          "r_hand"
+        ]
+      }
+    },
+    "wide_squat_shoulder_twist": {
+      "squat>press_left": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.39126747846603394,
+        "distinguishability_ratio": 4.940340995788574,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "press_left>squat": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.7788629531860352,
+        "distinguishability_ratio": 5.20135498046875,
+        "distinguishability_element": "l_upper_arm",
+        "active_segments": [
+          "l_upper_arm",
+          "l_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "squat>press_left~m": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.3912681043148041,
+        "distinguishability_ratio": 4.940341949462891,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      },
+      "press_left~m>squat": {
+        "n_active_segments": 5,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 61.567806243896484,
+        "weighted_active_excursion_deg": 50.11182403564453,
+        "omega_leg_at_facing": 0.778863251209259,
+        "distinguishability_ratio": 5.20135498046875,
+        "distinguishability_element": "r_upper_arm",
+        "active_segments": [
+          "r_upper_arm",
+          "r_forearm",
+          "shoulder_line",
+          "ear_line",
+          "face"
+        ]
+      }
+    },
+    "probe_wrist_flexion": {
+      "reach>flex": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.748357355594635,
+        "distinguishability_ratio": 3.626542806625366,
+        "distinguishability_element": "l_hand",
+        "active_segments": [
+          "l_hand"
+        ]
+      },
+      "flex>reach": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.8664922118186951,
+        "distinguishability_ratio": 4.114833354949951,
+        "distinguishability_element": "l_hand",
+        "active_segments": [
+          "l_hand"
+        ]
+      },
+      "reach~m>flex~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.748357355594635,
+        "distinguishability_ratio": 3.626542806625366,
+        "distinguishability_element": "r_hand",
+        "active_segments": [
+          "r_hand"
+        ]
+      },
+      "flex~m>reach~m": {
+        "n_active_segments": 1,
+        "n_active_relations": 0,
+        "max_active_excursion_deg": 69.99998474121094,
+        "weighted_active_excursion_deg": 69.99998474121094,
+        "omega_leg_at_facing": 0.8664922118186951,
+        "distinguishability_ratio": 4.114833354949951,
+        "distinguishability_element": "r_hand",
+        "active_segments": [
+          "r_hand"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+﻿clasp_push_forward: rec +0 per_side=False
+    none:pull>push legopt(v1obj)=+0 [gate 1.00] v2obj=+0 [gate 1.00] rec gate 1.00
+cross_body_shoulder: rec +0 per_side=False
+    left:neutral>left legopt(v1obj)=-45 [gate 0.99] v2obj=-60 [gate 0.97] rec gate 0.84
+    right:neutral>left~m legopt(v1obj)=+45 [gate 0.99] v2obj=+60 [gate 0.97] rec gate 0.84
+crossed_leg_fold: rec +0 per_side=False
+    left:neutral>fold legopt(v1obj)=-30 [gate 1.00] v2obj=-30 [gate 1.00] rec gate 1.00
+    right:neutral>fold~m legopt(v1obj)=+30 [gate 1.00] v2obj=+30 [gate 1.00] rec gate 1.00
+forward_lunge_hold: rec +60 per_side=False
+    left:neutral>left legopt(v1obj)=-45 [gate 0.70] v2obj=+45 [gate 1.00] rec gate 1.00
+    right:neutral>left~m legopt(v1obj)=+45 [gate 0.70] v2obj=-45 [gate 1.00] rec gate 0.87
+goalpost_chest_opener: rec +0 per_side=False
+    none:neutral>open legopt(v1obj)=+0 [gate 1.00] v2obj=+0 [gate 1.00] rec gate 1.00
+hands_behind_back_opener: rec +60 per_side=False
+    none:neutral>open legopt(v1obj)=+45 [gate 1.00] v2obj=+45 [gate 1.00] rec gate 1.00
+    none:open>bow legopt(v1obj)=+75 [gate 1.00] v2obj=+60 [gate 1.00] rec gate 1.00
+knee_lift_march: rec +60 per_side=False
+    left:neutral>left legopt(v1obj)=+60 [gate 1.00] v2obj=+60 [gate 1.00] rec gate 1.00
+    right:neutral>left~m legopt(v1obj)=-60 [gate 1.00] v2obj=+60 [gate 1.00] rec gate 1.00
+neck_extension_flexion: rec +0 per_side=False
+    none:hands>up legopt(v1obj)=+0 [gate 1.00] v2obj=+0 [gate 1.00] rec gate 1.00
+    none:up>down legopt(v1obj)=+0 [gate 0.99] v2obj=+0 [gate 0.99] rec gate 0.99
+neck_side_tilt: rec +0 per_side=False
+    left:neutral>left legopt(v1obj)=-15 [gate 1.00] v2obj=-15 [gate 1.00] rec gate 1.00
+    right:neutral>left~m legopt(v1obj)=+15 [gate 1.00] v2obj=+15 [gate 1.00] rec gate 1.00
+overhead_reach: rec +0 per_side=False
+    none:neutral>up legopt(v1obj)=+0 [gate 0.82] v2obj=+0 [gate 0.82] rec gate 0.82
+overhead_triceps: rec +0 per_side=False
+    left:neutral>left legopt(v1obj)=+15 [gate 1.00] v2obj=+15 [gate 1.00] rec gate 1.00
+    right:neutral>left~m legopt(v1obj)=-15 [gate 1.00] v2obj=-15 [gate 1.00] rec gate 1.00
+side_lunge: rec +0 per_side=False
+    left:wide>left legopt(v1obj)=+60 [gate 1.00] v2obj=+45 [gate 1.00] rec gate 0.85
+    right:wide>left~m legopt(v1obj)=-60 [gate 1.00] v2obj=-45 [gate 1.00] rec gate 0.85
+standing_knee_hug: rec +60 per_side=False
+    left:neutral>left legopt(v1obj)=+45 [gate 0.97] v2obj=-75 [gate 1.00] rec gate 0.99
+    right:neutral>left~m legopt(v1obj)=-45 [gate 0.97] v2obj=+75 [gate 1.00] rec gate 1.00
+standing_quad_stretch: rec +60 per_side=False
+    left:neutral>left legopt(v1obj)=-45 [gate 1.00] v2obj=-45 [gate 1.00] rec gate 0.99
+    right:neutral~m>left~m legopt(v1obj)=+45 [gate 1.00] v2obj=+45 [gate 1.00] rec gate 1.00
+standing_side_bend: rec +0 per_side=False
+    left:hips>left legopt(v1obj)=-15 [gate 1.00] v2obj=+0 [gate 1.00] rec gate 1.00
+    right:hips>left~m legopt(v1obj)=+15 [gate 1.00] v2obj=+0 [gate 1.00] rec gate 1.00
+star_stretch: rec +0 per_side=False
+    none:neutral>star legopt(v1obj)=+0 [gate 1.00] v2obj=+0 [gate 1.00] rec gate 1.00
+wide_fold_clasp: rec +45 per_side=False
+    none:neutral>clasp legopt(v1obj)=+45 [gate 1.00] v2obj=+45 [gate 1.00] rec gate 1.00
+    none:clasp>fold legopt(v1obj)=+30 [gate 1.00] v2obj=+30 [gate 1.00] rec gate 1.00
+    none:fold>clasp legopt(v1obj)=+45 [gate 1.00] v2obj=+30 [gate 1.00] rec gate 1.00
+wide_squat_shoulder_twist: rec +0 per_side=False
+    left:squat>press_left legopt(v1obj)=+45 [gate 1.00] v2obj=+30 [gate 1.00] rec gate 0.94
+    right:squat>press_left~m legopt(v1obj)=-45 [gate 1.00] v2obj=-30 [gate 1.00] rec gate 0.94

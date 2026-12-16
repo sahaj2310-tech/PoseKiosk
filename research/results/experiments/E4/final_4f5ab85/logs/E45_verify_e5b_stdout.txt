@@ -1,0 +1,6 @@
+# 2026-11-15 22:43:21 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E4E5_verify.py --part e5b --run final_4f5ab85
+    bulky1.3 S1_turned: 110 s, 1188 rows, 2082 instruction rows
+    bulky_reference S1_turned: 48 s, 1188 rows, 0 instruction rows
+    seed2 S1_turned: 172 s, 2376 rows, 2466 instruction rows
+    seed2 S2_dropout: 63 s, 3960 rows, 2466 instruction rows
+  E5 verification (e5b) done in 405 s

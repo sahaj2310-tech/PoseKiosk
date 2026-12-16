@@ -1,0 +1,11 @@
+﻿N 17028 open 10777
+misleading nogate, all trials: 0.2856
+open trials: misleading if the nogate grade were shown: 0.1005 of all; shown grade: 0.0963 of all
+withheld trials misleading under nogate: 0.1852 of all
+open trials with |score-nogate|>1e-3: 3740; of them score<nogate 1260, score>nogate 2480
+open trials: misleading status differs: 137 (nogate mis & shown ok 104; nogate ok & shown mis 33)
+S0_clean open&diff>1e-3: 527 of open 1890
+S1_turned open&diff>1e-3: 2228 of open 5917
+S2_dropout open&diff>1e-3: 229 of open 742
+S3_truncation open&diff>1e-3: 466 of open 1268
+S4_lowconf open&diff>1e-3: 290 of open 960

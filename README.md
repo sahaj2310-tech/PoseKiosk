@@ -89,3 +89,7 @@ them to fail on other machines.
 Sahaj Sinha.
 
 Copyright (c) 2026 Sahaj Sinha. All rights not expressly granted by the [license](LICENSE) are reserved.
+
+## Experiments
+
+`research/bench/` holds the evaluation harness (E1–E6 in `experiments/`, plus the body-scale, NPU and stability benches), and `research/results/` holds the result files of the final run (`final_4f5ab85`) behind the tables of the paper. Per-trial raw files larger than 3 MB are omitted; they can be regenerated with the harness. Run scripts from the repository root with the project installed.

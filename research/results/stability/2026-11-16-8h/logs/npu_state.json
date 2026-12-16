@@ -1,0 +1,11 @@
+{
+ "losses": [],
+ "running": {
+  "pid": 19288,
+  "t_unix": 1794823644.813,
+  "t_alive": 1794826285.642,
+  "signin": "1:134391725506258055",
+  "boot_unix": 1794698964.9
+ },
+ "note": "NPU losses of the engine (posekiosk.engine.npu); delete this file to forget them"
+}

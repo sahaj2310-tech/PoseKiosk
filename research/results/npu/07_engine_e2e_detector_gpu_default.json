@@ -1,0 +1,316 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "seconds": 30.0,
+ "load": {
+  "cpu_percent_1s": 51.7,
+  "other_python": [
+   "keep_awake",
+   "keep_awake",
+   "posekiosk.engine",
+   "posekiosk.engine",
+   "python",
+   "python",
+   "python",
+   "python",
+   "python"
+  ],
+  "mem_used_pct": 60.1
+ },
+ "runs": {
+  "default": {
+   "config": "default",
+   "env": {},
+   "data_dir": "research\\tmp\\npu\\engine_default_105232",
+   "connect_s": 2.76,
+   "exit_code": 0,
+   "first_frame_s": 4.07,
+   "messages": {
+    "frame": 902,
+    "hello": 1,
+    "status": 30,
+    "event": 2
+   },
+   "people_per_frame": {
+    "2": 902
+   },
+   "frame_latency_ms": {
+    "n": 902,
+    "mean": 16.652184,
+    "max": 1336.9166,
+    "p50": 13.79675,
+    "p95": 25.17983,
+    "p99": 33.332839
+   },
+   "fps_pipeline": {
+    "n": 27,
+    "mean": 30.813333,
+    "max": 46.44,
+    "p50": 30.0
+   },
+   "ms_pose_median_of_status": {
+    "n": 27,
+    "mean": 13.569259,
+    "max": 14.08,
+    "p50": 13.53,
+    "p95": 14.009
+   },
+   "ms_runners_median_of_status": {
+    "n": 27,
+    "mean": 0.0,
+    "max": 0.0,
+    "p50": 0.0,
+    "p95": 0.0
+   },
+   "ms_publish_median_of_status": {
+    "n": 27,
+    "mean": 0.524444,
+    "max": 0.57,
+    "p50": 0.52,
+    "p95": 0.57
+   },
+   "ms_total_median_of_status": {
+    "n": 27,
+    "mean": 14.127037,
+    "max": 14.66,
+    "p50": 14.13,
+    "p95": 14.581
+   },
+   "ms_p95_total": {
+    "n": 27,
+    "mean": 24.728519,
+    "max": 31.58,
+    "p50": 25.09
+   },
+   "memory_mb_first_last": [
+    518.0,
+    518.1
+   ],
+   "devices_status": {
+    "detector": "NPU",
+    "landmarks": "GPU"
+   },
+   "dropped": 0,
+   "hello_pose": {
+    "variant": "full",
+    "devices": {
+     "detector": "NPU",
+     "landmarks": "GPU"
+    },
+    "fused_landmarks": {
+     "1920x1080": "GPU"
+    },
+    "fused_detector": {
+     "1920x1080": "GPU"
+    },
+    "selftest": {
+     "detector": {
+      "requested": "NPU",
+      "attempts": [
+       {
+        "device": "NPU",
+        "cache": true,
+        "rel_err": [
+         0.00169,
+         0.0006
+        ],
+        "ok": true
+       }
+      ]
+     },
+     "landmarks": {
+      "requested": "GPU",
+      "attempts": [
+       {
+        "device": "GPU",
+        "cache": true,
+        "rel_err": [
+         0.00485,
+         0.00236,
+         0.00931
+        ],
+        "ok": true
+       }
+      ]
+     }
+    }
+   },
+   "log_notable": [
+    "2026-11-15 10:52:35.645 INFO     engine posekiosk.perception.blazepose: fused landmarks 1920x1080 on GPU: self-test ok [0.0081, 0.005, 0.0085]",
+    "2026-11-15 10:52:36.390 INFO     engine posekiosk.perception.blazepose: fused detector 1920x1080 on GPU: self-test ok [0.0053, 0.0028]"
+   ],
+   "crash_log": [],
+   "stdout_tail": []
+  },
+  "detector_gpu": {
+   "config": "detector_gpu",
+   "env": {
+    "POSEKIOSK_CFG__PERCEPTION__DEVICES__DETECTOR": "[\"GPU\",\"CPU\"]"
+   },
+   "data_dir": "research\\tmp\\npu\\engine_detector_gpu_105305",
+   "connect_s": 2.01,
+   "exit_code": 0,
+   "first_frame_s": 3.14,
+   "messages": {
+    "frame": 901,
+    "hello": 1,
+    "status": 30,
+    "event": 2
+   },
+   "people_per_frame": {
+    "2": 901
+   },
+   "frame_latency_ms": {
+    "n": 901,
+    "mean": 13.309758,
+    "max": 1112.6654,
+    "p50": 10.7561,
+    "p95": 27.9963,
+    "p99": 29.1408
+   },
+   "fps_pipeline": {
+    "n": 27,
+    "mean": 30.7,
+    "max": 44.8,
+    "p50": 30.0
+   },
+   "ms_pose_median_of_status": {
+    "n": 27,
+    "mean": 10.622963,
+    "max": 11.35,
+    "p50": 10.55,
+    "p95": 11.192
+   },
+   "ms_runners_median_of_status": {
+    "n": 27,
+    "mean": 0.0,
+    "max": 0.0,
+    "p50": 0.0,
+    "p95": 0.0
+   },
+   "ms_publish_median_of_status": {
+    "n": 27,
+    "mean": 0.383333,
+    "max": 0.46,
+    "p50": 0.37,
+    "p95": 0.44
+   },
+   "ms_total_median_of_status": {
+    "n": 27,
+    "mean": 11.011481,
+    "max": 11.83,
+    "p50": 10.94,
+    "p95": 11.637
+   },
+   "ms_p95_total": {
+    "n": 27,
+    "mean": 25.568889,
+    "max": 28.95,
+    "p50": 28.04
+   },
+   "memory_mb_first_last": [
+    479.5,
+    479.6
+   ],
+   "devices_status": {
+    "detector": "GPU",
+    "landmarks": "GPU"
+   },
+   "dropped": 0,
+   "hello_pose": {
+    "variant": "full",
+    "devices": {
+     "detector": "GPU",
+     "landmarks": "GPU"
+    },
+    "fused_landmarks": {
+     "1920x1080": "GPU"
+    },
+    "fused_detector": {
+     "1920x1080": "GPU"
+    },
+    "selftest": {
+     "detector": {
+      "requested": "GPU",
+      "attempts": [
+       {
+        "device": "GPU",
+        "cache": true,
+        "rel_err": [
+         0.00332,
+         0.00108
+        ],
+        "ok": true
+       }
+      ]
+     },
+     "landmarks": {
+      "requested": "GPU",
+      "attempts": [
+       {
+        "device": "GPU",
+        "cache": true,
+        "rel_err": [
+         0.00485,
+         0.00236,
+         0.00931
+        ],
+        "ok": true
+       }
+      ]
+     }
+    }
+   },
+   "log_notable": [
+    "2026-11-15 10:53:07.990 INFO     engine posekiosk.perception.blazepose: fused landmarks 1920x1080 on GPU: self-test ok [0.0081, 0.005, 0.0085]",
+    "2026-11-15 10:53:08.460 INFO     engine posekiosk.perception.blazepose: fused detector 1920x1080 on GPU: self-test ok [0.0053, 0.0028]"
+   ],
+   "crash_log": [],
+   "stdout_tail": []
+  }
+ }
+}

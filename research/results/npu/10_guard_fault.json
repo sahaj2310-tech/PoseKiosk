@@ -1,0 +1,537 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "steps": {
+  "1_victim_first_loss": {
+   "kind": "victim",
+   "exit_code_returned": 10,
+   "run_s": 18.1,
+   "state": {
+    "fired": true,
+    "build_s": 2.85,
+    "start_devices": {
+     "detector": "NPU",
+     "pose": "NPU",
+     "degraded": []
+    },
+    "start_npu": {
+     "state": "active",
+     "watchdog_ms": 500,
+     "inferences": 2,
+     "timeouts": 0,
+     "wait_ms_p50": 4.94,
+     "wait_ms_p99": 5.44,
+     "lost": null,
+     "graveyard": 0,
+     "losses_24h": 0,
+     "max_losses_per_day": 2,
+     "quarantined": false,
+     "restart_pending": false
+    },
+    "fault_t": 34748.5072249,
+    "fault_ms": 22.8,
+    "fault": "...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+   },
+   "events": [
+    {
+     "kind": "person_entered",
+     "t": 34743.0266755,
+     "data": {
+      "track_id": 1
+     }
+    },
+    {
+     "kind": "person_entered",
+     "t": 34743.0267002,
+     "data": {
+      "track_id": 2
+     }
+    },
+    {
+     "kind": "engine_degraded",
+     "t": 34748.5671468,
+     "data": {
+      "reason": "npu_lost",
+      "detail": "wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+      "where": "landmarks",
+      "devices": {
+       "detector": "GPU (fused)",
+       "pose": "GPU (fused)",
+       "degraded": [
+        "npu_lost: wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+       ]
+      },
+      "losses_24h": 1,
+      "max_losses_per_day": 2,
+      "restart_when_idle": true,
+      "quarantined_from_next_start": false
+     }
+    }
+   ],
+   "end_devices": {
+    "detector": "GPU (fused)",
+    "pose": "GPU (fused)",
+    "degraded": [
+     "npu_lost: wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+    ]
+   },
+   "end_npu": {
+    "state": "lost",
+    "watchdog_ms": 500,
+    "inferences": 521,
+    "timeouts": 0,
+    "wait_ms_p50": 2.99,
+    "wait_ms_p99": 4.6,
+    "lost": {
+     "t_unix": 1794733684.751,
+     "reason": "wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+     "where": "landmarks",
+     "timeout": false
+    },
+    "graveyard": 4,
+    "losses_24h": 1,
+    "max_losses_per_day": 2,
+    "quarantined": false,
+    "restart_pending": true
+   },
+   "npu_state_file": {
+    "losses": [
+     {
+      "t_unix": 1794733684.783,
+      "time": "2026-11-15 18:08:04",
+      "reason": "wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+     }
+    ],
+    "running": null,
+    "note": "NPU losses of the engine (posekiosk.engine.npu); delete this file to forget them"
+   },
+   "frames": {
+    "before": 239,
+    "after": 302
+   },
+   "frame_ms_before": {
+    "n": 209,
+    "mean": 10.737177,
+    "max": 36.07,
+    "p50": 10.14,
+    "p95": 17.55,
+    "p99": 20.8924
+   },
+   "fault_frame": {
+    "ms": 60.15,
+    "people": 2,
+    "pose_device_after": "GPU (fused)"
+   },
+   "frame_ms_after": {
+    "n": 297,
+    "mean": 11.430842,
+    "max": 22.05,
+    "p50": 10.77,
+    "p95": 20.4,
+    "p99": 20.7812
+   },
+   "people_after": [
+    2
+   ],
+   "max_gap_ms_around_fault": 83.7,
+   "devices_seen": [
+    "GPU (fused)",
+    "NPU"
+   ],
+   "process_exit_code": 10,
+   "wall_s": 22.4,
+   "log_tail": [],
+   "crash_logs": []
+  },
+  "2_fresh_after_restart": {
+   "kind": "fresh",
+   "exit_code_returned": 0,
+   "run_s": 10.0,
+   "state": {
+    "fired": false,
+    "build_s": 0.77,
+    "start_devices": {
+     "detector": "NPU",
+     "pose": "NPU",
+     "degraded": []
+    },
+    "start_npu": {
+     "state": "active",
+     "watchdog_ms": 500,
+     "inferences": 2,
+     "timeouts": 0,
+     "wait_ms_p50": 5.86,
+     "wait_ms_p99": 6.73,
+     "lost": null,
+     "graveyard": 0,
+     "losses_24h": 1,
+     "max_losses_per_day": 2,
+     "quarantined": false,
+     "restart_pending": false
+    },
+    "stopped_by_timer": true
+   },
+   "events": [
+    {
+     "kind": "person_entered",
+     "t": 34762.2167138,
+     "data": {
+      "track_id": 1
+     }
+    },
+    {
+     "kind": "person_entered",
+     "t": 34762.2167382,
+     "data": {
+      "track_id": 2
+     }
+    }
+   ],
+   "end_devices": {
+    "detector": "NPU",
+    "pose": "NPU",
+    "crop": "GPU",
+    "standby": "GPU (fused)",
+    "degraded": []
+   },
+   "end_npu": {
+    "state": "active",
+    "watchdog_ms": 500,
+    "inferences": 655,
+    "timeouts": 0,
+    "wait_ms_p50": 2.91,
+    "wait_ms_p99": 3.66,
+    "lost": null,
+    "graveyard": 0,
+    "losses_24h": 1,
+    "max_losses_per_day": 2,
+    "quarantined": false,
+    "restart_pending": false
+   },
+   "npu_state_file": {
+    "losses": [
+     {
+      "t_unix": 1794733684.783,
+      "time": "2026-11-15 18:08:04",
+      "reason": "wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+     }
+    ],
+    "running": null,
+    "note": "NPU losses of the engine (posekiosk.engine.npu); delete this file to forget them"
+   },
+   "frames": {
+    "before": 300,
+    "after": 0
+   },
+   "frame_ms_before": {
+    "n": 270,
+    "mean": 10.114259,
+    "max": 18.53,
+    "p50": 9.765,
+    "p95": 14.0435,
+    "p99": 18.3562
+   },
+   "devices_seen": [
+    "NPU"
+   ],
+   "process_exit_code": 0,
+   "wall_s": 11.0,
+   "log_tail": [],
+   "crash_logs": []
+  },
+  "3_victim_second_loss": {
+   "kind": "victim",
+   "exit_code_returned": 0,
+   "run_s": 45.0,
+   "state": {
+    "fired": true,
+    "build_s": 0.74,
+    "start_devices": {
+     "detector": "NPU",
+     "pose": "NPU",
+     "degraded": []
+    },
+    "start_npu": {
+     "state": "active",
+     "watchdog_ms": 500,
+     "inferences": 2,
+     "timeouts": 0,
+     "wait_ms_p50": 6.02,
+     "wait_ms_p99": 6.72,
+     "lost": null,
+     "graveyard": 0,
+     "losses_24h": 1,
+     "max_losses_per_day": 2,
+     "quarantined": false,
+     "restart_pending": false
+    },
+    "fault_t": 34779.8819653,
+    "fault_ms": 16.0,
+    "fault": "...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+    "stopped_by_timer": true
+   },
+   "events": [
+    {
+     "kind": "person_entered",
+     "t": 34774.4251477,
+     "data": {
+      "track_id": 1
+     }
+    },
+    {
+     "kind": "person_entered",
+     "t": 34774.4251716,
+     "data": {
+      "track_id": 2
+     }
+    },
+    {
+     "kind": "engine_degraded",
+     "t": 34779.9173698,
+     "data": {
+      "reason": "npu_lost",
+      "detail": "wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+      "where": "landmarks",
+      "devices": {
+       "detector": "GPU (fused)",
+       "pose": "GPU (fused)",
+       "degraded": [
+        "npu_lost: wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+       ]
+      },
+      "losses_24h": 2,
+      "max_losses_per_day": 2,
+      "restart_when_idle": false,
+      "quarantined_from_next_start": true
+     }
+    }
+   ],
+   "end_devices": {
+    "detector": "GPU (fused)",
+    "pose": "GPU (fused)",
+    "degraded": [
+     "npu_lost: wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+    ]
+   },
+   "end_npu": {
+    "state": "lost",
+    "watchdog_ms": 500,
+    "inferences": 521,
+    "timeouts": 0,
+    "wait_ms_p50": 2.95,
+    "wait_ms_p99": 4.55,
+    "lost": {
+     "t_unix": 1794733716.119,
+     "reason": "wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+     "where": "landmarks",
+     "timeout": false
+    },
+    "graveyard": 4,
+    "losses_24h": 2,
+    "max_losses_per_day": 2,
+    "quarantined": false,
+    "restart_pending": false
+   },
+   "npu_state_file": {
+    "losses": [
+     {
+      "t_unix": 1794733684.783,
+      "time": "2026-11-15 18:08:04",
+      "reason": "wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+     },
+     {
+      "t_unix": 1794733716.132,
+      "time": "2026-11-15 18:08:36",
+      "reason": "wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+     }
+    ],
+    "running": null,
+    "note": "NPU losses of the engine (posekiosk.engine.npu); delete this file to forget them"
+   },
+   "frames": {
+    "before": 239,
+    "after": 1111
+   },
+   "frame_ms_before": {
+    "n": 209,
+    "mean": 11.49311,
+    "max": 23.08,
+    "p50": 11.44,
+    "p95": 15.556,
+    "p99": 21.3084
+   },
+   "fault_frame": {
+    "ms": 36.12,
+    "people": 2,
+    "pose_device_after": "GPU (fused)"
+   },
+   "frame_ms_after": {
+    "n": 1106,
+    "mean": 11.978535,
+    "max": 25.8,
+    "p50": 11.375,
+    "p95": 20.315,
+    "p99": 21.609
+   },
+   "people_after": [
+    2
+   ],
+   "max_gap_ms_around_fault": 55.7,
+   "devices_seen": [
+    "GPU (fused)",
+    "NPU"
+   ],
+   "process_exit_code": 0,
+   "wall_s": 47.3,
+   "log_tail": [],
+   "crash_logs": []
+  },
+  "4_fresh_quarantined": {
+   "kind": "fresh",
+   "exit_code_returned": 0,
+   "run_s": 10.0,
+   "state": {
+    "fired": false,
+    "build_s": 1.85,
+    "start_devices": {
+     "detector": "GPU",
+     "pose": "GPU",
+     "degraded": [
+      "npu_quarantined: 2 NPU losses in 24 h, until 18:08"
+     ]
+    },
+    "start_npu": {
+     "state": "quarantined",
+     "watchdog_ms": 500,
+     "inferences": 0,
+     "timeouts": 0,
+     "wait_ms_p50": null,
+     "wait_ms_p99": null,
+     "lost": null,
+     "graveyard": 0,
+     "losses_24h": 2,
+     "max_losses_per_day": 2,
+     "quarantined": true,
+     "restart_pending": false
+    },
+    "stopped_by_timer": true
+   },
+   "events": [
+    {
+     "kind": "person_entered",
+     "t": 34820.0325115,
+     "data": {
+      "track_id": 1
+     }
+    },
+    {
+     "kind": "person_entered",
+     "t": 34820.0325361,
+     "data": {
+      "track_id": 2
+     }
+    }
+   ],
+   "end_devices": {
+    "detector": "GPU (fused)",
+    "pose": "GPU (fused)",
+    "degraded": [
+     "npu_quarantined: 2 NPU losses in 24 h, until 18:08"
+    ]
+   },
+   "end_npu": {
+    "state": "quarantined",
+    "watchdog_ms": 500,
+    "inferences": 0,
+    "timeouts": 0,
+    "wait_ms_p50": null,
+    "wait_ms_p99": null,
+    "lost": null,
+    "graveyard": 0,
+    "losses_24h": 2,
+    "max_losses_per_day": 2,
+    "quarantined": true,
+    "restart_pending": false
+   },
+   "npu_state_file": {
+    "losses": [
+     {
+      "t_unix": 1794733684.783,
+      "time": "2026-11-15 18:08:04",
+      "reason": "wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+     },
+     {
+      "t_unix": 1794733716.132,
+      "time": "2026-11-15 18:08:36",
+      "reason": "wait: ...lugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred"
+     }
+    ],
+    "running": null,
+    "note": "NPU losses of the engine (posekiosk.engine.npu); delete this file to forget them"
+   },
+   "frames": {
+    "before": 300,
+    "after": 0
+   },
+   "frame_ms_before": {
+    "n": 270,
+    "mean": 12.58737,
+    "max": 48.01,
+    "p50": 11.88,
+    "p95": 20.75,
+    "p99": 22.8224
+   },
+   "devices_seen": [
+    "GPU (fused)"
+   ],
+   "process_exit_code": 0,
+   "wall_s": 12.1,
+   "log_tail": [],
+   "crash_logs": []
+  }
+ }
+}

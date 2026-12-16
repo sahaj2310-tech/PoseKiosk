@@ -1,0 +1,9 @@
+exercise,slot,side,leg,rec,front,levelrec,rec_leg,plane_a,plane_b,axis_a,axis_b,anat_1,anat_2,pca_planarity_l3_l2,pca_verticality,axis_l2_l1,anatomical_plane
+crossed_leg_fold,0,left,neutral>fold,0.0,0.0,60.0,-30.0,-58.28,121.72,-89.86,90.14,90.0,-90.0,0.812,0.521,0.05,sagittal
+crossed_leg_fold,0,right,neutral>fold~m,0.0,0.0,60.0,30.0,58.28,-121.72,89.86,-90.14,-90.0,90.0,0.812,0.521,0.05,sagittal
+forward_lunge_hold,0,left,neutral>left,60.0,0.0,60.0,-45.0,88.12,-91.88,84.74,-95.26,90.0,-90.0,0.149,0.028,0.076,sagittal
+forward_lunge_hold,0,right,neutral>left~m,60.0,0.0,60.0,45.0,-88.12,91.88,-84.74,95.26,-90.0,90.0,0.149,0.028,0.076,sagittal
+neck_side_tilt,0,left,neutral>left,0.0,0.0,0.0,-15.0,0.0,180.0,0.0,180.0,,,0.0,0.0,0.0,frontal
+neck_side_tilt,0,right,neutral>left~m,0.0,0.0,0.0,15.0,0.0,180.0,0.0,180.0,,,0.0,0.0,0.0,frontal
+standing_knee_hug,0,left,neutral>left,60.0,0.0,60.0,45.0,77.32,-102.68,84.19,-95.81,90.0,-90.0,0.276,0.18,0.047,sagittal
+standing_knee_hug,0,right,neutral>left~m,60.0,0.0,60.0,-45.0,-77.32,102.68,-84.19,95.81,-90.0,90.0,0.276,0.18,0.047,sagittal

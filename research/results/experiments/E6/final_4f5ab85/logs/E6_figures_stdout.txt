@@ -1,0 +1,6 @@
+# 2026-11-15 23:33:51 <repo>\.venv\Scripts\python.exe <repo>\research\bench\experiments\E6_figures.py
+wrote <repo>\research\results\experiments\E6\final_4f5ab85\wall_main\fig_wall_pass_by_stature.png
+wrote <repo>\research\results\experiments\E6\final_4f5ab85\wall_main\fig_wall_false_passes.png
+wrote <repo>\research\results\experiments\E6\final_4f5ab85\wall_portrait\fig_wall_pass_by_stature.png
+wrote <repo>\research\results\experiments\E6\final_4f5ab85\wall_portrait\fig_wall_false_passes.png
+wrote <repo>\research\results\experiments\E6\final_4f5ab85\quiz_kiosk\fig_quiz_predicted_vs_measured.png

@@ -1,0 +1,123 @@
+{
+ "env": {
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "devices": {
+   "CPU": {
+    "name": "Intel(R) Core(TM) Ultra 5 226V",
+    "DEVICE_ARCHITECTURE": "intel64",
+    "OPTIMIZATION_CAPABILITIES": [
+     "BF16",
+     "FP32",
+     "FP16",
+     "INT8",
+     "BIN",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "GPU": {
+    "name": "Intel(R) Arc(TM) 130V GPU (8GB) (iGPU)",
+    "DEVICE_ARCHITECTURE": "GPU: vendor=0x8086 arch=v20.4.4",
+    "GPU_DEVICE_TOTAL_MEM_SIZE": 8553406464,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP32",
+     "BIN",
+     "FP16",
+     "INT8",
+     "GPU_HW_MATMUL",
+     "GPU_USM_MEMORY",
+     "EXPORT_IMPORT"
+    ]
+   },
+   "NPU": {
+    "name": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1005540,
+    "NPU_COMPILER_VERSION": 524292,
+    "DEVICE_ARCHITECTURE": "4000",
+    "NPU_DEVICE_TOTAL_MEM_SIZE": 8589934592,
+    "OPTIMIZATION_CAPABILITIES": [
+     "FP16",
+     "INT8",
+     "EXPORT_IMPORT"
+    ],
+    "NPU_MAX_TILES": 5
+   }
+  }
+ },
+ "runs": [
+  {
+   "graph": "plain_detector",
+   "device": "NPU",
+   "compile_s": 1.77,
+   "ok": true,
+   "ms_median": 1.13,
+   "out0_finite": true,
+   "npu_healthy_in_new_process_after": true
+  },
+  {
+   "graph": "plain_landmarks",
+   "device": "NPU",
+   "compile_s": 2.33,
+   "ok": true,
+   "ms_median": 1.84,
+   "out0_finite": true,
+   "npu_healthy_in_new_process_after": true
+  },
+  {
+   "graph": "tile_detector_single",
+   "device": "NPU",
+   "compile_s": 2.29,
+   "ok": false,
+   "error": "Exception from src\\inference\\src\\cpp\\infer_request.cpp:224: | Exception from src\\plugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+   "same_process_same_core_recovery": "",
+   "same_process_new_core_recovery": "",
+   "same_process_gpu_after_npu_loss": "ok",
+   "npu_healthy_in_new_process_after": true
+  },
+  {
+   "graph": "tile_detector_batch3",
+   "device": "NPU",
+   "compile_s": 4.8,
+   "ok": false,
+   "error": "Exception from src\\inference\\src\\cpp\\infer_request.cpp:224: | Exception from src\\plugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+   "same_process_same_core_recovery": "",
+   "same_process_new_core_recovery": "",
+   "same_process_gpu_after_npu_loss": "ok",
+   "npu_healthy_in_new_process_after": true
+  },
+  {
+   "graph": "gridsample_detector_identity_grid",
+   "device": "NPU",
+   "compile_s": 2.23,
+   "ok": false,
+   "error": "Exception from src\\inference\\src\\cpp\\infer_request.cpp:224: | Exception from src\\plugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+   "same_process_same_core_recovery": "",
+   "same_process_new_core_recovery": "",
+   "same_process_gpu_after_npu_loss": "ok",
+   "npu_healthy_in_new_process_after": true
+  },
+  {
+   "graph": "gridsample_detector",
+   "device": "NPU",
+   "compile_s": 2.29,
+   "ok": false,
+   "error": "Exception from src\\inference\\src\\cpp\\infer_request.cpp:224: | Exception from src\\plugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+   "same_process_same_core_recovery": "",
+   "same_process_new_core_recovery": "",
+   "same_process_gpu_after_npu_loss": "ok",
+   "npu_healthy_in_new_process_after": true
+  },
+  {
+   "graph": "gridsample_landmarks",
+   "device": "NPU",
+   "compile_s": 2.54,
+   "ok": false,
+   "error": "Exception from src\\inference\\src\\cpp\\infer_request.cpp:224: | Exception from src\\plugins\\intel_npu\\src\\utils\\src\\zero\\zero_wrappers.cpp:382: | L0 zeFenceHostSynchronize result: ZE_RESULT_ERROR_DEVICE_LOST, code 0x70000001 - device hung, reset, was removed, or driver update occurred",
+   "same_process_same_core_recovery": "",
+   "same_process_new_core_recovery": "",
+   "same_process_gpu_after_npu_loss": "ok",
+   "npu_healthy_in_new_process_after": true
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+﻿rows 34860 34860
+design identical: True
+facing differs by leg: {'crossed_leg_fold:neutral>fold': 1515, 'forward_lunge_hold:neutral>left': 1512, 'knee_lift_march:neutral>left': 63, 'overhead_triceps:neutral>left': 66, 'standing_knee_hug:neutral>left': 78, 'standing_quad_stretch:neutral>left': 69, 'wide_fold_clasp:neutral>clasp': 63, 'wide_fold_clasp:clasp>fold': 63, 'wide_fold_clasp:fold>clasp': 60, 'hands_behind_back_opener:neutral>open': 135, 'hands_behind_back_opener:open>bow': 144, 'overhead_reach:neutral>up': 6, 'side_lunge:wide>left': 15}
+  e.g. crossed_leg_fold:neutral>fold 0 -> 60
+ L0_mean: differs on unmoved legs 0, on moved legs 3789
+ L3_mean: differs on unmoved legs 0, on moved legs 3789
+ D6_rms: differs on unmoved legs 0, on moved legs 3789
+ A0_rms: differs on unmoved legs 0, on moved legs 3789
+conds [('calib', 2640), ('ref', 660), ('body:adult:1.10', 660), ('body:adult:1.25', 660), ('body:adult:1.40', 660), ('body:adult:1.55', 660), ('body:adult:1.70', 660), ('body:adult:1.85', 660), ('body:adult:1.95', 660), ('body:child:1.10', 660), ('body:child:1.25', 660), ('body:child:1.40', 660), ('body:child:1.55', 660), ('body:child:1.70', 660), ('body:child:1.85', 660), ('body:child:1.95', 660), ('pitch:adult:1.75:0', 660), ('pitch:adult:1.75:10', 660), ('pitch:adult:1.75:28', 660), ('dist:adult:1.75:1.5', 660), ('dist:adult:1.75:2', 660), ('dist:adult:1.75:3', 660), ('head:adult:1.75:-60', 660), ('head:adult:1.75:-30', 660), ('head:adult:1.75:+30', 660), ('head:adult:1.75:+60', 660), ('pitch:child:1.25:0', 660), ('pitch:child:1.25:10', 660), ('pitch:child:1.25:28', 660), ('dist:child:1.25:1.5', 660), ('dist:child:1.25:2', 660), ('dist:child:1.25:3', 660), ('head:child:1.25:-60', 660), ('head:child:1.25:-30', 660), ('head:child:1.25:+30', 660), ('head:child:1.25:+60', 660), ('sens:noise_lo:adult:1.75', 330), ('sens:noise_lo:child:1.25', 330), ('sens:noise_hi:adult:1.75', 330), ('sens:noise_hi:child:1.25', 330)]
+groups [('body', 9240), ('sens', 7260), ('heading', 5280), ('pitch', 3960), ('distance', 3960), ('calib', 2640), ('random', 1200), ('ref', 660), ('sens_posekiosk', 660)]
+[orig] cond=calib posekiosk_true FR@0.70 = 0.0159 (n=880)
+[orig] cond=calib posekiosk_est FR@0.70 = 0.1318 (n=880)
+[orig] cond=ref posekiosk_true FR@0.70 = 0.0091 (n=220)
+[orig] cond=ref posekiosk_est FR@0.70 = 0.1182 (n=220)
+[final] cond=calib posekiosk_true FR@0.70 = 0.0216 (n=880)
+[final] cond=calib posekiosk_est FR@0.70 = 0.0250 (n=880)
+[final] cond=ref posekiosk_true FR@0.70 = 0.0136 (n=220)
+[final] cond=ref posekiosk_est FR@0.70 = 0.0136 (n=220)
